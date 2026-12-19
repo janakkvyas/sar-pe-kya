@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs>
+  <linearGradient id="gMarigold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFD86B"/>
+    <stop offset="55%" stop-color="#FFAE1A"/>
+    <stop offset="100%" stop-color="#DE8200"/>
+  </linearGradient>
+  <linearGradient id="gMagenta" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF7AB1"/>
+    <stop offset="50%" stop-color="#E82E7B"/>
+    <stop offset="100%" stop-color="#B3195A"/>
+  </linearGradient>
+  <linearGradient id="gPeacock" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#5BDDF2"/>
+    <stop offset="55%" stop-color="#00A7C4"/>
+    <stop offset="100%" stop-color="#007388"/>
+  </linearGradient>
+  <linearGradient id="gGreen" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#69DF95"/>
+    <stop offset="55%" stop-color="#24B45E"/>
+    <stop offset="100%" stop-color="#157C3E"/>
+  </linearGradient>
+  <linearGradient id="gOrange" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF9F5A"/>
+    <stop offset="55%" stop-color="#F26A1B"/>
+    <stop offset="100%" stop-color="#B84305"/>
+  </linearGradient>
+  <linearGradient id="gRed" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF7A85"/>
+    <stop offset="55%" stop-color="#E53946"/>
+    <stop offset="100%" stop-color="#A91D2A"/>
+  </linearGradient>
+  <linearGradient id="gPurple" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#A98CFA"/>
+    <stop offset="100%" stop-color="#7851D9"/>
+  </linearGradient>
+  <linearGradient id="gBrown" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#C88A5E"/>
+    <stop offset="60%" stop-color="#A0643B"/>
+    <stop offset="100%" stop-color="#6D3E1F"/>
+  </linearGradient>
+  <linearGradient id="gSkin" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#ECB080"/>
+    <stop offset="100%" stop-color="#D9925D"/>
+  </linearGradient>
+  <linearGradient id="gSteel" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#EDF3F9"/>
+    <stop offset="50%" stop-color="#CBD6E2"/>
+    <stop offset="100%" stop-color="#8C9CB0"/>
+  </linearGradient>
+  <linearGradient id="gSky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#C8EEFC"/>
+    <stop offset="100%" stop-color="#82D4F5"/>
+  </linearGradient>
+  <linearGradient id="gCream" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFFFFF"/>
+    <stop offset="100%" stop-color="#F7EAD2"/>
+  </linearGradient>
+  <linearGradient id="gWood" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#F2C88B"/>
+    <stop offset="100%" stop-color="#C98A42"/>
+  </linearGradient>
+  <linearGradient id="gGold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFF099"/>
+    <stop offset="50%" stop-color="#FFC933"/>
+    <stop offset="100%" stop-color="#DE8A00"/>
+  </linearGradient>
+  <radialGradient id="gGlow" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#FFE680" stop-opacity="0.85"/>
+    <stop offset="65%" stop-color="#FFAE1A" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#FFAE1A" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<rect width="512" height="512" fill="#FFF9ED"/><ellipse cx="256" cy="416" rx="122" ry="14" fill="#EFE3CC"/><g stroke-linecap="round" stroke-linejoin="round">
+    <!-- Fluffy soft clouds behind & below -->
+    <g>
+      <path d="M62,338 C62,318 82,306 98,314 C104,294 134,292 146,310 C166,308 180,324 176,340 C174,348 164,352 152,352 L82,352 C68,352 62,346 62,338 Z"
+            fill="#FFFFFF" stroke="#1E183E" stroke-width="6"/>
+      <path d="M312,356 C312,338 330,326 346,334 C354,316 382,314 394,330 C414,328 426,344 422,358 C420,366 410,368 398,368 L330,368 C318,368 312,364 312,356 Z"
+            fill="#FFFFFF" stroke="#1E183E" stroke-width="6"/>
+      <path d="M120,148 C120,136 132,128 144,132 C152,118 172,120 178,134 C192,132 200,144 196,154 L132,154 C124,154 120,152 120,148 Z"
+            fill="#FFFFFF" stroke="#1E183E" stroke-width="5.5"/>
+    </g>
+
+    <!-- Soft air speed lines behind tail -->
+    <path d="M66,274 L112,256" fill="none" stroke="#5BDDF2" stroke-width="6"/>
+    <path d="M84,296 L122,281" fill="none" stroke="#5BDDF2" stroke-width="5"/>
+
+    <!-- Plane rotated gently upward at -20 degrees -->
+    <g transform="translate(260,244) rotate(-20)">
+      <!-- Far rear wing -->
+      <path d="M-20,-24 L26,-92 Q36,-106 52,-102 Q62,-100 58,-84 L32,-22 Z"
+            fill="url(#gPeacock)" stroke="#1E183E" stroke-width="8"/>
+
+      <!-- Tail horizontal stabilizer (back) -->
+      <path d="M-158,-8 L-188,-32 Q-196,-38 -182,-42 L-132,-18 Z"
+            fill="url(#gPeacock)" stroke="#1E183E" stroke-width="7"/>
+
+      <!-- Big tail vertical fin with magenta stripe -->
+      <path d="M-148,-16 L-178,-98 Q-184,-114 -164,-114 L-138,-114 Q-126,-114 -116,-94 L-88,-16 Z"
+            fill="url(#gCream)" stroke="#1E183E" stroke-width="8.5"/>
+      <path d="M-166,-68 L-108,-68 L-120,-96 Q-128,-112 -140,-112 L-164,-112 Q-178,-112 -174,-96 Z"
+            fill="url(#gMagenta)" stroke="#1E183E" stroke-width="6"/>
+      <path d="M-158,-46 L-98,-46 L-106,-68 L-166,-68 Z"
+            fill="url(#gPeacock)" stroke="#1E183E" stroke-width="5.5"/>
+
+      <!-- Plump main fuselage -->
+      <path d="M-158,10
+               C-164,-24 -128,-36 -60,-38
+               L84,-38
+               C138,-38 174,-16 174,8
+               C174,30 144,44 92,44
+               L-76,44
+               C-132,44 -154,32 -158,10 Z"
+            fill="url(#gCream)" stroke="#1E183E" stroke-width="9"/>
+
+      <!-- Peacock-blue belly stripe -->
+      <path d="M-152,18
+               L164,18
+               C152,36 124,44 88,44
+               L-76,44
+               C-126,44 -146,34 -152,18 Z"
+            fill="url(#gPeacock)" stroke="#1E183E" stroke-width="6"/>
+
+      <!-- Thin magenta cheatline stripe -->
+      <path d="M-148,14 L158,14" fill="none" stroke="#E82E7B" stroke-width="6"/>
+
+      <!-- Soft white top gloss -->
+      <path d="M-92,-24 L72,-24" fill="none" stroke="#FFFFFF" stroke-width="7" opacity="0.9"/>
+
+      <!-- Rounded cockpit windshield -->
+      <path d="M110,-28 L138,-22 Q156,-18 158,-4 L118,-4 Q106,-4 106,-16 Z"
+            fill="url(#gSky)" stroke="#1E183E" stroke-width="6"/>
+      <path d="M122,-22 L144,-14" fill="none" stroke="#FFFFFF" stroke-width="4.5"/>
+
+      <!-- 4 tiny oval sky-blue passenger windows -->
+      <ellipse cx="-66" cy="-6" rx="11" ry="13" fill="url(#gSky)" stroke="#1E183E" stroke-width="5"/>
+      <ellipse cx="-30" cy="-6" rx="11" ry="13" fill="url(#gSky)" stroke="#1E183E" stroke-width="5"/>
+      <ellipse cx="6" cy="-6" rx="11" ry="13" fill="url(#gSky)" stroke="#1E183E" stroke-width="5"/>
+      <ellipse cx="42" cy="-6" rx="11" ry="13" fill="url(#gSky)" stroke="#1E183E" stroke-width="5"/>
+      <!-- Window shine dots -->
+      <circle cx="-69" cy="-11" r="3" fill="#FFFFFF"/>
+      <circle cx="-33" cy="-11" r="3" fill="#FFFFFF"/>
+      <circle cx="3" cy="-11" r="3" fill="#FFFFFF"/>
+      <circle cx="39" cy="-11" r="3" fill="#FFFFFF"/>
+
+      <!-- Near swept wing -->
+      <path d="M-32,12 L48,104 Q60,118 42,122 Q28,124 14,110 L-80,18 Z"
+            fill="url(#gCream)" stroke="#1E183E" stroke-width="8.5"/>
+      <path d="M-56,16 L24,104 Q32,114 42,114 Q48,114 44,106 L-34,16 Z"
+            fill="url(#gPeacock)" opacity="0.25"/>
+      <path d="M-40,26 L28,106" fill="none" stroke="#E82E7B" stroke-width="5"/>
+
+      <!-- Chunky turbine engine pod beneath near wing -->
+      <rect x="-12" y="42" width="56" height="32" rx="16" fill="url(#gSteel)" stroke="#1E183E" stroke-width="7"/>
+      <ellipse cx="38" cy="58" rx="9" ry="15" fill="#3D3659" stroke="#1E183E" stroke-width="5"/>
+      <ellipse cx="38" cy="58" rx="4" ry="6" fill="#EDF3F9"/>
+      <path d="M-2,52 L24,52" fill="none" stroke="#FFFFFF" stroke-width="4.5"/>
+    </g>
+
+    <path d="M424.0,121.0 Q424.0,134.0 437.0,134.0 Q424.0,134.0 424.0,147.0 Q424.0,134.0 411.0,134.0 Q424.0,134.0 424.0,121.0 Z" fill="#FFAE1A" stroke="#1E183E" stroke-width="3.5"/>
+    </g></svg>

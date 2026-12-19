@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs>
+  <linearGradient id="gMarigold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFD86B"/>
+    <stop offset="55%" stop-color="#FFAE1A"/>
+    <stop offset="100%" stop-color="#DE8200"/>
+  </linearGradient>
+  <linearGradient id="gMagenta" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF7AB1"/>
+    <stop offset="50%" stop-color="#E82E7B"/>
+    <stop offset="100%" stop-color="#B3195A"/>
+  </linearGradient>
+  <linearGradient id="gPeacock" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#5BDDF2"/>
+    <stop offset="55%" stop-color="#00A7C4"/>
+    <stop offset="100%" stop-color="#007388"/>
+  </linearGradient>
+  <linearGradient id="gGreen" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#69DF95"/>
+    <stop offset="55%" stop-color="#24B45E"/>
+    <stop offset="100%" stop-color="#157C3E"/>
+  </linearGradient>
+  <linearGradient id="gOrange" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF9F5A"/>
+    <stop offset="55%" stop-color="#F26A1B"/>
+    <stop offset="100%" stop-color="#B84305"/>
+  </linearGradient>
+  <linearGradient id="gRed" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF7A85"/>
+    <stop offset="55%" stop-color="#E53946"/>
+    <stop offset="100%" stop-color="#A91D2A"/>
+  </linearGradient>
+  <linearGradient id="gPurple" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#A98CFA"/>
+    <stop offset="100%" stop-color="#7851D9"/>
+  </linearGradient>
+  <linearGradient id="gBrown" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#C88A5E"/>
+    <stop offset="60%" stop-color="#A0643B"/>
+    <stop offset="100%" stop-color="#6D3E1F"/>
+  </linearGradient>
+  <linearGradient id="gSkin" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#ECB080"/>
+    <stop offset="100%" stop-color="#D9925D"/>
+  </linearGradient>
+  <linearGradient id="gSteel" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#EDF3F9"/>
+    <stop offset="50%" stop-color="#CBD6E2"/>
+    <stop offset="100%" stop-color="#8C9CB0"/>
+  </linearGradient>
+  <linearGradient id="gSky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#C8EEFC"/>
+    <stop offset="100%" stop-color="#82D4F5"/>
+  </linearGradient>
+  <linearGradient id="gCream" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFFFFF"/>
+    <stop offset="100%" stop-color="#F7EAD2"/>
+  </linearGradient>
+  <linearGradient id="gWood" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#F2C88B"/>
+    <stop offset="100%" stop-color="#C98A42"/>
+  </linearGradient>
+  <linearGradient id="gGold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFF099"/>
+    <stop offset="50%" stop-color="#FFC933"/>
+    <stop offset="100%" stop-color="#DE8A00"/>
+  </linearGradient>
+  <radialGradient id="gGlow" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#FFE680" stop-opacity="0.85"/>
+    <stop offset="65%" stop-color="#FFAE1A" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#FFAE1A" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<rect width="512" height="512" fill="#FFF9ED"/><ellipse cx="256" cy="414" rx="148" ry="18" fill="#EFE3CC"/><g stroke-linecap="round" stroke-linejoin="round">
+    <!-- Lush ground grass tuft -->
+    <ellipse cx="256" cy="408" rx="98.0" ry="22" fill="url(#gGreen)" stroke="#1E183E" stroke-width="7"/><path d="M202.1,400 Q192.3,374 209.0,386" fill="none" stroke="#157C3E" stroke-width="5.5"/><path d="M305.0,400 Q316.8,376 297.2,388" fill="none" stroke="#157C3E" stroke-width="5.5"/>
+
+    <!-- Sturdy curved warm-brown trunk with little roots -->
+    <path d="M214,406
+             Q226,356 226,282
+             L286,282
+             Q286,356 302,406
+             Q278,398 264,408
+             Q252,398 238,408
+             Q226,400 214,406 Z"
+          fill="url(#gBrown)" stroke="#1E183E" stroke-width="8.5"/>
+    <!-- Root & bark curves -->
+    <path d="M242,306 Q236,342 246,368" fill="none" stroke="#6D3E1F" stroke-width="5.5"/>
+    <path d="M270,322 Q278,354 268,382" fill="none" stroke="#6D3E1F" stroke-width="5.5"/>
+    <path d="M236,294 L232,272" stroke="#6D3E1F" stroke-width="6"/>
+    <path d="M276,296 L284,274" stroke="#6D3E1F" stroke-width="6"/>
+
+    <!-- Back darker foliage shadow puffs -->
+    <circle cx="152" cy="240" r="64" fill="#157C3E" stroke="#1E183E" stroke-width="8.5"/>
+    <circle cx="360" cy="240" r="64" fill="#157C3E" stroke="#1E183E" stroke-width="8.5"/>
+    <circle cx="256" cy="260" r="76" fill="#157C3E" stroke="#1E183E" stroke-width="8.5"/>
+
+    <!-- Main lush scalloped leaf-green canopy silhouette -->
+    <path d="M138,266
+             C96,262 84,218 106,190
+             C96,154 128,124 164,132
+             C176,94 218,78 256,94
+             C294,76 340,94 348,132
+             C386,126 416,156 406,192
+             C428,220 414,264 374,266
+             C358,292 322,302 296,286
+             C276,304 236,304 216,286
+             C190,302 152,292 138,266 Z"
+          fill="url(#gGreen)" stroke="#1E183E" stroke-width="9"/>
+
+    <!-- Layered brighter foliage highlight clouds -->
+    <path d="M134,174 C144,138 182,126 206,144" fill="none" stroke="#69DF95" stroke-width="14" opacity="0.8"/>
+    <path d="M214,116 C236,96 278,96 298,118" fill="none" stroke="#69DF95" stroke-width="14" opacity="0.85"/>
+    <path d="M316,144 C346,136 376,152 380,176" fill="none" stroke="#69DF95" stroke-width="12" opacity="0.72"/>
+    <!-- Decorative foliage scallop arcs -->
+    <path d="M168,236 Q186,252 206,238" fill="none" stroke="#157C3E" stroke-width="5.5"/>
+    <path d="M292,248 Q312,262 332,248" fill="none" stroke="#157C3E" stroke-width="5.5"/>
+    <path d="M242,172 Q262,188 282,174" fill="none" stroke="#157C3E" stroke-width="5.5"/>
+
+    <!-- 3 golden-orange ripe mangoes peeking in the leaves -->
+    <g transform="translate(186.0,206.0) rotate(-18)"><path d="M0,-18 C16,-16 20,6 10,18 C2,26 -10,20 -12,10 C-16,-4 -12,-18 0,-18 Z" fill="url(#gOrange)" stroke="#1E183E" stroke-width="5"/><path d="M-2,-14 C6,-14 10,-4 8,6 C2,2 -6,-4 -2,-14 Z" fill="#FFD86B" opacity="0.85"/><circle cx="-5" cy="-6" r="3" fill="#FFF7C8"/></g>
+    <g transform="translate(326.0,204.0) rotate(20)"><path d="M0,-18 C16,-16 20,6 10,18 C2,26 -10,20 -12,10 C-16,-4 -12,-18 0,-18 Z" fill="url(#gOrange)" stroke="#1E183E" stroke-width="5"/><path d="M-2,-14 C6,-14 10,-4 8,6 C2,2 -6,-4 -2,-14 Z" fill="#FFD86B" opacity="0.85"/><circle cx="-5" cy="-6" r="3" fill="#FFF7C8"/></g>
+    <g transform="translate(256.0,134.0) rotate(-8)"><path d="M0,-18 C16,-16 20,6 10,18 C2,26 -10,20 -12,10 C-16,-4 -12,-18 0,-18 Z" fill="url(#gOrange)" stroke="#1E183E" stroke-width="5"/><path d="M-2,-14 C6,-14 10,-4 8,6 C2,2 -6,-4 -2,-14 Z" fill="#FFD86B" opacity="0.85"/><circle cx="-5" cy="-6" r="3" fill="#FFF7C8"/></g>
+    </g></svg>

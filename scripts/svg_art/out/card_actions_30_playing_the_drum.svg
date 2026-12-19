@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs>
+  <linearGradient id="gMarigold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFD86B"/>
+    <stop offset="55%" stop-color="#FFAE1A"/>
+    <stop offset="100%" stop-color="#DE8200"/>
+  </linearGradient>
+  <linearGradient id="gMagenta" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF7AB1"/>
+    <stop offset="50%" stop-color="#E82E7B"/>
+    <stop offset="100%" stop-color="#B3195A"/>
+  </linearGradient>
+  <linearGradient id="gPeacock" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#5BDDF2"/>
+    <stop offset="55%" stop-color="#00A7C4"/>
+    <stop offset="100%" stop-color="#007388"/>
+  </linearGradient>
+  <linearGradient id="gGreen" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#69DF95"/>
+    <stop offset="55%" stop-color="#24B45E"/>
+    <stop offset="100%" stop-color="#157C3E"/>
+  </linearGradient>
+  <linearGradient id="gOrange" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF9F5A"/>
+    <stop offset="55%" stop-color="#F26A1B"/>
+    <stop offset="100%" stop-color="#B84305"/>
+  </linearGradient>
+  <linearGradient id="gRed" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF7A85"/>
+    <stop offset="55%" stop-color="#E53946"/>
+    <stop offset="100%" stop-color="#A91D2A"/>
+  </linearGradient>
+  <linearGradient id="gPurple" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#A98CFA"/>
+    <stop offset="100%" stop-color="#7851D9"/>
+  </linearGradient>
+  <linearGradient id="gBrown" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#C88A5E"/>
+    <stop offset="60%" stop-color="#A0643B"/>
+    <stop offset="100%" stop-color="#6D3E1F"/>
+  </linearGradient>
+  <linearGradient id="gSkin" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#ECB080"/>
+    <stop offset="100%" stop-color="#D9925D"/>
+  </linearGradient>
+  <linearGradient id="gSteel" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#EDF3F9"/>
+    <stop offset="50%" stop-color="#CBD6E2"/>
+    <stop offset="100%" stop-color="#8C9CB0"/>
+  </linearGradient>
+  <linearGradient id="gSky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#C8EEFC"/>
+    <stop offset="100%" stop-color="#82D4F5"/>
+  </linearGradient>
+  <linearGradient id="gCream" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFFFFF"/>
+    <stop offset="100%" stop-color="#F7EAD2"/>
+  </linearGradient>
+  <linearGradient id="gWood" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#F2C88B"/>
+    <stop offset="100%" stop-color="#C98A42"/>
+  </linearGradient>
+  <linearGradient id="gGold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFF099"/>
+    <stop offset="50%" stop-color="#FFC933"/>
+    <stop offset="100%" stop-color="#DE8A00"/>
+  </linearGradient>
+  <radialGradient id="gGlow" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#FFE680" stop-opacity="0.85"/>
+    <stop offset="65%" stop-color="#FFAE1A" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#FFAE1A" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<rect width="512" height="512" fill="#FFF9ED"/><ellipse cx="256" cy="414" rx="160" ry="18" fill="#EFE3CC"/><g stroke-linecap="round" stroke-linejoin="round">
+    <!-- Floating joyful music notes -->
+    <g transform="translate(110.0,148.0)"><path d="M0,11.0 L0,-24.2 L16.5,-29.7 L16.5,-18.7 L0,-13.2" fill="#E82E7B" stroke="#1E183E" stroke-width="4.5"/><ellipse cx="-4.8" cy="12.1" rx="9.2" ry="6.6" transform="rotate(-18 -4.8 12.1)" fill="#E82E7B" stroke="#1E183E" stroke-width="4.5"/></g>
+    <g transform="translate(384.0,128.0)"><path d="M0,12.0 L0,-26.4 L18.0,-32.4 L18.0,-20.4 L0,-14.4" fill="#00A7C4" stroke="#1E183E" stroke-width="4.5"/><ellipse cx="-5.3" cy="13.2" rx="10.1" ry="7.2" transform="rotate(-18 -5.3 13.2)" fill="#00A7C4" stroke="#1E183E" stroke-width="4.5"/></g>
+    <g transform="translate(432.0,204.0)"><path d="M0,8.5 L0,-18.7 L12.8,-23.0 L12.8,-14.4 L0,-10.2" fill="#DE8200" stroke="#1E183E" stroke-width="4.5"/><ellipse cx="-3.7" cy="9.4" rx="7.1" ry="5.1" transform="rotate(-18 -3.7 9.4)" fill="#DE8200" stroke="#1E183E" stroke-width="4.5"/></g>
+
+    <!-- Joyful Indian kid sitting cross-legged behind dholak -->
+    <ellipse cx="176" cy="382" rx="56" ry="26" fill="url(#gMarigold)" stroke="#1E183E" stroke-width="8"/>
+    <ellipse cx="336" cy="382" rx="56" ry="26" fill="url(#gMarigold)" stroke="#1E183E" stroke-width="8"/>
+    <path d="M198,214 C198,186 314,186 314,214 L322,320 L190,320 Z"
+          fill="url(#gMagenta)" stroke="#1E183E" stroke-width="8.5"/>
+    <circle cx="202.2" cy="156.5" r="12.3" fill="#D9925D" stroke="#1E183E" stroke-width="7"/><circle cx="309.8" cy="156.5" r="12.3" fill="#D9925D" stroke="#1E183E" stroke-width="7"/><circle cx="256.0" cy="152.0" r="56.0" fill="url(#gSkin)" stroke="#1E183E" stroke-width="8"/><path d="M202.8,143.6 C202.8,87.6 309.2,87.6 309.2,143.6 Q286.8,121.2 261.6,128.5 Q242.0,111.7 202.8,143.6 Z" fill="#2C2040" stroke="#1E183E" stroke-width="7"/><path d="M250.0,100.5 Q268.0,80.3 280.0,102.7" fill="#2C2040" stroke="#1E183E" stroke-width="6"/><ellipse cx="225.8" cy="165.4" rx="12.32" ry="7.28" fill="#F28C8C" opacity="0.58"/><ellipse cx="286.2" cy="165.4" rx="12.32" ry="7.28" fill="#F28C8C" opacity="0.58"/><path d="M228.0,155.1 Q237.0,143.3 245.9,155.1" fill="none" stroke="#1E183E" stroke-width="6.5" stroke-linecap="round"/><path d="M266.1,155.1 Q275.0,143.3 284.0,155.1" fill="none" stroke="#1E183E" stroke-width="6.5" stroke-linecap="round"/><path d="M229.1,138.6 Q237.0,134.1 244.8,138.6" fill="none" stroke="#1E183E" stroke-width="4.5"/><path d="M267.2,138.6 Q275.0,134.1 282.9,138.6" fill="none" stroke="#1E183E" stroke-width="4.5"/><path d="M240.3,171.0 Q256.0,192.3 271.7,171.0 Z" fill="#A91D2A" stroke="#1E183E" stroke-width="5"/><path d="M248.2,181.1 Q256.0,176.6 263.8,181.1 Q256.0,188.4 248.2,181.1 Z" fill="#FF8AA0"/>
+
+    <!-- Classic plump festive Indian dholak drum resting horizontally -->
+    <g transform="translate(256, 338) rotate(-4)">
+      <!-- Barrel wooden body -->
+      <path d="M-112,-46 C-56,-76 56,-76 112,-46 L112,46 C56,76 -56,76 -112,46 Z"
+            fill="url(#gBrown)" stroke="#1E183E" stroke-width="9"/>
+      <!-- Warm wooden highlight band -->
+      <path d="M-74,-34 C-26,-52 26,-52 74,-34" fill="none" stroke="#C88A5E" stroke-width="10" opacity="0.58"/>
+
+      <!-- Crisscrossing marigold/magenta taut rope lacing -->
+      <path d="M-98,-46 L-62,48 L-26,-58 L12,56 L50,-56 L86,46"
+            fill="none" stroke="#FFAE1A" stroke-width="7"/>
+      <path d="M-98,46 L-62,-54 L-26,56 L12,-58 L50,56 L86,-48"
+            fill="none" stroke="#FFD86B" stroke-width="5.5"/>
+      <!-- Cute tuning rings -->
+      <circle cx="-62" cy="-2" r="7" fill="#E82E7B" stroke="#1E183E" stroke-width="3.5"/>
+      <circle cx="12" cy="0" r="7" fill="#E82E7B" stroke="#1E183E" stroke-width="3.5"/>
+
+      <!-- Left & right cream drumheads -->
+      <ellipse cx="-112" cy="0" rx="28" ry="54" fill="url(#gCream)" stroke="#1E183E" stroke-width="8.5"/>
+      <ellipse cx="-112" cy="0" rx="18" ry="38" fill="none" stroke="#FFAE1A" stroke-width="4.5"/>
+
+      <ellipse cx="112" cy="0" rx="26" ry="50" fill="url(#gCream)" stroke="#1E183E" stroke-width="8.5"/>
+      <ellipse cx="112" cy="0" rx="16" ry="34" fill="none" stroke="#E82E7B" stroke-width="4"/>
+      <!-- Iconic dark syahi tuning spot on treble head -->
+      <ellipse cx="116" cy="0" rx="9" ry="18" fill="#2C2040"/>
+    </g>
+
+    <!-- Both arms raised drumming right onto the left & right cream drumheads -->
+    <path d="M200,224 C150,214 128,256 142,306" fill="none" stroke="#1E183E" stroke-width="36.0"/><path d="M200,224 C150,214 128,256 142,306" fill="none" stroke="#D9925D" stroke-width="22.0"/><path d="M200,224 C180,220 164,226 154,238" fill="none" stroke="#1E183E" stroke-width="38.0"/><path d="M200,224 C180,220 164,226 154,238" fill="none" stroke="#E82E7B" stroke-width="25.0"/>
+    <ellipse cx="142" cy="312" rx="18" ry="13" transform="rotate(-24 142 312)" fill="#D9925D" stroke="#1E183E" stroke-width="6.5"/>
+
+    <path d="M312,224 C368,208 388,244 374,290" fill="none" stroke="#1E183E" stroke-width="36.0"/><path d="M312,224 C368,208 388,244 374,290" fill="none" stroke="#D9925D" stroke-width="22.0"/><path d="M312,224 C334,218 350,224 360,236" fill="none" stroke="#1E183E" stroke-width="38.0"/><path d="M312,224 C334,218 350,224 360,236" fill="none" stroke="#E82E7B" stroke-width="25.0"/>
+    <ellipse cx="372" cy="294" rx="18" ry="13" transform="rotate(24 372 294)" fill="#D9925D" stroke="#1E183E" stroke-width="6.5"/>
+
+    <!-- Joyful golden drumbeat arcs -->
+    <path d="M104,296 Q90,316 102,338" fill="none" stroke="#FFAE1A" stroke-width="6.5"/>
+    <path d="M408,284 Q424,302 414,324" fill="none" stroke="#FFAE1A" stroke-width="6.5"/>
+    <path d="M114,274 L132,268 M396,264 L378,258" fill="none" stroke="#F26A1B" stroke-width="6"/>
+    </g></svg>

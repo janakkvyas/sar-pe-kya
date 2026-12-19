@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs>
+  <linearGradient id="gMarigold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFD86B"/>
+    <stop offset="55%" stop-color="#FFAE1A"/>
+    <stop offset="100%" stop-color="#DE8200"/>
+  </linearGradient>
+  <linearGradient id="gMagenta" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF7AB1"/>
+    <stop offset="50%" stop-color="#E82E7B"/>
+    <stop offset="100%" stop-color="#B3195A"/>
+  </linearGradient>
+  <linearGradient id="gPeacock" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#5BDDF2"/>
+    <stop offset="55%" stop-color="#00A7C4"/>
+    <stop offset="100%" stop-color="#007388"/>
+  </linearGradient>
+  <linearGradient id="gGreen" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#69DF95"/>
+    <stop offset="55%" stop-color="#24B45E"/>
+    <stop offset="100%" stop-color="#157C3E"/>
+  </linearGradient>
+  <linearGradient id="gOrange" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF9F5A"/>
+    <stop offset="55%" stop-color="#F26A1B"/>
+    <stop offset="100%" stop-color="#B84305"/>
+  </linearGradient>
+  <linearGradient id="gRed" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF7A85"/>
+    <stop offset="55%" stop-color="#E53946"/>
+    <stop offset="100%" stop-color="#A91D2A"/>
+  </linearGradient>
+  <linearGradient id="gPurple" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#A98CFA"/>
+    <stop offset="100%" stop-color="#7851D9"/>
+  </linearGradient>
+  <linearGradient id="gBrown" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#C88A5E"/>
+    <stop offset="60%" stop-color="#A0643B"/>
+    <stop offset="100%" stop-color="#6D3E1F"/>
+  </linearGradient>
+  <linearGradient id="gSkin" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#ECB080"/>
+    <stop offset="100%" stop-color="#D9925D"/>
+  </linearGradient>
+  <linearGradient id="gSteel" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#EDF3F9"/>
+    <stop offset="50%" stop-color="#CBD6E2"/>
+    <stop offset="100%" stop-color="#8C9CB0"/>
+  </linearGradient>
+  <linearGradient id="gSky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#C8EEFC"/>
+    <stop offset="100%" stop-color="#82D4F5"/>
+  </linearGradient>
+  <linearGradient id="gCream" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFFFFF"/>
+    <stop offset="100%" stop-color="#F7EAD2"/>
+  </linearGradient>
+  <linearGradient id="gWood" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#F2C88B"/>
+    <stop offset="100%" stop-color="#C98A42"/>
+  </linearGradient>
+  <linearGradient id="gGold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFF099"/>
+    <stop offset="50%" stop-color="#FFC933"/>
+    <stop offset="100%" stop-color="#DE8A00"/>
+  </linearGradient>
+  <radialGradient id="gGlow" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#FFE680" stop-opacity="0.85"/>
+    <stop offset="65%" stop-color="#FFAE1A" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#FFAE1A" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<rect width="512" height="512" fill="#FFF9ED"/><g stroke-linecap="round" stroke-linejoin="round">
+    <!-- Soft aqua water ripple underneath -->
+    <ellipse cx="256" cy="404" rx="138" ry="18" fill="#C8EEFC" opacity="0.75"/>
+    <ellipse cx="256" cy="404" rx="92" ry="9" fill="#82D4F5" opacity="0.45"/>
+    <path d="M138,392 Q178,382 218,392" fill="none" stroke="#5BDDF2" stroke-width="4.5" opacity="0.7"/>
+    <path d="M294,414 Q332,406 368,414" fill="none" stroke="#5BDDF2" stroke-width="4.5" opacity="0.7"/>
+
+    <!-- Swimming playful goldfish group -->
+    <g transform="rotate(-7 250 268)">
+      <!-- Far pelvic fin -->
+      <path d="M236,336 C248,368 274,380 288,366 C296,356 286,338 268,332 Z"
+            fill="url(#gMarigold)" stroke="#1E183E" stroke-width="7.5"/>
+      <path d="M254,338 Q266,354 274,364" fill="none" stroke="#B84305" stroke-width="4"/>
+
+      <!-- Cute scalloped dorsal fin -->
+      <path d="M174,202 C182,150 222,126 248,144 C258,150 262,142 274,148 C294,158 304,178 308,198 Z"
+            fill="url(#gMarigold)" stroke="#1E183E" stroke-width="8"/>
+      <path d="M214,190 Q222,162 238,150" fill="none" stroke="#F26A1B" stroke-width="5"/>
+      <path d="M248,190 Q258,166 270,156" fill="none" stroke="#F26A1B" stroke-width="5"/>
+      <path d="M278,194 Q286,178 292,168" fill="none" stroke="#F26A1B" stroke-width="4.5"/>
+
+      <!-- Sweeping scalloped tail fin -->
+      <path d="M164,254 C132,202 82,184 72,216 C64,238 92,258 98,270 C90,284 62,306 74,332 C88,360 138,340 166,290 Z"
+            fill="url(#gMarigold)" stroke="#1E183E" stroke-width="8.5"/>
+      <path d="M150,264 C126,238 102,226 86,220" fill="none" stroke="#F26A1B" stroke-width="5"/>
+      <path d="M148,272 C122,272 108,270 98,270" fill="none" stroke="#F26A1B" stroke-width="4.5"/>
+      <path d="M150,280 C126,304 104,316 88,324" fill="none" stroke="#F26A1B" stroke-width="5"/>
+
+      <!-- Plump goldfish body -->
+      <path d="M150,272 C154,202 222,166 296,178 C352,188 394,226 398,270 C394,316 352,354 292,360 C218,366 154,330 150,272 Z"
+            fill="url(#gOrange)" stroke="#1E183E" stroke-width="9"/>
+
+      <!-- Warm marigold belly shading -->
+      <path d="M174,306 C214,344 292,358 352,326 C370,316 382,302 388,286 C350,314 276,326 174,306 Z"
+            fill="#FFD86B" opacity="0.72"/>
+
+      <!-- Upper glossy shine -->
+      <path d="M220,204 C258,186 306,188 338,206" fill="none" stroke="#FFFFFF" stroke-width="11" opacity="0.48"/>
+      <circle cx="354" cy="216" r="5.5" fill="#FFFFFF" opacity="0.58"/>
+
+      <!-- Wavy scale highlights -->
+      <path d="M228,236 Q244,248 228,262" fill="none" stroke="#FFD86B" stroke-width="5.5"/>
+      <path d="M228,268 Q244,280 228,294" fill="none" stroke="#FFD86B" stroke-width="5.5"/>
+      <path d="M198,252 Q214,264 198,278" fill="none" stroke="#FFD86B" stroke-width="5"/>
+      <path d="M254,254 Q268,266 254,280" fill="none" stroke="#FFD86B" stroke-width="5"/>
+
+      <!-- Cute wavy gill line -->
+      <path d="M298,224 C276,252 276,294 298,322" fill="none" stroke="#1E183E" stroke-width="6.5"/>
+
+      <!-- Plump side pectoral fin -->
+      <path d="M266,282 C240,294 218,322 232,340 C246,356 278,332 288,302 Z"
+            fill="url(#gMarigold)" stroke="#1E183E" stroke-width="7"/>
+      <path d="M270,296 Q254,312 242,326" fill="none" stroke="#F26A1B" stroke-width="4"/>
+
+      <!-- Rosy cheek & glossy eye -->
+      <ellipse cx="344" cy="292" rx="14" ry="9" fill="#F28C8C" opacity="0.65"/>
+      <circle cx="340" cy="252" r="20" fill="#FFFFFF" stroke="#1E183E" stroke-width="6"/>
+      <circle cx="345" cy="252" r="12" fill="#1E183E"/>
+      <circle cx="341" cy="247" r="4.8" fill="#FFFFFF"/>
+      <circle cx="349" cy="256" r="2.2" fill="#FFFFFF"/>
+
+      <!-- Cute plump smiling fish lips -->
+      <path d="M398,266 C408,260 412,268 404,274 C411,280 406,290 395,284" fill="#FF9F5A" stroke="#1E183E" stroke-width="6.5"/>
+    </g>
+
+    <!-- 3 floating shiny sky-blue bubbles -->
+    <g opacity="0.90"><circle cx="418.0" cy="210.0" r="15.0" fill="url(#gSky)" fill-opacity="0.55" stroke="#1E183E" stroke-width="4.5"/><path d="M409.6,208.5 A8.7,8.7 0 0,1 416.8,201.3" fill="none" stroke="#FFFFFF" stroke-width="2.9" stroke-linecap="round"/><circle cx="423.4" cy="215.1" r="1.8" fill="#FFFFFF"/></g>
+    <g opacity="0.90"><circle cx="436.0" cy="156.0" r="22.0" fill="url(#gSky)" fill-opacity="0.55" stroke="#1E183E" stroke-width="5.0"/><path d="M423.7,153.8 A12.8,12.8 0 0,1 434.2,143.2" fill="none" stroke="#FFFFFF" stroke-width="4.2" stroke-linecap="round"/><circle cx="443.9" cy="163.5" r="2.6" fill="#FFFFFF"/></g>
+    <g opacity="0.90"><circle cx="402.0" cy="106.0" r="12.0" fill="url(#gSky)" fill-opacity="0.55" stroke="#1E183E" stroke-width="4.0"/><path d="M395.3,104.8 A7.0,7.0 0 0,1 401.0,99.0" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/><circle cx="406.3" cy="110.1" r="1.8" fill="#FFFFFF"/></g>
+    </g></svg>

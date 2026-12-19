@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs>
+  <linearGradient id="gMarigold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFD86B"/>
+    <stop offset="55%" stop-color="#FFAE1A"/>
+    <stop offset="100%" stop-color="#DE8200"/>
+  </linearGradient>
+  <linearGradient id="gMagenta" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF7AB1"/>
+    <stop offset="50%" stop-color="#E82E7B"/>
+    <stop offset="100%" stop-color="#B3195A"/>
+  </linearGradient>
+  <linearGradient id="gPeacock" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#5BDDF2"/>
+    <stop offset="55%" stop-color="#00A7C4"/>
+    <stop offset="100%" stop-color="#007388"/>
+  </linearGradient>
+  <linearGradient id="gGreen" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#69DF95"/>
+    <stop offset="55%" stop-color="#24B45E"/>
+    <stop offset="100%" stop-color="#157C3E"/>
+  </linearGradient>
+  <linearGradient id="gOrange" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF9F5A"/>
+    <stop offset="55%" stop-color="#F26A1B"/>
+    <stop offset="100%" stop-color="#B84305"/>
+  </linearGradient>
+  <linearGradient id="gRed" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF7A85"/>
+    <stop offset="55%" stop-color="#E53946"/>
+    <stop offset="100%" stop-color="#A91D2A"/>
+  </linearGradient>
+  <linearGradient id="gPurple" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#A98CFA"/>
+    <stop offset="100%" stop-color="#7851D9"/>
+  </linearGradient>
+  <linearGradient id="gBrown" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#C88A5E"/>
+    <stop offset="60%" stop-color="#A0643B"/>
+    <stop offset="100%" stop-color="#6D3E1F"/>
+  </linearGradient>
+  <linearGradient id="gSkin" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#ECB080"/>
+    <stop offset="100%" stop-color="#D9925D"/>
+  </linearGradient>
+  <linearGradient id="gSteel" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#EDF3F9"/>
+    <stop offset="50%" stop-color="#CBD6E2"/>
+    <stop offset="100%" stop-color="#8C9CB0"/>
+  </linearGradient>
+  <linearGradient id="gSky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#C8EEFC"/>
+    <stop offset="100%" stop-color="#82D4F5"/>
+  </linearGradient>
+  <linearGradient id="gCream" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFFFFF"/>
+    <stop offset="100%" stop-color="#F7EAD2"/>
+  </linearGradient>
+  <linearGradient id="gWood" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#F2C88B"/>
+    <stop offset="100%" stop-color="#C98A42"/>
+  </linearGradient>
+  <linearGradient id="gGold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFF099"/>
+    <stop offset="50%" stop-color="#FFC933"/>
+    <stop offset="100%" stop-color="#DE8A00"/>
+  </linearGradient>
+  <radialGradient id="gGlow" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#FFE680" stop-opacity="0.85"/>
+    <stop offset="65%" stop-color="#FFAE1A" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#FFAE1A" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<rect width="512" height="512" fill="#FFF9ED"/><ellipse cx="256" cy="418" rx="148" ry="18" fill="#EFE3CC"/><g stroke-linecap="round" stroke-linejoin="round">
+    <!-- 3 floating joyful magenta/pink hearts -->
+    <path d="M184.0,108.2 C164.4,96.8 167.0,81.5 184.0,91.8 C201.0,81.5 203.6,96.8 184.0,108.2 Z" fill="#E82E7B" stroke="#1E183E" stroke-width="4.5"/>
+    <path d="M256.0,93.8 C230.7,79.1 234.0,59.3 256.0,72.5 C278.0,59.3 281.3,79.1 256.0,93.8 Z" fill="#FF7AB1" stroke="#1E183E" stroke-width="4.5"/>
+    <path d="M328.0,113.5 C309.6,102.8 312.0,88.4 328.0,98.0 C344.0,88.4 346.4,102.8 328.0,113.5 Z" fill="#FF9BC3" stroke="#1E183E" stroke-width="4.5"/>
+
+    <!-- Kid's legs & cozy shoes -->
+    <path d="M176,346 L172,404" fill="none" stroke="#1E183E" stroke-width="32"/>
+    <path d="M176,346 L172,404" fill="none" stroke="#007388" stroke-width="18"/>
+    <path d="M216,346 L220,404" fill="none" stroke="#1E183E" stroke-width="32"/>
+    <path d="M216,346 L220,404" fill="none" stroke="#007388" stroke-width="18"/>
+    <ellipse cx="168" cy="408" rx="22" ry="12" fill="url(#gMarigold)" stroke="#1E183E" stroke-width="6.5"/>
+    <ellipse cx="226" cy="408" rx="22" ry="12" fill="url(#gMarigold)" stroke="#1E183E" stroke-width="6.5"/>
+
+    <!-- Kid's torso & head on left leaning snugly in -->
+    <g transform="rotate(8 196 250)">
+      <path d="M146,244 C146,220 240,220 242,244 L240,356 L148,356 Z"
+            fill="url(#gMagenta)" stroke="#1E183E" stroke-width="8.5"/>
+      <path d="M150,334 L238,334" fill="none" stroke="#FFAE1A" stroke-width="7"/>
+      <circle cx="146.1" cy="186.2" r="11.4" fill="#D9925D" stroke="#1E183E" stroke-width="7"/><circle cx="245.9" cy="186.2" r="11.4" fill="#D9925D" stroke="#1E183E" stroke-width="7"/><path d="M150.2,187.2 Q134.6,228.8 146.6,252.2" fill="none" stroke="#2C2040" stroke-width="20"/><path d="M241.8,187.2 Q257.4,228.8 245.4,252.2" fill="none" stroke="#2C2040" stroke-width="20"/><circle cx="146.6" cy="248.6" r="9" fill="#FFAE1A" stroke="#1E183E" stroke-width="4"/><circle cx="245.4" cy="248.6" r="9" fill="#FFAE1A" stroke="#1E183E" stroke-width="4"/><circle cx="196.0" cy="182.0" r="52.0" fill="url(#gSkin)" stroke="#1E183E" stroke-width="8"/><path d="M146.1,177.8 C145.0,121.7 247.0,121.7 245.9,177.8 Q216.8,149.8 196.0,156.0 Q175.2,149.8 146.1,177.8 Z" fill="#2C2040" stroke="#1E183E" stroke-width="7"/><ellipse cx="167.9" cy="194.5" rx="11.44" ry="6.76" fill="#F28C8C" opacity="0.58"/><ellipse cx="224.1" cy="194.5" rx="11.44" ry="6.76" fill="#F28C8C" opacity="0.58"/><path d="M170.0,185.0 Q178.3,173.9 186.6,185.0" fill="none" stroke="#1E183E" stroke-width="6.5" stroke-linecap="round"/><path d="M205.4,185.0 Q213.7,173.9 222.0,185.0" fill="none" stroke="#1E183E" stroke-width="6.5" stroke-linecap="round"/><path d="M171.0,169.5 Q178.3,165.4 185.6,169.5" fill="none" stroke="#1E183E" stroke-width="4.5"/><path d="M206.4,169.5 Q213.7,165.4 221.0,169.5" fill="none" stroke="#1E183E" stroke-width="4.5"/><path d="M181.4,199.7 Q196.0,219.4 210.6,199.7 Z" fill="#A91D2A" stroke="#1E183E" stroke-width="5"/><path d="M188.7,209.0 Q196.0,204.9 203.3,209.0 Q196.0,215.8 188.7,209.0 Z" fill="#FF8AA0"/><circle cx="196.0" cy="168.5" r="3.4" fill="#E82E7B"/>
+    </g>
+
+    <!-- Plump warm-brown teddy bear hugged tightly on right -->
+    <g transform="translate(306, 300) rotate(-6)">
+      <!-- Far teddy ears -->
+      <circle cx="-38" cy="-82" r="18" fill="url(#gBrown)" stroke="#1E183E" stroke-width="7.5"/>
+      <circle cx="-38" cy="-82" r="8.5" fill="#F0CCA2"/>
+      <circle cx="38" cy="-82" r="18" fill="url(#gBrown)" stroke="#1E183E" stroke-width="7.5"/>
+      <circle cx="38" cy="-82" r="8.5" fill="#F0CCA2"/>
+
+      <!-- Teddy stubby sitting legs -->
+      <ellipse cx="-32" cy="92" rx="24" ry="20" fill="url(#gBrown)" stroke="#1E183E" stroke-width="8"/>
+      <ellipse cx="-32" cy="92" rx="11" ry="9" fill="#F0CCA2"/>
+      <ellipse cx="34" cy="92" rx="24" ry="20" fill="url(#gBrown)" stroke="#1E183E" stroke-width="8"/>
+      <ellipse cx="34" cy="92" rx="11" ry="9" fill="#F0CCA2"/>
+
+      <!-- Plump teddy torso -->
+      <ellipse cx="0" cy="26" rx="62" ry="68" fill="url(#gBrown)" stroke="#1E183E" stroke-width="8.5"/>
+      <ellipse cx="0" cy="32" rx="36" ry="40" fill="#F3D6B1"/>
+
+      <!-- Cute teddy paw reaching affectionately around kid's waist -->
+      <path d="M-46,4 C-74,10 -90,4 -90,-12" fill="none" stroke="#1E183E" stroke-width="29"/>
+      <path d="M-46,4 C-74,10 -90,4 -90,-12" fill="none" stroke="#A0643B" stroke-width="15"/>
+      <!-- Other teddy arm hugging outward -->
+      <path d="M44,2 C72,12 80,36 60,48" fill="none" stroke="#1E183E" stroke-width="29"/>
+      <path d="M44,2 C72,12 80,36 60,48" fill="none" stroke="#A0643B" stroke-width="15"/>
+
+      <!-- Teddy head -->
+      <ellipse cx="0" cy="-42" rx="50" ry="45" fill="url(#gBrown)" stroke="#1E183E" stroke-width="8.5"/>
+      <ellipse cx="0" cy="-26" rx="22" ry="17" fill="#F3D6B1" stroke="#1E183E" stroke-width="5.5"/>
+      <ellipse cx="0" cy="-32" rx="8" ry="5.5" fill="#1E183E"/>
+      <path d="M-10,-22 Q0,-12 10,-22" fill="none" stroke="#1E183E" stroke-width="4.5"/>
+      <path d="M-25.5,-44.0 Q-18.0,-54.2 -10.5,-44.0" fill="none" stroke="#1E183E" stroke-width="6.5" stroke-linecap="round"/><path d="M10.5,-44.0 Q18.0,-54.2 25.5,-44.0" fill="none" stroke="#1E183E" stroke-width="6.5" stroke-linecap="round"/>
+      <ellipse cx="-30.0" cy="-32.0" rx="9" ry="5.5" fill="#F28C8C" opacity="0.58"/><ellipse cx="30.0" cy="-32.0" rx="9" ry="5.5" fill="#F28C8C" opacity="0.58"/>
+    </g>
+
+    <!-- Kid's hugging arm wrapping tightly across teddy's plump back & side -->
+    <path d="M176,266 C204,316 290,336 338,306" fill="none" stroke="#1E183E" stroke-width="37.0"/><path d="M176,266 C204,316 290,336 338,306" fill="none" stroke="#D9925D" stroke-width="23.0"/><path d="M176,266 C186,284 200,298 212,306" fill="none" stroke="#1E183E" stroke-width="39.0"/><path d="M176,266 C186,284 200,298 212,306" fill="none" stroke="#E82E7B" stroke-width="26.0"/><circle cx="340.0" cy="304.0" r="13.3" fill="#D9925D" stroke="#1E183E" stroke-width="6.5"/>
+    <!-- Second little hugging hand peeking from far side of teddy -->
+    <circle cx="358" cy="248" r="14" fill="#D9925D" stroke="#1E183E" stroke-width="6.5"/>
+    </g></svg>

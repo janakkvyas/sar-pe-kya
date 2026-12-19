@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs>
+  <linearGradient id="gMarigold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFD86B"/>
+    <stop offset="55%" stop-color="#FFAE1A"/>
+    <stop offset="100%" stop-color="#DE8200"/>
+  </linearGradient>
+  <linearGradient id="gMagenta" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF7AB1"/>
+    <stop offset="50%" stop-color="#E82E7B"/>
+    <stop offset="100%" stop-color="#B3195A"/>
+  </linearGradient>
+  <linearGradient id="gPeacock" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#5BDDF2"/>
+    <stop offset="55%" stop-color="#00A7C4"/>
+    <stop offset="100%" stop-color="#007388"/>
+  </linearGradient>
+  <linearGradient id="gGreen" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#69DF95"/>
+    <stop offset="55%" stop-color="#24B45E"/>
+    <stop offset="100%" stop-color="#157C3E"/>
+  </linearGradient>
+  <linearGradient id="gOrange" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF9F5A"/>
+    <stop offset="55%" stop-color="#F26A1B"/>
+    <stop offset="100%" stop-color="#B84305"/>
+  </linearGradient>
+  <linearGradient id="gRed" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF7A85"/>
+    <stop offset="55%" stop-color="#E53946"/>
+    <stop offset="100%" stop-color="#A91D2A"/>
+  </linearGradient>
+  <linearGradient id="gPurple" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#A98CFA"/>
+    <stop offset="100%" stop-color="#7851D9"/>
+  </linearGradient>
+  <linearGradient id="gBrown" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#C88A5E"/>
+    <stop offset="60%" stop-color="#A0643B"/>
+    <stop offset="100%" stop-color="#6D3E1F"/>
+  </linearGradient>
+  <linearGradient id="gSkin" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#ECB080"/>
+    <stop offset="100%" stop-color="#D9925D"/>
+  </linearGradient>
+  <linearGradient id="gSteel" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#EDF3F9"/>
+    <stop offset="50%" stop-color="#CBD6E2"/>
+    <stop offset="100%" stop-color="#8C9CB0"/>
+  </linearGradient>
+  <linearGradient id="gSky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#C8EEFC"/>
+    <stop offset="100%" stop-color="#82D4F5"/>
+  </linearGradient>
+  <linearGradient id="gCream" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFFFFF"/>
+    <stop offset="100%" stop-color="#F7EAD2"/>
+  </linearGradient>
+  <linearGradient id="gWood" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#F2C88B"/>
+    <stop offset="100%" stop-color="#C98A42"/>
+  </linearGradient>
+  <linearGradient id="gGold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFF099"/>
+    <stop offset="50%" stop-color="#FFC933"/>
+    <stop offset="100%" stop-color="#DE8A00"/>
+  </linearGradient>
+  <radialGradient id="gGlow" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#FFE680" stop-opacity="0.85"/>
+    <stop offset="65%" stop-color="#FFAE1A" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#FFAE1A" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+
+    <defs>
+      <linearGradient id="gRainCloud" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#EBF7FF"/>
+        <stop offset="55%" stop-color="#A8DAFA"/>
+        <stop offset="100%" stop-color="#6EAEE6"/>
+      </linearGradient>
+    </defs>
+    <rect width="512" height="512" fill="#FFF9ED"/><ellipse cx="256" cy="424" rx="122" ry="12" fill="#EFE3CC"/><g stroke-linecap="round" stroke-linejoin="round">
+    <!-- Cheerful tiny leaf-green puddle ripple at bottom -->
+    <ellipse cx="256" cy="404" rx="116" ry="20" fill="url(#gGreen)" stroke="#1E183E" stroke-width="7"/>
+    <ellipse cx="256" cy="403" rx="72" ry="11" fill="none" stroke="#69DF95" stroke-width="5"/>
+    <ellipse cx="256" cy="402" rx="34" ry="5.5" fill="none" stroke="#E4FFF0" stroke-width="4"/>
+
+    <!-- 7 glossy peacock-blue raindrops -->
+    <path d="M146.0,271.1 C159.2,287.4 161.6,304.2 146.0,309.1 C130.4,304.2 132.8,287.4 146.0,271.1 Z" fill="url(#gPeacock)" stroke="#1E183E" stroke-width="6.5"/><ellipse cx="142.2" cy="294.3" rx="2.9" ry="5.3" transform="rotate(-14 142.2 294.3)" fill="#D2FAFF"/><path d="M206.0,302.9 C220.3,321.0 222.9,339.4 206.0,344.9 C189.1,339.4 191.7,321.0 206.0,302.9 Z" fill="url(#gPeacock)" stroke="#1E183E" stroke-width="6.5"/><ellipse cx="201.8" cy="328.5" rx="3.1" ry="5.9" transform="rotate(-14 201.8 328.5)" fill="#D2FAFF"/><path d="M256.0,275.1 C269.2,291.4 271.6,308.2 256.0,313.1 C240.4,308.2 242.8,291.4 256.0,275.1 Z" fill="url(#gPeacock)" stroke="#1E183E" stroke-width="6.5"/><ellipse cx="252.2" cy="298.3" rx="2.9" ry="5.3" transform="rotate(-14 252.2 298.3)" fill="#D2FAFF"/><path d="M308.0,306.9 C322.3,325.0 324.9,343.4 308.0,348.9 C291.1,343.4 293.7,325.0 308.0,306.9 Z" fill="url(#gPeacock)" stroke="#1E183E" stroke-width="6.5"/><ellipse cx="303.8" cy="332.5" rx="3.1" ry="5.9" transform="rotate(-14 303.8 332.5)" fill="#D2FAFF"/><path d="M364.0,273.1 C377.2,289.4 379.6,306.2 364.0,311.1 C348.4,306.2 350.8,289.4 364.0,273.1 Z" fill="url(#gPeacock)" stroke="#1E183E" stroke-width="6.5"/><ellipse cx="360.2" cy="296.3" rx="2.9" ry="5.3" transform="rotate(-14 360.2 296.3)" fill="#D2FAFF"/><path d="M168.0,347.3 C180.1,361.9 182.3,376.9 168.0,381.3 C153.7,376.9 155.9,361.9 168.0,347.3 Z" fill="url(#gPeacock)" stroke="#1E183E" stroke-width="6.5"/><ellipse cx="164.5" cy="368.0" rx="2.6" ry="4.8" transform="rotate(-14 164.5 368.0)" fill="#D2FAFF"/><path d="M344.0,351.3 C356.1,365.9 358.3,380.9 344.0,385.3 C329.7,380.9 331.9,365.9 344.0,351.3 Z" fill="url(#gPeacock)" stroke="#1E183E" stroke-width="6.5"/><ellipse cx="340.5" cy="372.0" rx="2.6" ry="4.8" transform="rotate(-14 340.5 372.0)" fill="#D2FAFF"/>
+
+    <!-- Fluffy plump sky-blue/periwinkle rain cloud -->
+    <path d="M126,252
+             C86,252 68,220 82,188
+             C90,168 112,158 134,162
+             C144,114 196,94 238,118
+             C260,82 326,84 348,128
+             C372,118 402,134 406,162
+             C434,166 446,196 436,222
+             C428,244 406,252 384,252
+             Z"
+          fill="url(#gRainCloud)" stroke="#1E183E" stroke-width="9"/>
+
+    <!-- Soft top cloud highlights -->
+    <path d="M158,150 C170,122 206,112 230,128" fill="none" stroke="#FFFFFF" stroke-width="9" opacity="0.88"/>
+    <path d="M262,120 C282,98 320,104 334,132" fill="none" stroke="#FFFFFF" stroke-width="8" opacity="0.85"/>
+    <path d="M104,196 C106,178 120,170 132,172" fill="none" stroke="#FFFFFF" stroke-width="6" opacity="0.8"/>
+
+    <!-- Subtle belly shade -->
+    <path d="M128,238 L382,238" fill="none" stroke="#5393CE" stroke-width="8" opacity="0.4"/>
+
+    <!-- Cute calm cloud face -->
+    <ellipse cx="198.0" cy="212.0" rx="16" ry="10" fill="#F28C8C" opacity="0.58"/><ellipse cx="314.0" cy="212.0" rx="16" ry="10" fill="#F28C8C" opacity="0.58"/>
+    <circle cx="218.0" cy="190.0" r="10.5" fill="#1E183E"/><circle cx="214.8" cy="186.6" r="3.8" fill="#FFFFFF"/><circle cx="220.6" cy="192.6" r="1.7" fill="#FFFFFF"/><circle cx="294.0" cy="190.0" r="10.5" fill="#1E183E"/><circle cx="290.9" cy="186.6" r="3.8" fill="#FFFFFF"/><circle cx="296.6" cy="192.6" r="1.7" fill="#FFFFFF"/>
+    <path d="M238,214 Q256,228 274,214" fill="none" stroke="#1E183E" stroke-width="6.5"/>
+    </g></svg>

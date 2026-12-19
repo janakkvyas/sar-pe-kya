@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs>
+  <linearGradient id="gMarigold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFD86B"/>
+    <stop offset="55%" stop-color="#FFAE1A"/>
+    <stop offset="100%" stop-color="#DE8200"/>
+  </linearGradient>
+  <linearGradient id="gMagenta" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF7AB1"/>
+    <stop offset="50%" stop-color="#E82E7B"/>
+    <stop offset="100%" stop-color="#B3195A"/>
+  </linearGradient>
+  <linearGradient id="gPeacock" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#5BDDF2"/>
+    <stop offset="55%" stop-color="#00A7C4"/>
+    <stop offset="100%" stop-color="#007388"/>
+  </linearGradient>
+  <linearGradient id="gGreen" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#69DF95"/>
+    <stop offset="55%" stop-color="#24B45E"/>
+    <stop offset="100%" stop-color="#157C3E"/>
+  </linearGradient>
+  <linearGradient id="gOrange" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF9F5A"/>
+    <stop offset="55%" stop-color="#F26A1B"/>
+    <stop offset="100%" stop-color="#B84305"/>
+  </linearGradient>
+  <linearGradient id="gRed" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF7A85"/>
+    <stop offset="55%" stop-color="#E53946"/>
+    <stop offset="100%" stop-color="#A91D2A"/>
+  </linearGradient>
+  <linearGradient id="gPurple" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#A98CFA"/>
+    <stop offset="100%" stop-color="#7851D9"/>
+  </linearGradient>
+  <linearGradient id="gBrown" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#C88A5E"/>
+    <stop offset="60%" stop-color="#A0643B"/>
+    <stop offset="100%" stop-color="#6D3E1F"/>
+  </linearGradient>
+  <linearGradient id="gSkin" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#ECB080"/>
+    <stop offset="100%" stop-color="#D9925D"/>
+  </linearGradient>
+  <linearGradient id="gSteel" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#EDF3F9"/>
+    <stop offset="50%" stop-color="#CBD6E2"/>
+    <stop offset="100%" stop-color="#8C9CB0"/>
+  </linearGradient>
+  <linearGradient id="gSky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#C8EEFC"/>
+    <stop offset="100%" stop-color="#82D4F5"/>
+  </linearGradient>
+  <linearGradient id="gCream" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFFFFF"/>
+    <stop offset="100%" stop-color="#F7EAD2"/>
+  </linearGradient>
+  <linearGradient id="gWood" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#F2C88B"/>
+    <stop offset="100%" stop-color="#C98A42"/>
+  </linearGradient>
+  <linearGradient id="gGold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFF099"/>
+    <stop offset="50%" stop-color="#FFC933"/>
+    <stop offset="100%" stop-color="#DE8A00"/>
+  </linearGradient>
+  <radialGradient id="gGlow" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#FFE680" stop-opacity="0.85"/>
+    <stop offset="65%" stop-color="#FFAE1A" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#FFAE1A" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+
+    <defs>
+      <linearGradient id="gGlass" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0%" stop-color="#DDF6FF" stop-opacity="0.95"/>
+        <stop offset="25%" stop-color="#FFFFFF" stop-opacity="0.9"/>
+        <stop offset="78%" stop-color="#C9EEFC" stop-opacity="0.85"/>
+        <stop offset="100%" stop-color="#9BDDF6" stop-opacity="0.95"/>
+      </linearGradient>
+      <linearGradient id="gMilk" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0%" stop-color="#FFFFFF"/>
+        <stop offset="68%" stop-color="#FFFDF7"/>
+        <stop offset="100%" stop-color="#EFE7D5"/>
+      </linearGradient>
+    </defs>
+    <rect width="512" height="512" fill="#FFF9ED"/><ellipse cx="256" cy="416" rx="122" ry="14" fill="#EFE3CC"/><g stroke-linecap="round" stroke-linejoin="round">
+    <!-- Cute little saucer plate underneath -->
+    <ellipse cx="256" cy="390" rx="134" ry="26" fill="url(#gPeacock)" stroke="#1E183E" stroke-width="8"/>
+    <ellipse cx="256" cy="384" rx="110" ry="18" fill="url(#gCream)" stroke="#1E183E" stroke-width="5.5"/>
+
+    <!-- Plump clear glass outer body -->
+    <path d="M168,122
+             L344,122
+             L322,364
+             Q320,384 256,384
+             Q192,384 190,364 Z"
+          fill="url(#gGlass)" stroke="#1E183E" stroke-width="9"/>
+
+    <!-- Heavy clear glass bottom thickness -->
+    <path d="M192,348 Q256,368 320,348 L319,362 Q316,380 256,380 Q196,380 193,362 Z"
+          fill="#B6E6F9" opacity="0.8"/>
+
+    <!-- Creamy pure white milk fill -->
+    <path d="M180,174
+             L332,174
+             L316,342
+             Q314,358 256,358
+             Q198,358 196,342 Z"
+          fill="url(#gMilk)" stroke="#1E183E" stroke-width="5.5"/>
+
+    <!-- Curved creamy meniscus top surface -->
+    <ellipse cx="256" cy="174" rx="76" ry="20" fill="#FFFFFF" stroke="#1E183E" stroke-width="6"/>
+    <path d="M202,174 Q238,162 276,164" fill="none" stroke="#EAE2D2" stroke-width="4" opacity="0.8"/>
+
+    <!-- Glass top rim ellipse (clear open brim) -->
+    <ellipse cx="256" cy="122" rx="88" ry="22" fill="url(#gSky)" fill-opacity="0.38" stroke="#1E183E" stroke-width="8.5"/>
+    <path d="M188,118 Q256,102 324,118" fill="none" stroke="#FFFFFF" stroke-width="5" opacity="0.8"/>
+
+    <!-- Glossy vertical glass reflection streaks -->
+    <path d="M202,188 L216,336" fill="none" stroke="#FFFFFF" stroke-width="14" opacity="0.92"/>
+    <path d="M226,204 L236,322" fill="none" stroke="#FFFFFF" stroke-width="5.5" opacity="0.82"/>
+    <!-- Subtle right edge blue glass reflection -->
+    <path d="M318,186 L304,332" fill="none" stroke="#82D4F5" stroke-width="8" opacity="0.45"/>
+
+    <!-- Soft sparkles showing fresh clean milk -->
+    <path d="M386.0,134.0 Q386.0,152.0 404.0,152.0 Q386.0,152.0 386.0,170.0 Q386.0,152.0 368.0,152.0 Q386.0,152.0 386.0,134.0 Z" fill="#FFAE1A" stroke="#1E183E" stroke-width="3.5"/>
+    <path d="M128.0,210.0 Q128.0,224.0 142.0,224.0 Q128.0,224.0 128.0,238.0 Q128.0,224.0 114.0,224.0 Q128.0,224.0 128.0,210.0 Z" fill="#5BDDF2" stroke="#1E183E" stroke-width="3.5"/>
+    </g></svg>

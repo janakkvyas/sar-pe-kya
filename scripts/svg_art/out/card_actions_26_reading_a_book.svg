@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs>
+  <linearGradient id="gMarigold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFD86B"/>
+    <stop offset="55%" stop-color="#FFAE1A"/>
+    <stop offset="100%" stop-color="#DE8200"/>
+  </linearGradient>
+  <linearGradient id="gMagenta" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF7AB1"/>
+    <stop offset="50%" stop-color="#E82E7B"/>
+    <stop offset="100%" stop-color="#B3195A"/>
+  </linearGradient>
+  <linearGradient id="gPeacock" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#5BDDF2"/>
+    <stop offset="55%" stop-color="#00A7C4"/>
+    <stop offset="100%" stop-color="#007388"/>
+  </linearGradient>
+  <linearGradient id="gGreen" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#69DF95"/>
+    <stop offset="55%" stop-color="#24B45E"/>
+    <stop offset="100%" stop-color="#157C3E"/>
+  </linearGradient>
+  <linearGradient id="gOrange" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF9F5A"/>
+    <stop offset="55%" stop-color="#F26A1B"/>
+    <stop offset="100%" stop-color="#B84305"/>
+  </linearGradient>
+  <linearGradient id="gRed" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF7A85"/>
+    <stop offset="55%" stop-color="#E53946"/>
+    <stop offset="100%" stop-color="#A91D2A"/>
+  </linearGradient>
+  <linearGradient id="gPurple" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#A98CFA"/>
+    <stop offset="100%" stop-color="#7851D9"/>
+  </linearGradient>
+  <linearGradient id="gBrown" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#C88A5E"/>
+    <stop offset="60%" stop-color="#A0643B"/>
+    <stop offset="100%" stop-color="#6D3E1F"/>
+  </linearGradient>
+  <linearGradient id="gSkin" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#ECB080"/>
+    <stop offset="100%" stop-color="#D9925D"/>
+  </linearGradient>
+  <linearGradient id="gSteel" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#EDF3F9"/>
+    <stop offset="50%" stop-color="#CBD6E2"/>
+    <stop offset="100%" stop-color="#8C9CB0"/>
+  </linearGradient>
+  <linearGradient id="gSky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#C8EEFC"/>
+    <stop offset="100%" stop-color="#82D4F5"/>
+  </linearGradient>
+  <linearGradient id="gCream" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFFFFF"/>
+    <stop offset="100%" stop-color="#F7EAD2"/>
+  </linearGradient>
+  <linearGradient id="gWood" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#F2C88B"/>
+    <stop offset="100%" stop-color="#C98A42"/>
+  </linearGradient>
+  <linearGradient id="gGold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFF099"/>
+    <stop offset="50%" stop-color="#FFC933"/>
+    <stop offset="100%" stop-color="#DE8A00"/>
+  </linearGradient>
+  <radialGradient id="gGlow" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#FFE680" stop-opacity="0.85"/>
+    <stop offset="65%" stop-color="#FFAE1A" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#FFAE1A" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<rect width="512" height="512" fill="#FFF9ED"/><ellipse cx="256" cy="414" rx="162" ry="18" fill="#EFE3CC"/><g stroke-linecap="round" stroke-linejoin="round">
+    <!-- Cozy cross-legged knees/pants -->
+    <ellipse cx="164" cy="382" rx="68" ry="30" transform="rotate(-12 164 382)" fill="url(#gMarigold)" stroke="#1E183E" stroke-width="8.5"/>
+    <ellipse cx="348" cy="382" rx="68" ry="30" transform="rotate(12 348 382)" fill="url(#gMarigold)" stroke="#1E183E" stroke-width="8.5"/>
+    <!-- Cute tucked feet -->
+    <ellipse cx="222" cy="402" rx="22" ry="13" fill="#D9925D" stroke="#1E183E" stroke-width="6.5"/>
+    <ellipse cx="290" cy="402" rx="22" ry="13" fill="#D9925D" stroke="#1E183E" stroke-width="6.5"/>
+
+    <!-- Curious smiling girl's torso & braids head raised nicely above book -->
+    <path d="M196,212 C196,188 316,188 316,212 L326,348 L186,348 Z"
+          fill="url(#gOrange)" stroke="#1E183E" stroke-width="8.5"/>
+    <path d="M234,202 Q256,222 278,202" fill="none" stroke="#FFAE1A" stroke-width="6"/>
+    <circle cx="202.2" cy="146.5" r="12.3" fill="#D9925D" stroke="#1E183E" stroke-width="7"/><circle cx="309.8" cy="146.5" r="12.3" fill="#D9925D" stroke="#1E183E" stroke-width="7"/><path d="M206.7,147.6 Q189.9,192.4 202.8,217.6" fill="none" stroke="#2C2040" stroke-width="20"/><path d="M305.3,147.6 Q322.1,192.4 309.2,217.6" fill="none" stroke="#2C2040" stroke-width="20"/><circle cx="202.8" cy="213.7" r="9" fill="#FFAE1A" stroke="#1E183E" stroke-width="4"/><circle cx="309.2" cy="213.7" r="9" fill="#FFAE1A" stroke="#1E183E" stroke-width="4"/><circle cx="256.0" cy="142.0" r="56.0" fill="url(#gSkin)" stroke="#1E183E" stroke-width="8"/><path d="M202.2,137.5 C201.1,77.0 310.9,77.0 309.8,137.5 Q278.4,107.3 256.0,114.0 Q233.6,107.3 202.2,137.5 Z" fill="#2C2040" stroke="#1E183E" stroke-width="7"/><ellipse cx="225.8" cy="155.4" rx="12.32" ry="7.28" fill="#F28C8C" opacity="0.58"/><ellipse cx="286.2" cy="155.4" rx="12.32" ry="7.28" fill="#F28C8C" opacity="0.58"/><circle cx="237.0" cy="143.1" r="7.6" fill="#1E183E"/><circle cx="234.7" cy="140.7" r="2.7" fill="#FFFFFF"/><circle cx="238.8" cy="145.0" r="1.2" fill="#FFFFFF"/><circle cx="275.0" cy="143.1" r="7.6" fill="#1E183E"/><circle cx="272.8" cy="140.7" r="2.7" fill="#FFFFFF"/><circle cx="276.9" cy="145.0" r="1.2" fill="#FFFFFF"/><path d="M229.1,128.6 Q237.0,124.1 244.8,128.6" fill="none" stroke="#1E183E" stroke-width="4.5"/><path d="M267.2,128.6 Q275.0,124.1 282.9,128.6" fill="none" stroke="#1E183E" stroke-width="4.5"/><path d="M240.3,161.0 Q256.0,182.3 271.7,161.0 Z" fill="#A91D2A" stroke="#1E183E" stroke-width="5"/><path d="M248.2,171.1 Q256.0,166.6 263.8,171.1 Q256.0,178.4 248.2,171.1 Z" fill="#FF8AA0"/><circle cx="256.0" cy="127.4" r="3.6" fill="#E82E7B"/>
+
+    <!-- Big open colorful picture book angled toward viewer -->
+    <g transform="translate(256, 306)">
+      <!-- Thick magenta outer hard cover -->
+      <path d="M-136,-50 Q-68,-64 0,-44 Q68,-64 136,-50 L124,78 Q64,62 0,80 Q-64,62 -124,78 Z"
+            fill="url(#gMagenta)" stroke="#1E183E" stroke-width="9"/>
+      <!-- Left curved cream page -->
+      <path d="M-122,-42 Q-62,-56 0,-36 L0,68 Q-60,52 -112,68 Z"
+            fill="url(#gCream)" stroke="#1E183E" stroke-width="6.5"/>
+      <!-- Right curved cream page -->
+      <path d="M0,-36 Q62,-56 122,-42 L112,68 Q60,52 0,68 Z"
+            fill="url(#gCream)" stroke="#1E183E" stroke-width="6.5"/>
+
+      <!-- Pure blank colorful illustrations on pages (ZERO text/lines!) -->
+      <rect x="-102" y="-26" width="84" height="72" rx="10" fill="#C8EEFC" stroke="#1E183E" stroke-width="4"/>
+      <circle cx="-78" cy="-4" r="14" fill="#FFAE1A" stroke="#1E183E" stroke-width="3.5"/>
+      <path d="M-100,40 Q-72,14 -42,30 Q-26,18 -20,28 L-20,44 L-100,44 Z" fill="#24B45E" stroke="#1E183E" stroke-width="3.5"/>
+
+      <rect x="18" y="-26" width="84" height="72" rx="10" fill="#FFF2DC" stroke="#1E183E" stroke-width="4"/>
+      <path d="M30,36 A30,30 0 0,1 90,36" fill="none" stroke="#E82E7B" stroke-width="8"/>
+      <path d="M40,36 A20,20 0 0,1 80,36" fill="none" stroke="#FFAE1A" stroke-width="8"/>
+      <path d="M50,36 A10,10 0 0,1 70,36" fill="none" stroke="#00A7C4" stroke-width="7"/>
+      <circle cx="84" cy="-6" r="7" fill="#FFAE1A" stroke="#1E183E" stroke-width="3"/>
+
+      <!-- Center spine fold highlight -->
+      <path d="M0,-34 L0,68" fill="none" stroke="#1E183E" stroke-width="5.5"/>
+    </g>
+
+    <!-- Both hands holding outer book edges securely -->
+    <circle cx="128" cy="314" r="18" fill="#D9925D" stroke="#1E183E" stroke-width="7"/>
+    <circle cx="384" cy="314" r="18" fill="#D9925D" stroke="#1E183E" stroke-width="7"/>
+
+    <path d="M132.0,113.0 Q132.0,126.0 145.0,126.0 Q132.0,126.0 132.0,139.0 Q132.0,126.0 119.0,126.0 Q132.0,126.0 132.0,113.0 Z" fill="#FFAE1A" stroke="#1E183E" stroke-width="3.5"/>
+    <path d="M382.0,116.0 Q382.0,128.0 394.0,128.0 Q382.0,128.0 382.0,140.0 Q382.0,128.0 370.0,128.0 Q382.0,128.0 382.0,116.0 Z" fill="#00A7C4" stroke="#1E183E" stroke-width="3.5"/>
+    </g></svg>

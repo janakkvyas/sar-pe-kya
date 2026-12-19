@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs>
+  <linearGradient id="gMarigold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFD86B"/>
+    <stop offset="55%" stop-color="#FFAE1A"/>
+    <stop offset="100%" stop-color="#DE8200"/>
+  </linearGradient>
+  <linearGradient id="gMagenta" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF7AB1"/>
+    <stop offset="50%" stop-color="#E82E7B"/>
+    <stop offset="100%" stop-color="#B3195A"/>
+  </linearGradient>
+  <linearGradient id="gPeacock" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#5BDDF2"/>
+    <stop offset="55%" stop-color="#00A7C4"/>
+    <stop offset="100%" stop-color="#007388"/>
+  </linearGradient>
+  <linearGradient id="gGreen" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#69DF95"/>
+    <stop offset="55%" stop-color="#24B45E"/>
+    <stop offset="100%" stop-color="#157C3E"/>
+  </linearGradient>
+  <linearGradient id="gOrange" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF9F5A"/>
+    <stop offset="55%" stop-color="#F26A1B"/>
+    <stop offset="100%" stop-color="#B84305"/>
+  </linearGradient>
+  <linearGradient id="gRed" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF7A85"/>
+    <stop offset="55%" stop-color="#E53946"/>
+    <stop offset="100%" stop-color="#A91D2A"/>
+  </linearGradient>
+  <linearGradient id="gPurple" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#A98CFA"/>
+    <stop offset="100%" stop-color="#7851D9"/>
+  </linearGradient>
+  <linearGradient id="gBrown" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#C88A5E"/>
+    <stop offset="60%" stop-color="#A0643B"/>
+    <stop offset="100%" stop-color="#6D3E1F"/>
+  </linearGradient>
+  <linearGradient id="gSkin" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#ECB080"/>
+    <stop offset="100%" stop-color="#D9925D"/>
+  </linearGradient>
+  <linearGradient id="gSteel" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#EDF3F9"/>
+    <stop offset="50%" stop-color="#CBD6E2"/>
+    <stop offset="100%" stop-color="#8C9CB0"/>
+  </linearGradient>
+  <linearGradient id="gSky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#C8EEFC"/>
+    <stop offset="100%" stop-color="#82D4F5"/>
+  </linearGradient>
+  <linearGradient id="gCream" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFFFFF"/>
+    <stop offset="100%" stop-color="#F7EAD2"/>
+  </linearGradient>
+  <linearGradient id="gWood" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#F2C88B"/>
+    <stop offset="100%" stop-color="#C98A42"/>
+  </linearGradient>
+  <linearGradient id="gGold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFF099"/>
+    <stop offset="50%" stop-color="#FFC933"/>
+    <stop offset="100%" stop-color="#DE8A00"/>
+  </linearGradient>
+  <radialGradient id="gGlow" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#FFE680" stop-opacity="0.85"/>
+    <stop offset="65%" stop-color="#FFAE1A" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#FFAE1A" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+
+    <defs>
+      <linearGradient id="gLavCloud" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#F6F2FF"/>
+        <stop offset="65%" stop-color="#DFD4FA"/>
+        <stop offset="100%" stop-color="#C2B0F0"/>
+      </linearGradient>
+    </defs>
+    <rect width="512" height="512" fill="#FFF9ED"/><ellipse cx="256" cy="418" rx="128" ry="15" fill="#EFE3CC"/><g stroke-linecap="round" stroke-linejoin="round">
+    <!-- Soft warm glow halo behind moon -->
+    <circle cx="248" cy="222" r="168" fill="url(#gGlow)" opacity="0.65"/>
+
+    <!-- Plump golden crescent moon -->
+    <path d="M294,96
+             C188,80 104,162 118,266
+             C130,352 214,398 302,366
+             C338,353 364,328 380,298
+             C320,318 248,296 222,238
+             C198,182 228,122 294,96 Z"
+          fill="url(#gGold)" stroke="#1E183E" stroke-width="9"/>
+
+    <!-- Soft inner crescent highlight arc -->
+    <path d="M236,118 C172,140 138,200 150,262" fill="none" stroke="#FFF6C4" stroke-width="10" opacity="0.8"/>
+
+    <!-- Peaceful cute closed smiling eye & tiny lashes -->
+    <path d="M168,246 Q186,264 206,248" fill="none" stroke="#1E183E" stroke-width="7"/>
+    <path d="M174,254 L168,263" fill="none" stroke="#1E183E" stroke-width="5"/>
+    <path d="M188,258 L186,268" fill="none" stroke="#1E183E" stroke-width="5"/>
+
+    <!-- Soft rosy cheek -->
+    <ellipse cx="198" cy="284" rx="18" ry="11" fill="#F28C8C" opacity="0.68"/>
+
+    <!-- Happy serene smile curve -->
+    <path d="M214,298 Q232,312 248,294" fill="none" stroke="#1E183E" stroke-width="6.5"/>
+
+    <!-- Soft pale lavender cloud puff cradling moon bottom -->
+    <path d="M118,376
+             C96,376 82,360 88,340
+             C92,324 108,314 126,318
+             C138,290 176,282 198,304
+             C218,284 260,288 274,316
+             C294,306 320,316 326,336
+             C346,336 360,352 356,368
+             C352,380 338,386 320,386
+             L132,386
+             C126,386 122,382 118,376 Z"
+          fill="url(#gLavCloud)" stroke="#1E183E" stroke-width="8.5"/>
+    <!-- Puff highlight curves -->
+    <path d="M150,312 Q168,298 188,308" fill="none" stroke="#FFFFFF" stroke-width="7" opacity="0.85"/>
+    <path d="M218,308 Q238,296 258,314" fill="none" stroke="#FFFFFF" stroke-width="6" opacity="0.8"/>
+
+    <!-- 3 twinkling little stars floating nearby -->
+    <path d="M345.7,111.2 Q348.0,106.0 350.3,111.2 L354.4,120.6 Q356.2,124.7 360.7,125.1 L370.8,126.2 Q376.5,126.7 372.3,130.5 L364.7,137.3 Q361.3,140.3 362.3,144.7 L364.4,154.7 Q365.6,160.3 360.7,157.4 L351.9,152.3 Q348.0,150.0 344.1,152.3 L335.3,157.4 Q330.4,160.3 331.6,154.7 L333.7,144.7 Q334.7,140.3 331.3,137.3 L323.7,130.5 Q319.5,126.7 325.2,126.2 L335.3,125.1 Q339.8,124.7 341.6,120.6 Z" fill="url(#gGold)" stroke="#1E183E" stroke-width="6.5"/>
+    <circle cx="342" cy="128" r="4.5" fill="#FFFFFF" opacity="0.85"/>
+
+    <path d="M408.0,196.3 Q410.8,193.1 411.2,197.3 L411.8,204.8 Q412.1,208.1 415.2,209.4 L422.1,212.4 Q426.0,214.0 422.1,215.6 L415.2,218.6 Q412.1,219.9 411.8,223.2 L411.2,230.7 Q410.8,234.9 408.0,231.7 L403.1,226.0 Q400.9,223.5 397.7,224.3 L390.3,226.0 Q386.2,226.9 388.4,223.3 L392.3,216.8 Q394.0,214.0 392.3,211.2 L388.4,204.7 Q386.2,201.1 390.3,202.0 L397.7,203.7 Q400.9,204.5 403.1,202.0 Z" fill="url(#gMarigold)" stroke="#1E183E" stroke-width="5.5"/>
+    <path d="M107.5,136.8 Q107.8,133.0 110.3,135.9 L114.8,141.1 Q116.8,143.4 119.7,142.7 L126.4,141.1 Q130.2,140.2 128.2,143.5 L124.6,149.4 Q123.0,152.0 124.6,154.6 L128.2,160.5 Q130.2,163.8 126.4,162.9 L119.7,161.3 Q116.8,160.6 114.8,162.9 L110.3,168.1 Q107.8,171.0 107.5,167.2 L107.0,160.3 Q106.7,157.3 103.9,156.1 L97.6,153.5 Q94.0,152.0 97.6,150.5 L103.9,147.9 Q106.7,146.7 107.0,143.7 Z" fill="url(#gGold)" stroke="#1E183E" stroke-width="5.5"/>
+    <path d="M398.0,104.0 Q398.0,114.0 408.0,114.0 Q398.0,114.0 398.0,124.0 Q398.0,114.0 388.0,114.0 Q398.0,114.0 398.0,104.0 Z" fill="#FF7AB1" stroke="#1E183E" stroke-width="3.5"/>
+    </g></svg>

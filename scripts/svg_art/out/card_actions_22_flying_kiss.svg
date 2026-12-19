@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs>
+  <linearGradient id="gMarigold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFD86B"/>
+    <stop offset="55%" stop-color="#FFAE1A"/>
+    <stop offset="100%" stop-color="#DE8200"/>
+  </linearGradient>
+  <linearGradient id="gMagenta" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF7AB1"/>
+    <stop offset="50%" stop-color="#E82E7B"/>
+    <stop offset="100%" stop-color="#B3195A"/>
+  </linearGradient>
+  <linearGradient id="gPeacock" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#5BDDF2"/>
+    <stop offset="55%" stop-color="#00A7C4"/>
+    <stop offset="100%" stop-color="#007388"/>
+  </linearGradient>
+  <linearGradient id="gGreen" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#69DF95"/>
+    <stop offset="55%" stop-color="#24B45E"/>
+    <stop offset="100%" stop-color="#157C3E"/>
+  </linearGradient>
+  <linearGradient id="gOrange" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF9F5A"/>
+    <stop offset="55%" stop-color="#F26A1B"/>
+    <stop offset="100%" stop-color="#B84305"/>
+  </linearGradient>
+  <linearGradient id="gRed" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF7A85"/>
+    <stop offset="55%" stop-color="#E53946"/>
+    <stop offset="100%" stop-color="#A91D2A"/>
+  </linearGradient>
+  <linearGradient id="gPurple" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#A98CFA"/>
+    <stop offset="100%" stop-color="#7851D9"/>
+  </linearGradient>
+  <linearGradient id="gBrown" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#C88A5E"/>
+    <stop offset="60%" stop-color="#A0643B"/>
+    <stop offset="100%" stop-color="#6D3E1F"/>
+  </linearGradient>
+  <linearGradient id="gSkin" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#ECB080"/>
+    <stop offset="100%" stop-color="#D9925D"/>
+  </linearGradient>
+  <linearGradient id="gSteel" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#EDF3F9"/>
+    <stop offset="50%" stop-color="#CBD6E2"/>
+    <stop offset="100%" stop-color="#8C9CB0"/>
+  </linearGradient>
+  <linearGradient id="gSky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#C8EEFC"/>
+    <stop offset="100%" stop-color="#82D4F5"/>
+  </linearGradient>
+  <linearGradient id="gCream" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFFFFF"/>
+    <stop offset="100%" stop-color="#F7EAD2"/>
+  </linearGradient>
+  <linearGradient id="gWood" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#F2C88B"/>
+    <stop offset="100%" stop-color="#C98A42"/>
+  </linearGradient>
+  <linearGradient id="gGold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFF099"/>
+    <stop offset="50%" stop-color="#FFC933"/>
+    <stop offset="100%" stop-color="#DE8A00"/>
+  </linearGradient>
+  <radialGradient id="gGlow" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#FFE680" stop-opacity="0.85"/>
+    <stop offset="65%" stop-color="#FFAE1A" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#FFAE1A" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<rect width="512" height="512" fill="#FFF9ED"/><ellipse cx="256" cy="418" rx="118" ry="17" fill="#EFE3CC"/><g stroke-linecap="round" stroke-linejoin="round">
+    <!-- Girl's legs & shoes -->
+    <path d="M188,334 L184,402" fill="none" stroke="#1E183E" stroke-width="32"/>
+    <path d="M188,334 L184,402" fill="none" stroke="#D9925D" stroke-width="18"/>
+    <path d="M236,334 L240,402" fill="none" stroke="#1E183E" stroke-width="32"/>
+    <path d="M236,334 L240,402" fill="none" stroke="#D9925D" stroke-width="18"/>
+    <ellipse cx="182" cy="408" rx="22" ry="12" fill="url(#gPeacock)" stroke="#1E183E" stroke-width="6.5"/>
+    <ellipse cx="246" cy="408" rx="22" ry="12" fill="url(#gPeacock)" stroke="#1E183E" stroke-width="6.5"/>
+
+    <!-- Left arm cheerfully relaxed on hip -->
+    <path d="M164,254 C122,272 124,310 162,320" fill="none" stroke="#1E183E" stroke-width="36.0"/><path d="M164,254 C122,272 124,310 162,320" fill="none" stroke="#D9925D" stroke-width="22.0"/><path d="M164,254 C146,262 134,274 134,286" fill="none" stroke="#1E183E" stroke-width="38.0"/><path d="M164,254 C146,262 134,274 134,286" fill="none" stroke="#FFAE1A" stroke-width="25.0"/><circle cx="162.0" cy="318.0" r="12.8" fill="#D9925D" stroke="#1E183E" stroke-width="6.5"/>
+
+    <!-- Festive marigold-and-peacock outfit -->
+    <path d="M162,286 L262,286 L284,352 Q212,366 140,352 Z"
+          fill="url(#gPeacock)" stroke="#1E183E" stroke-width="8"/>
+    <path d="M150,336 Q212,348 274,336" fill="none" stroke="#E82E7B" stroke-width="6.5"/>
+    <path d="M162,240 C162,220 262,220 262,240 L262,292 L162,292 Z"
+          fill="url(#gMarigold)" stroke="#1E183E" stroke-width="8"/>
+    <circle cx="212" cy="260" r="8" fill="#E82E7B" stroke="#1E183E" stroke-width="3.5"/>
+
+    <!-- Joyful Indian girl head tilted adorably right with wink & kiss -->
+    <g transform="rotate(8 212 172)">
+      <circle cx="156.3" cy="176.6" r="12.8" fill="#D9925D" stroke="#1E183E" stroke-width="7"/><circle cx="267.7" cy="176.6" r="12.8" fill="#D9925D" stroke="#1E183E" stroke-width="7"/><circle cx="162.7" cy="130.2" r="20.9" fill="#2C2040" stroke="#1E183E" stroke-width="7"/><circle cx="261.3" cy="130.2" r="20.9" fill="#2C2040" stroke="#1E183E" stroke-width="7"/><circle cx="178.4" cy="138.4" r="8.1" fill="#E82E7B" stroke="#1E183E" stroke-width="4.5"/><circle cx="245.6" cy="138.4" r="8.1" fill="#E82E7B" stroke="#1E183E" stroke-width="4.5"/><circle cx="212.0" cy="172.0" r="58.0" fill="url(#gSkin)" stroke="#1E183E" stroke-width="8"/><path d="M156.3,167.4 C155.2,104.7 268.8,104.7 267.7,167.4 Q235.2,136.0 212.0,143.0 Q188.8,136.0 156.3,167.4 Z" fill="#2C2040" stroke="#1E183E" stroke-width="7"/><ellipse cx="180.7" cy="185.9" rx="12.76" ry="7.54" fill="#F28C8C" opacity="0.58"/><ellipse cx="243.3" cy="185.9" rx="12.76" ry="7.54" fill="#F28C8C" opacity="0.58"/><circle cx="192.3" cy="173.2" r="7.5" fill="#1E183E"/><circle cx="190.0" cy="170.8" r="2.9" fill="#FFFFFF"/><path d="M222.4,174.3 Q231.7,165.0 241.0,174.3" fill="none" stroke="#1E183E" stroke-width="6.5"/><path d="M184.2,158.1 Q192.3,153.4 200.4,158.1" fill="none" stroke="#1E183E" stroke-width="4.5"/><path d="M223.6,158.1 Q231.7,153.4 239.8,158.1" fill="none" stroke="#1E183E" stroke-width="4.5"/><path d="M205.0,195.2 Q212.0,190.6 217.8,196.4 Q212.0,203.3 205.0,199.8" fill="none" stroke="#1E183E" stroke-width="5.5"/><circle cx="212.0" cy="156.9" r="3.8" fill="#E82E7B"/>
+    </g>
+
+    <!-- Right arm raised with open palm held just outside lips -->
+    <path d="M256,248 C306,258 312,230 286,216" fill="none" stroke="#1E183E" stroke-width="36.0"/><path d="M256,248 C306,258 312,230 286,216" fill="none" stroke="#D9925D" stroke-width="22.0"/><path d="M256,248 C278,254 292,248 298,238" fill="none" stroke="#1E183E" stroke-width="38.0"/><path d="M256,248 C278,254 292,248 298,238" fill="none" stroke="#FFAE1A" stroke-width="25.0"/>
+    <!-- Open flat blowing palm extending toward right -->
+    <g transform="translate(284, 214) rotate(-18)">
+      <path d="M-12,6 C-6,-10 16,-12 30,-4 C36,0 34,12 22,14 C12,16 -4,18 -12,6 Z"
+            fill="#D9925D" stroke="#1E183E" stroke-width="6.5"/>
+      <path d="M-4,-6 C0,-16 8,-18 12,-6" fill="#D9925D" stroke="#1E183E" stroke-width="5"/>
+    </g>
+
+    <!-- Subtle dotted breeze line & two floating rani-magenta hearts -->
+    <path d="M320,192 Q346,178 370,166" fill="none" stroke="#FF7AB1" stroke-width="5" stroke-dasharray="6 10"/>
+    <path d="M348.0,187.0 C327.3,174.9 330.0,158.7 348.0,169.5 C366.0,158.7 368.7,174.9 348.0,187.0 Z" fill="#E82E7B" stroke="#1E183E" stroke-width="4.5"/>
+    <path d="M408.0,148.2 C375.8,129.4 380.0,104.2 408.0,121.0 C436.0,104.2 440.2,129.4 408.0,148.2 Z" fill="#E82E7B" stroke="#1E183E" stroke-width="4.5"/>
+    <path d="M388.0,193.0 Q388.0,206.0 401.0,206.0 Q388.0,206.0 388.0,219.0 Q388.0,206.0 375.0,206.0 Q388.0,206.0 388.0,193.0 Z" fill="#FFAE1A" stroke="#1E183E" stroke-width="3.5"/>
+    <path d="M438.0,170.0 Q438.0,180.0 448.0,180.0 Q438.0,180.0 438.0,190.0 Q438.0,180.0 428.0,180.0 Q438.0,180.0 438.0,170.0 Z" fill="#FFC933" stroke="#1E183E" stroke-width="3.5"/>
+    <path d="M350.0,97.0 Q350.0,108.0 361.0,108.0 Q350.0,108.0 350.0,119.0 Q350.0,108.0 339.0,108.0 Q350.0,108.0 350.0,97.0 Z" fill="#FFAE1A" stroke="#1E183E" stroke-width="3.5"/>
+    </g></svg>

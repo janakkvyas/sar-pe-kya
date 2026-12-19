@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs>
+  <linearGradient id="gMarigold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFD86B"/>
+    <stop offset="55%" stop-color="#FFAE1A"/>
+    <stop offset="100%" stop-color="#DE8200"/>
+  </linearGradient>
+  <linearGradient id="gMagenta" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF7AB1"/>
+    <stop offset="50%" stop-color="#E82E7B"/>
+    <stop offset="100%" stop-color="#B3195A"/>
+  </linearGradient>
+  <linearGradient id="gPeacock" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#5BDDF2"/>
+    <stop offset="55%" stop-color="#00A7C4"/>
+    <stop offset="100%" stop-color="#007388"/>
+  </linearGradient>
+  <linearGradient id="gGreen" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#69DF95"/>
+    <stop offset="55%" stop-color="#24B45E"/>
+    <stop offset="100%" stop-color="#157C3E"/>
+  </linearGradient>
+  <linearGradient id="gOrange" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF9F5A"/>
+    <stop offset="55%" stop-color="#F26A1B"/>
+    <stop offset="100%" stop-color="#B84305"/>
+  </linearGradient>
+  <linearGradient id="gRed" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF7A85"/>
+    <stop offset="55%" stop-color="#E53946"/>
+    <stop offset="100%" stop-color="#A91D2A"/>
+  </linearGradient>
+  <linearGradient id="gPurple" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#A98CFA"/>
+    <stop offset="100%" stop-color="#7851D9"/>
+  </linearGradient>
+  <linearGradient id="gBrown" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#C88A5E"/>
+    <stop offset="60%" stop-color="#A0643B"/>
+    <stop offset="100%" stop-color="#6D3E1F"/>
+  </linearGradient>
+  <linearGradient id="gSkin" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#ECB080"/>
+    <stop offset="100%" stop-color="#D9925D"/>
+  </linearGradient>
+  <linearGradient id="gSteel" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#EDF3F9"/>
+    <stop offset="50%" stop-color="#CBD6E2"/>
+    <stop offset="100%" stop-color="#8C9CB0"/>
+  </linearGradient>
+  <linearGradient id="gSky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#C8EEFC"/>
+    <stop offset="100%" stop-color="#82D4F5"/>
+  </linearGradient>
+  <linearGradient id="gCream" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFFFFF"/>
+    <stop offset="100%" stop-color="#F7EAD2"/>
+  </linearGradient>
+  <linearGradient id="gWood" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#F2C88B"/>
+    <stop offset="100%" stop-color="#C98A42"/>
+  </linearGradient>
+  <linearGradient id="gGold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFF099"/>
+    <stop offset="50%" stop-color="#FFC933"/>
+    <stop offset="100%" stop-color="#DE8A00"/>
+  </linearGradient>
+  <radialGradient id="gGlow" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#FFE680" stop-opacity="0.85"/>
+    <stop offset="65%" stop-color="#FFAE1A" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#FFAE1A" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<rect width="512" height="512" fill="#FFF9ED"/><ellipse cx="256" cy="414" rx="148" ry="18" fill="#EFE3CC"/><g stroke-linecap="round" stroke-linejoin="round">
+    <!-- Cute sweeping motion swoosh & dust puff on right -->
+    <path d="M294,408 Q348,418 394,404" fill="none" stroke="#82D4F5" stroke-width="7"/>
+    <path d="M312,388 Q352,396 386,384" fill="none" stroke="#FFAE1A" stroke-width="6"/>
+    <circle cx="404" cy="390" r="15" fill="#EFE0C6" stroke="#1E183E" stroke-width="5"/>
+    <circle cx="422" cy="378" r="10" fill="#EFE0C6" stroke="#1E183E" stroke-width="4.5"/>
+    <path d="M412.0,330.0 Q412.0,342.0 424.0,342.0 Q412.0,342.0 412.0,354.0 Q412.0,342.0 400.0,342.0 Q412.0,342.0 412.0,330.0 Z" fill="#FFAE1A" stroke="#1E183E" stroke-width="3.5"/>
+
+    <!-- Legs & shoes -->
+    <path d="M168,318 L156,396" fill="none" stroke="#1E183E" stroke-width="32"/>
+    <path d="M168,318 L156,396" fill="none" stroke="#D9925D" stroke-width="18"/>
+    <path d="M208,316 L220,396" fill="none" stroke="#1E183E" stroke-width="32"/>
+    <path d="M208,316 L220,396" fill="none" stroke="#D9925D" stroke-width="18"/>
+    <ellipse cx="164" cy="402" rx="22" ry="12" fill="url(#gMagenta)" stroke="#1E183E" stroke-width="6.5"/>
+    <ellipse cx="228" cy="402" rx="22" ry="12" fill="url(#gMagenta)" stroke="#1E183E" stroke-width="6.5"/>
+
+    <!-- Helpful Indian girl leaning slightly forward -->
+    <g transform="rotate(8 192 260)">
+      <!-- Far arm reaching higher on broom handle -->
+      <path d="M212,216 Q244,218 264,226" fill="none" stroke="#1E183E" stroke-width="35.0"/><path d="M212,216 Q244,218 264,226" fill="none" stroke="#D9925D" stroke-width="21.0"/><path d="M212,216 Q226,216 234,218" fill="none" stroke="#1E183E" stroke-width="37.0"/><path d="M212,216 Q226,216 234,218" fill="none" stroke="#DE8200" stroke-width="24.0"/><circle cx="264.0" cy="226.0" r="12.2" fill="#D9925D" stroke="#1E183E" stroke-width="6.5"/>
+
+      <!-- Peacock-blue flared skirt -->
+      <path d="M150,280 L234,280 L256,342 Q192,356 128,342 Z"
+            fill="url(#gPeacock)" stroke="#1E183E" stroke-width="8"/>
+      <path d="M138,326 Q192,338 246,326" fill="none" stroke="#FFAE1A" stroke-width="6.5"/>
+
+      <!-- Marigold top -->
+      <path d="M148,208 C148,190 236,190 236,208 L234,288 L150,288 Z"
+            fill="url(#gMarigold)" stroke="#1E183E" stroke-width="8"/>
+      <path d="M174,204 Q192,222 210,204" fill="none" stroke="#E82E7B" stroke-width="6"/>
+
+      <!-- Girl head (puffs) -->
+      <circle cx="148.0" cy="150.0" r="11.0" fill="#D9925D" stroke="#1E183E" stroke-width="7"/><circle cx="244.0" cy="150.0" r="11.0" fill="#D9925D" stroke="#1E183E" stroke-width="7"/><circle cx="153.5" cy="110.0" r="18.0" fill="#2C2040" stroke="#1E183E" stroke-width="7"/><circle cx="238.5" cy="110.0" r="18.0" fill="#2C2040" stroke="#1E183E" stroke-width="7"/><circle cx="167.0" cy="117.0" r="7.0" fill="#E82E7B" stroke="#1E183E" stroke-width="4.5"/><circle cx="225.0" cy="117.0" r="7.0" fill="#E82E7B" stroke="#1E183E" stroke-width="4.5"/><circle cx="196.0" cy="146.0" r="50.0" fill="url(#gSkin)" stroke="#1E183E" stroke-width="8"/><path d="M148.0,142.0 C147.0,88.0 245.0,88.0 244.0,142.0 Q216.0,115.0 196.0,121.0 Q176.0,115.0 148.0,142.0 Z" fill="#2C2040" stroke="#1E183E" stroke-width="7"/><ellipse cx="169.0" cy="158.0" rx="11.0" ry="6.5" fill="#F28C8C" opacity="0.58"/><ellipse cx="223.0" cy="158.0" rx="11.0" ry="6.5" fill="#F28C8C" opacity="0.58"/><circle cx="179.0" cy="147.0" r="6.8" fill="#1E183E"/><circle cx="177.0" cy="144.8" r="2.4" fill="#FFFFFF"/><circle cx="180.7" cy="148.7" r="1.1" fill="#FFFFFF"/><circle cx="213.0" cy="147.0" r="6.8" fill="#1E183E"/><circle cx="211.0" cy="144.8" r="2.4" fill="#FFFFFF"/><circle cx="214.7" cy="148.7" r="1.1" fill="#FFFFFF"/><path d="M172.0,134.0 Q179.0,130.0 186.0,134.0" fill="none" stroke="#1E183E" stroke-width="4.5"/><path d="M206.0,134.0 Q213.0,130.0 220.0,134.0" fill="none" stroke="#1E183E" stroke-width="4.5"/><path d="M182.0,163.0 Q196.0,182.0 210.0,163.0 Z" fill="#A91D2A" stroke="#1E183E" stroke-width="5"/><path d="M189.0,172.0 Q196.0,168.0 203.0,172.0 Q196.0,178.5 189.0,172.0 Z" fill="#FF8AA0"/><circle cx="196.0" cy="133.0" r="3.2" fill="#E82E7B"/>
+    </g>
+
+    <!-- Classic Indian bamboo/grass broom (jhadu) -->
+    <g transform="rotate(-34 278 292)">
+      <!-- Fan of golden grass bristles -->
+      <path d="M262,250 L294,250 L338,410 C306,422 250,422 218,410 Z"
+            fill="url(#gWood)" stroke="#1E183E" stroke-width="8"/>
+      <!-- Bristle separation strokes -->
+      <path d="M272,292 L248,408 M278,292 L278,414 M284,292 L308,408"
+            fill="none" stroke="#6D3E1F" stroke-width="4.5"/>
+      <!-- Bound handle section & twine rings -->
+      <path d="M260,164 C260,148 296,148 296,164 L294,274 L262,274 Z"
+            fill="#DCAB66" stroke="#1E183E" stroke-width="7.5"/>
+      <path d="M258,218 L298,218 M258,236 L298,236 M258,256 L298,256"
+            fill="none" stroke="#E82E7B" stroke-width="7.5"/>
+      <path d="M258,218 L298,218 M258,236 L298,236 M258,256 L298,256"
+            fill="none" stroke="#1E183E" stroke-width="2.5"/>
+    </g>
+
+    <!-- Near arm gripping lower part of jhadu clearly -->
+    <path d="M174,218 Q198,266 252,258" fill="none" stroke="#1E183E" stroke-width="36.0"/><path d="M174,218 Q198,266 252,258" fill="none" stroke="#D9925D" stroke-width="22.0"/><path d="M174,218 Q182,238 192,248" fill="none" stroke="#1E183E" stroke-width="38.0"/><path d="M174,218 Q182,238 192,248" fill="none" stroke="#FFAE1A" stroke-width="25.0"/><circle cx="252.0" cy="258.0" r="12.8" fill="#D9925D" stroke="#1E183E" stroke-width="6.5"/>
+    </g></svg>

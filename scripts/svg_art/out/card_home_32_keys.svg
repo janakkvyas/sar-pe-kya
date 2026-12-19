@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs>
+  <linearGradient id="gMarigold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFD86B"/>
+    <stop offset="55%" stop-color="#FFAE1A"/>
+    <stop offset="100%" stop-color="#DE8200"/>
+  </linearGradient>
+  <linearGradient id="gMagenta" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF7AB1"/>
+    <stop offset="50%" stop-color="#E82E7B"/>
+    <stop offset="100%" stop-color="#B3195A"/>
+  </linearGradient>
+  <linearGradient id="gPeacock" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#5BDDF2"/>
+    <stop offset="55%" stop-color="#00A7C4"/>
+    <stop offset="100%" stop-color="#007388"/>
+  </linearGradient>
+  <linearGradient id="gGreen" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#69DF95"/>
+    <stop offset="55%" stop-color="#24B45E"/>
+    <stop offset="100%" stop-color="#157C3E"/>
+  </linearGradient>
+  <linearGradient id="gOrange" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF9F5A"/>
+    <stop offset="55%" stop-color="#F26A1B"/>
+    <stop offset="100%" stop-color="#B84305"/>
+  </linearGradient>
+  <linearGradient id="gRed" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF7A85"/>
+    <stop offset="55%" stop-color="#E53946"/>
+    <stop offset="100%" stop-color="#A91D2A"/>
+  </linearGradient>
+  <linearGradient id="gPurple" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#A98CFA"/>
+    <stop offset="100%" stop-color="#7851D9"/>
+  </linearGradient>
+  <linearGradient id="gBrown" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#C88A5E"/>
+    <stop offset="60%" stop-color="#A0643B"/>
+    <stop offset="100%" stop-color="#6D3E1F"/>
+  </linearGradient>
+  <linearGradient id="gSkin" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#ECB080"/>
+    <stop offset="100%" stop-color="#D9925D"/>
+  </linearGradient>
+  <linearGradient id="gSteel" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#EDF3F9"/>
+    <stop offset="50%" stop-color="#CBD6E2"/>
+    <stop offset="100%" stop-color="#8C9CB0"/>
+  </linearGradient>
+  <linearGradient id="gSky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#C8EEFC"/>
+    <stop offset="100%" stop-color="#82D4F5"/>
+  </linearGradient>
+  <linearGradient id="gCream" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFFFFF"/>
+    <stop offset="100%" stop-color="#F7EAD2"/>
+  </linearGradient>
+  <linearGradient id="gWood" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#F2C88B"/>
+    <stop offset="100%" stop-color="#C98A42"/>
+  </linearGradient>
+  <linearGradient id="gGold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFF099"/>
+    <stop offset="50%" stop-color="#FFC933"/>
+    <stop offset="100%" stop-color="#DE8A00"/>
+  </linearGradient>
+  <radialGradient id="gGlow" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#FFE680" stop-opacity="0.85"/>
+    <stop offset="65%" stop-color="#FFAE1A" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#FFAE1A" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<rect width="512" height="512" fill="#FFF9ED"/><ellipse cx="256" cy="404" rx="138" ry="16" fill="#EFE3CC"/><g stroke-linecap="round" stroke-linejoin="round">
+    <!-- 3 fanning rounded keys (left gold, right magenta, center peacock) -->
+    <g transform="translate(226,174) rotate(42)"><rect x="12" y="114" width="28" height="18" rx="6" fill="url(#gMarigold)" stroke="#1E183E" stroke-width="6"/><rect x="12" y="142" width="22" height="18" rx="6" fill="url(#gMarigold)" stroke="#1E183E" stroke-width="6"/><rect x="-14" y="66" width="28" height="118" rx="14" fill="url(#gMarigold)" stroke="#1E183E" stroke-width="7.5"/><circle cx="-18" cy="36" r="24" fill="url(#gMarigold)" stroke="#1E183E" stroke-width="7"/><circle cx="18" cy="36" r="24" fill="url(#gMarigold)" stroke="#1E183E" stroke-width="7"/><circle cx="0" cy="18" r="24" fill="url(#gMarigold)" stroke="#1E183E" stroke-width="7"/><circle cx="0" cy="34" r="30" fill="url(#gMarigold)"/><circle cx="0" cy="24" r="11" fill="#FFF9ED" stroke="#1E183E" stroke-width="5.5"/><path d="M-20,30 A22,22 0 0 1 -6,12" fill="none" stroke="#FFFFFF" stroke-width="5" opacity="0.72"/></g>
+    <g transform="translate(286,174) rotate(-42)"><rect x="12" y="114" width="28" height="18" rx="6" fill="url(#gMagenta)" stroke="#1E183E" stroke-width="6"/><rect x="12" y="142" width="22" height="18" rx="6" fill="url(#gMagenta)" stroke="#1E183E" stroke-width="6"/><rect x="-14" y="66" width="28" height="118" rx="14" fill="url(#gMagenta)" stroke="#1E183E" stroke-width="7.5"/><ellipse cx="0" cy="34" rx="38" ry="42" fill="url(#gMagenta)" stroke="#1E183E" stroke-width="7.5"/><circle cx="0" cy="24" r="11" fill="#FFF9ED" stroke="#1E183E" stroke-width="5.5"/><path d="M-20,30 A22,22 0 0 1 -6,12" fill="none" stroke="#FFFFFF" stroke-width="5" opacity="0.72"/></g>
+    <g transform="translate(256,184) rotate(0)"><rect x="12" y="106" width="24" height="16" rx="6" fill="url(#gPeacock)" stroke="#1E183E" stroke-width="6"/><rect x="12" y="130" width="32" height="18" rx="6" fill="url(#gPeacock)" stroke="#1E183E" stroke-width="6"/><rect x="12" y="156" width="26" height="16" rx="6" fill="url(#gPeacock)" stroke="#1E183E" stroke-width="6"/><rect x="-14" y="66" width="28" height="118" rx="14" fill="url(#gPeacock)" stroke="#1E183E" stroke-width="7.5"/><ellipse cx="0" cy="34" rx="38" ry="42" fill="url(#gPeacock)" stroke="#1E183E" stroke-width="7.5"/><circle cx="0" cy="24" r="11" fill="#FFF9ED" stroke="#1E183E" stroke-width="5.5"/><path d="M-20,30 A22,22 0 0 1 -6,12" fill="none" stroke="#FFFFFF" stroke-width="5" opacity="0.72"/></g>
+
+    <!-- Chunky metallic keyring loop (thick ring torus) -->
+    <circle cx="256" cy="146" r="46" fill="none" stroke="#1E183E" stroke-width="26"/>
+    <circle cx="256" cy="146" r="46" fill="none" stroke="url(#gSteel)" stroke-width="11"/>
+    <path d="M222,124 A44,44 0 0 1 268,102" fill="none" stroke="#FFFFFF" stroke-width="5" opacity="0.8"/>
+
+    <!-- Tiny dangling golden star charm hanging off the front -->
+    <line x1="256" y1="186" x2="256" y2="210" stroke="#1E183E" stroke-width="6"/>
+    <path d="M253.7,209.2 Q256.0,204.0 258.3,209.2 L262.4,218.6 Q264.2,222.7 268.7,223.1 L278.8,224.2 Q284.5,224.7 280.3,228.5 L272.7,235.3 Q269.3,238.3 270.3,242.7 L272.4,252.7 Q273.6,258.3 268.7,255.4 L259.9,250.3 Q256.0,248.0 252.1,250.3 L243.3,255.4 Q238.4,258.3 239.6,252.7 L241.7,242.7 Q242.7,238.3 239.3,235.3 L231.7,228.5 Q227.5,224.7 233.2,224.2 L243.3,223.1 Q247.8,222.7 249.6,218.6 Z" fill="url(#gGold)" stroke="#1E183E" stroke-width="6.5"/>
+    <circle cx="250" cy="226" r="4" fill="#FFFFFF" opacity="0.85"/>
+
+    <path d="M386.0,125.0 Q386.0,138.0 399.0,138.0 Q386.0,138.0 386.0,151.0 Q386.0,138.0 373.0,138.0 Q386.0,138.0 386.0,125.0 Z" fill="#FFAE1A" stroke="#1E183E" stroke-width="3.5"/>
+    <path d="M120.0,141.0 Q120.0,152.0 131.0,152.0 Q120.0,152.0 120.0,163.0 Q120.0,152.0 109.0,152.0 Q120.0,152.0 120.0,141.0 Z" fill="#5BDDF2" stroke="#1E183E" stroke-width="3.5"/>
+    </g></svg>

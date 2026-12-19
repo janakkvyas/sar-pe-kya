@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs>
+  <linearGradient id="gMarigold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFD86B"/>
+    <stop offset="55%" stop-color="#FFAE1A"/>
+    <stop offset="100%" stop-color="#DE8200"/>
+  </linearGradient>
+  <linearGradient id="gMagenta" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF7AB1"/>
+    <stop offset="50%" stop-color="#E82E7B"/>
+    <stop offset="100%" stop-color="#B3195A"/>
+  </linearGradient>
+  <linearGradient id="gPeacock" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#5BDDF2"/>
+    <stop offset="55%" stop-color="#00A7C4"/>
+    <stop offset="100%" stop-color="#007388"/>
+  </linearGradient>
+  <linearGradient id="gGreen" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#69DF95"/>
+    <stop offset="55%" stop-color="#24B45E"/>
+    <stop offset="100%" stop-color="#157C3E"/>
+  </linearGradient>
+  <linearGradient id="gOrange" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF9F5A"/>
+    <stop offset="55%" stop-color="#F26A1B"/>
+    <stop offset="100%" stop-color="#B84305"/>
+  </linearGradient>
+  <linearGradient id="gRed" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF7A85"/>
+    <stop offset="55%" stop-color="#E53946"/>
+    <stop offset="100%" stop-color="#A91D2A"/>
+  </linearGradient>
+  <linearGradient id="gPurple" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#A98CFA"/>
+    <stop offset="100%" stop-color="#7851D9"/>
+  </linearGradient>
+  <linearGradient id="gBrown" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#C88A5E"/>
+    <stop offset="60%" stop-color="#A0643B"/>
+    <stop offset="100%" stop-color="#6D3E1F"/>
+  </linearGradient>
+  <linearGradient id="gSkin" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#ECB080"/>
+    <stop offset="100%" stop-color="#D9925D"/>
+  </linearGradient>
+  <linearGradient id="gSteel" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#EDF3F9"/>
+    <stop offset="50%" stop-color="#CBD6E2"/>
+    <stop offset="100%" stop-color="#8C9CB0"/>
+  </linearGradient>
+  <linearGradient id="gSky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#C8EEFC"/>
+    <stop offset="100%" stop-color="#82D4F5"/>
+  </linearGradient>
+  <linearGradient id="gCream" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFFFFF"/>
+    <stop offset="100%" stop-color="#F7EAD2"/>
+  </linearGradient>
+  <linearGradient id="gWood" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#F2C88B"/>
+    <stop offset="100%" stop-color="#C98A42"/>
+  </linearGradient>
+  <linearGradient id="gGold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFF099"/>
+    <stop offset="50%" stop-color="#FFC933"/>
+    <stop offset="100%" stop-color="#DE8A00"/>
+  </linearGradient>
+  <radialGradient id="gGlow" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#FFE680" stop-opacity="0.85"/>
+    <stop offset="65%" stop-color="#FFAE1A" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#FFAE1A" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<rect width="512" height="512" fill="#FFF9ED"/><ellipse cx="256" cy="434" rx="74" ry="12" fill="#EFE3CC"/><g stroke-linecap="round" stroke-linejoin="round">
+    <!-- Left & Right symmetrical festive wings -->
+    <g>
+      <!-- Lower Left Wing -->
+      <path d="M242,276 C198,278 134,300 120,350 C110,388 140,420 178,412 C198,408 206,392 218,396 C236,400 248,376 248,322 Z"
+            fill="url(#gMagenta)" stroke="#1E183E" stroke-width="8.5"/>
+      <circle cx="166" cy="356" r="24" fill="url(#gMarigold)" stroke="#1E183E" stroke-width="5.5"/>
+      <circle cx="166" cy="356" r="10" fill="#00A7C4"/>
+      <circle cx="206" cy="336" r="11" fill="#5BDDF2" stroke="#1E183E" stroke-width="4.5"/>
+      <circle cx="196" cy="382" r="7" fill="#FFFFFF" opacity="0.85"/>
+
+      <!-- Lower Right Wing -->
+      <path d="M270,276 C314,278 378,300 392,350 C402,388 372,420 334,412 C314,408 306,392 294,396 C276,400 264,376 264,322 Z"
+            fill="url(#gMagenta)" stroke="#1E183E" stroke-width="8.5"/>
+      <circle cx="346" cy="356" r="24" fill="url(#gMarigold)" stroke="#1E183E" stroke-width="5.5"/>
+      <circle cx="346" cy="356" r="10" fill="#00A7C4"/>
+      <circle cx="306" cy="336" r="11" fill="#5BDDF2" stroke="#1E183E" stroke-width="4.5"/>
+      <circle cx="316" cy="382" r="7" fill="#FFFFFF" opacity="0.85"/>
+
+      <!-- Upper Left Wing -->
+      <path d="M244,244 C216,160 124,104 82,146 C48,180 62,232 94,250 C88,266 104,296 144,294 C188,292 232,276 244,264 Z"
+            fill="url(#gMarigold)" stroke="#1E183E" stroke-width="9"/>
+      <!-- Rich peacock outer scallop accent -->
+      <path d="M236,240 C206,180 144,132 104,162 C78,182 88,224 118,242 C152,262 204,256 236,240 Z"
+            fill="url(#gPeacock)" stroke="#1E183E" stroke-width="5.5"/>
+      <circle cx="136" cy="196" r="22" fill="url(#gMagenta)" stroke="#1E183E" stroke-width="5.5"/>
+      <circle cx="136" cy="196" r="8.5" fill="#FFF0B0"/>
+      <circle cx="186" cy="222" r="12" fill="#FFD86B" stroke="#1E183E" stroke-width="4.5"/>
+      <path d="M100,148 C114,134 134,132 152,140" fill="none" stroke="#FFFFFF" stroke-width="7" opacity="0.6"/>
+      <circle cx="116" cy="264" r="9" fill="#FFFFFF" opacity="0.82"/>
+
+      <!-- Upper Right Wing -->
+      <path d="M268,244 C296,160 388,104 430,146 C464,180 450,232 418,250 C424,266 408,296 368,294 C324,292 280,276 268,264 Z"
+            fill="url(#gMarigold)" stroke="#1E183E" stroke-width="9"/>
+      <path d="M276,240 C306,180 368,132 408,162 C434,182 424,224 394,242 C360,262 308,256 276,240 Z"
+            fill="url(#gPeacock)" stroke="#1E183E" stroke-width="5.5"/>
+      <circle cx="376" cy="196" r="22" fill="url(#gMagenta)" stroke="#1E183E" stroke-width="5.5"/>
+      <circle cx="376" cy="196" r="8.5" fill="#FFF0B0"/>
+      <circle cx="326" cy="222" r="12" fill="#FFD86B" stroke="#1E183E" stroke-width="4.5"/>
+      <path d="M412,148 C398,134 378,132 360,140" fill="none" stroke="#FFFFFF" stroke-width="7" opacity="0.6"/>
+      <circle cx="396" cy="264" r="9" fill="#FFFFFF" opacity="0.82"/>
+    </g>
+
+    <!-- Curled antennae with marigold tips -->
+    <path d="M242,188 C230,136 202,110 184,122 C172,130 182,146 192,138" fill="none" stroke="#1E183E" stroke-width="6.5"/>
+    <circle cx="192" cy="136" r="9" fill="#FFAE1A" stroke="#1E183E" stroke-width="4.5"/>
+    <path d="M270,188 C282,136 310,110 328,122 C340,130 330,146 320,138" fill="none" stroke="#1E183E" stroke-width="6.5"/>
+    <circle cx="320" cy="136" r="9" fill="#FFAE1A" stroke="#1E183E" stroke-width="4.5"/>
+
+    <!-- Cute plump segmented caterpillar body -->
+    <ellipse cx="256" cy="306" rx="22" ry="72" fill="#46335A" stroke="#1E183E" stroke-width="8.5"/>
+    <path d="M238,274 Q256,284 274,274" fill="none" stroke="#FFAE1A" stroke-width="6"/>
+    <path d="M236,306 Q256,316 276,306" fill="none" stroke="#FFAE1A" stroke-width="6"/>
+    <path d="M240,338 Q256,348 272,338" fill="none" stroke="#FFAE1A" stroke-width="6"/>
+
+    <!-- Round cute smiling head -->
+    <circle cx="256" cy="212" r="34" fill="#594173" stroke="#1E183E" stroke-width="8.5"/>
+    <ellipse cx="238" cy="218" rx="7" ry="4.5" fill="#F28C8C" opacity="0.72"/>
+    <ellipse cx="274" cy="218" rx="7" ry="4.5" fill="#F28C8C" opacity="0.72"/>
+    <circle cx="244.0" cy="206.0" r="6.2" fill="#1E183E"/><circle cx="242.1" cy="204.0" r="2.2" fill="#FFFFFF"/><circle cx="245.6" cy="207.6" r="1.0" fill="#FFFFFF"/><circle cx="268.0" cy="206.0" r="6.2" fill="#1E183E"/><circle cx="266.1" cy="204.0" r="2.2" fill="#FFFFFF"/><circle cx="269.6" cy="207.6" r="1.0" fill="#FFFFFF"/>
+    <path d="M248,224 Q256,232 264,224" fill="none" stroke="#FFFFFF" stroke-width="4.5"/>
+
+    <!-- Two tiny golden sparkles -->
+    <path d="M146.0,84.0 Q146.0,98.0 160.0,98.0 Q146.0,98.0 146.0,112.0 Q146.0,98.0 132.0,98.0 Q146.0,98.0 146.0,84.0 Z" fill="#FFAE1A" stroke="#1E183E" stroke-width="3.5"/>
+    <path d="M386.0,90.0 Q386.0,102.0 398.0,102.0 Q386.0,102.0 386.0,114.0 Q386.0,102.0 374.0,102.0 Q386.0,102.0 386.0,90.0 Z" fill="#FFC933" stroke="#1E183E" stroke-width="3.5"/>
+    </g></svg>

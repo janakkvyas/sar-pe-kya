@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs>
+  <linearGradient id="gMarigold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFD86B"/>
+    <stop offset="55%" stop-color="#FFAE1A"/>
+    <stop offset="100%" stop-color="#DE8200"/>
+  </linearGradient>
+  <linearGradient id="gMagenta" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF7AB1"/>
+    <stop offset="50%" stop-color="#E82E7B"/>
+    <stop offset="100%" stop-color="#B3195A"/>
+  </linearGradient>
+  <linearGradient id="gPeacock" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#5BDDF2"/>
+    <stop offset="55%" stop-color="#00A7C4"/>
+    <stop offset="100%" stop-color="#007388"/>
+  </linearGradient>
+  <linearGradient id="gGreen" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#69DF95"/>
+    <stop offset="55%" stop-color="#24B45E"/>
+    <stop offset="100%" stop-color="#157C3E"/>
+  </linearGradient>
+  <linearGradient id="gOrange" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF9F5A"/>
+    <stop offset="55%" stop-color="#F26A1B"/>
+    <stop offset="100%" stop-color="#B84305"/>
+  </linearGradient>
+  <linearGradient id="gRed" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF7A85"/>
+    <stop offset="55%" stop-color="#E53946"/>
+    <stop offset="100%" stop-color="#A91D2A"/>
+  </linearGradient>
+  <linearGradient id="gPurple" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#A98CFA"/>
+    <stop offset="100%" stop-color="#7851D9"/>
+  </linearGradient>
+  <linearGradient id="gBrown" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#C88A5E"/>
+    <stop offset="60%" stop-color="#A0643B"/>
+    <stop offset="100%" stop-color="#6D3E1F"/>
+  </linearGradient>
+  <linearGradient id="gSkin" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#ECB080"/>
+    <stop offset="100%" stop-color="#D9925D"/>
+  </linearGradient>
+  <linearGradient id="gSteel" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#EDF3F9"/>
+    <stop offset="50%" stop-color="#CBD6E2"/>
+    <stop offset="100%" stop-color="#8C9CB0"/>
+  </linearGradient>
+  <linearGradient id="gSky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#C8EEFC"/>
+    <stop offset="100%" stop-color="#82D4F5"/>
+  </linearGradient>
+  <linearGradient id="gCream" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFFFFF"/>
+    <stop offset="100%" stop-color="#F7EAD2"/>
+  </linearGradient>
+  <linearGradient id="gWood" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#F2C88B"/>
+    <stop offset="100%" stop-color="#C98A42"/>
+  </linearGradient>
+  <linearGradient id="gGold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFF099"/>
+    <stop offset="50%" stop-color="#FFC933"/>
+    <stop offset="100%" stop-color="#DE8A00"/>
+  </linearGradient>
+  <radialGradient id="gGlow" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#FFE680" stop-opacity="0.85"/>
+    <stop offset="65%" stop-color="#FFAE1A" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#FFAE1A" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+
+    <defs>
+      <linearGradient id="gTan" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#F7DFBC"/>
+        <stop offset="100%" stop-color="#DFB17E"/>
+      </linearGradient>
+    </defs>
+    <rect width="512" height="512" fill="#FFF9ED"/><ellipse cx="256" cy="418" rx="142" ry="18" fill="#EFE3CC"/><g stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="256" cy="412" rx="135.0" ry="22" fill="url(#gGreen)" stroke="#1E183E" stroke-width="7"/><path d="M181.8,404 Q168.2,378 191.2,390" fill="none" stroke="#157C3E" stroke-width="5.5"/><path d="M323.5,404 Q339.7,380 312.7,392" fill="none" stroke="#157C3E" stroke-width="5.5"/>
+    <circle cx="130.7" cy="396.0" r="5.9" fill="#FFAE1A" stroke="#1E183E" stroke-width="3.5"/><circle cx="128.1" cy="402.1" r="5.9" fill="#FFAE1A" stroke="#1E183E" stroke-width="3.5"/><circle cx="122.0" cy="404.7" r="5.9" fill="#FFAE1A" stroke="#1E183E" stroke-width="3.5"/><circle cx="115.9" cy="402.1" r="5.9" fill="#FFAE1A" stroke="#1E183E" stroke-width="3.5"/><circle cx="113.3" cy="396.0" r="5.9" fill="#FFAE1A" stroke="#1E183E" stroke-width="3.5"/><circle cx="115.9" cy="389.9" r="5.9" fill="#FFAE1A" stroke="#1E183E" stroke-width="3.5"/><circle cx="122.0" cy="387.3" r="5.9" fill="#FFAE1A" stroke="#1E183E" stroke-width="3.5"/><circle cx="128.1" cy="389.9" r="5.9" fill="#FFAE1A" stroke="#1E183E" stroke-width="3.5"/><circle cx="122.0" cy="396.0" r="6.4" fill="#F26A1B" stroke="#1E183E" stroke-width="3.5"/>
+    <circle cx="399.4" cy="400.0" r="5.0" fill="#FF7AB1" stroke="#1E183E" stroke-width="3.5"/><circle cx="397.3" cy="405.3" r="5.0" fill="#FF7AB1" stroke="#1E183E" stroke-width="3.5"/><circle cx="392.0" cy="407.4" r="5.0" fill="#FF7AB1" stroke="#1E183E" stroke-width="3.5"/><circle cx="386.7" cy="405.3" r="5.0" fill="#FF7AB1" stroke="#1E183E" stroke-width="3.5"/><circle cx="384.6" cy="400.0" r="5.0" fill="#FF7AB1" stroke="#1E183E" stroke-width="3.5"/><circle cx="386.7" cy="394.7" r="5.0" fill="#FF7AB1" stroke="#1E183E" stroke-width="3.5"/><circle cx="392.0" cy="392.6" r="5.0" fill="#FF7AB1" stroke="#1E183E" stroke-width="3.5"/><circle cx="397.3" cy="394.7" r="5.0" fill="#FF7AB1" stroke="#1E183E" stroke-width="3.5"/><circle cx="392.0" cy="400.0" r="5.5" fill="#FFAE1A" stroke="#1E183E" stroke-width="3.5"/>
+
+    <!-- Back leg & front far leg -->
+    <path d="M164,342 C156,374 156,404 176,410 C196,414 210,398 208,364 Z"
+          fill="#6D3E1F" stroke="#1E183E" stroke-width="8"/>
+    <path d="M292,340 C288,376 286,404 308,408 C328,412 338,392 334,358 Z"
+          fill="#6D3E1F" stroke="#1E183E" stroke-width="8"/>
+
+    <!-- Cute plump round tail puff -->
+    <circle cx="114" cy="306" r="22" fill="url(#gBrown)" stroke="#1E183E" stroke-width="8"/>
+    <path d="M106,294 Q114,288 122,294" fill="none" stroke="#C88A5E" stroke-width="4.5"/>
+
+    <!-- Chubby warm-brown walking bear body -->
+    <path d="M126,286 C126,218 190,196 276,204 C338,210 368,252 362,306 C356,356 312,374 244,372 C172,370 126,342 126,286 Z"
+          fill="url(#gBrown)" stroke="#1E183E" stroke-width="9"/>
+
+    <!-- Soft tan belly patch -->
+    <path d="M206,338 C228,364 294,366 322,334 C332,322 332,304 316,296 C278,312 226,314 206,338 Z"
+          fill="url(#gTan)" opacity="0.92"/>
+
+    <!-- Soft highlight on back -->
+    <path d="M158,236 C194,214 238,212 272,222" fill="none" stroke="#C88A5E" stroke-width="10" opacity="0.65"/>
+
+    <!-- Near legs with cute rounded paws -->
+    <path d="M138,308 C126,346 128,396 144,412 C164,424 196,420 198,396 C200,374 192,354 188,334"
+          fill="url(#gBrown)" stroke="#1E183E" stroke-width="8.5"/>
+    <path d="M148,408 C164,412 184,412 192,402" fill="none" stroke="#C88A5E" stroke-width="5" opacity="0.6"/>
+    <path d="M174,404 L176,414 M186,401 L188,411" fill="none" stroke="#1E183E" stroke-width="4.5"/>
+
+    <path d="M266,310 C258,348 258,394 274,412 C294,424 326,420 328,396 C330,372 320,348 318,322"
+          fill="url(#gBrown)" stroke="#1E183E" stroke-width="8.5"/>
+    <path d="M300,404 L302,414 M313,401 L315,411" fill="none" stroke="#1E183E" stroke-width="4.5"/>
+
+    <!-- Big lovable bear head -->
+    <g transform="translate(322, 186)">
+      <!-- Round ears with inner tan -->
+      <circle cx="-54" cy="-58" r="28" fill="url(#gBrown)" stroke="#1E183E" stroke-width="8.5"/>
+      <circle cx="-54" cy="-56" r="14" fill="url(#gTan)"/>
+      <circle cx="54" cy="-56" r="28" fill="url(#gBrown)" stroke="#1E183E" stroke-width="8.5"/>
+      <circle cx="54" cy="-54" r="14" fill="url(#gTan)"/>
+
+      <!-- Rounded plump head silhouette -->
+      <ellipse cx="0" cy="0" rx="82" ry="74" fill="url(#gBrown)" stroke="#1E183E" stroke-width="9"/>
+      <!-- Soft top fur highlight -->
+      <path d="M-36,-54 Q0,-66 36,-54" fill="none" stroke="#C88A5E" stroke-width="8" opacity="0.55"/>
+
+      <!-- Cute eyes & rosy blush -->
+      <ellipse cx="-44.0" cy="16.0" rx="14" ry="9" fill="#F28C8C" opacity="0.58"/><ellipse cx="44.0" cy="16.0" rx="14" ry="9" fill="#F28C8C" opacity="0.58"/>
+      <circle cx="-30.0" cy="-8.0" r="10.5" fill="#1E183E"/><circle cx="-33.1" cy="-11.4" r="3.8" fill="#FFFFFF"/><circle cx="-27.4" cy="-5.4" r="1.7" fill="#FFFFFF"/><circle cx="30.0" cy="-8.0" r="10.5" fill="#1E183E"/><circle cx="26.9" cy="-11.4" r="3.8" fill="#FFFFFF"/><circle cx="32.6" cy="-5.4" r="1.7" fill="#FFFFFF"/>
+
+      <!-- Happy eyebrows -->
+      <path d="M-42,-30 Q-30,-38 -18,-30" fill="none" stroke="#1E183E" stroke-width="5"/>
+      <path d="M18,-30 Q30,-38 42,-30" fill="none" stroke="#1E183E" stroke-width="5"/>
+
+      <!-- Plump cream-tan snout -->
+      <ellipse cx="0" cy="22" rx="34" ry="26" fill="url(#gTan)" stroke="#1E183E" stroke-width="6.5"/>
+      <!-- Button nose -->
+      <path d="M-14,10 C-14,2 14,2 14,10 C14,18 6,24 0,24 C-6,24 -14,18 -14,10 Z" fill="#1E183E"/>
+      <ellipse cx="-4" cy="9" rx="5" ry="2.8" fill="#FFFFFF" opacity="0.75"/>
+      <!-- Smiling mouth -->
+      <path d="M0,24 L0,30" fill="none" stroke="#1E183E" stroke-width="5"/>
+      <path d="M-15,28 Q-6,40 0,30 Q6,40 15,28" fill="none" stroke="#1E183E" stroke-width="5.5"/>
+    </g>
+
+    <path d="M414.0,102.0 Q414.0,114.0 426.0,114.0 Q414.0,114.0 414.0,126.0 Q414.0,114.0 402.0,114.0 Q414.0,114.0 414.0,102.0 Z" fill="#FFAE1A" stroke="#1E183E" stroke-width="3.5"/>
+    </g></svg>

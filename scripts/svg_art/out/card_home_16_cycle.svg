@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs>
+  <linearGradient id="gMarigold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFD86B"/>
+    <stop offset="55%" stop-color="#FFAE1A"/>
+    <stop offset="100%" stop-color="#DE8200"/>
+  </linearGradient>
+  <linearGradient id="gMagenta" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF7AB1"/>
+    <stop offset="50%" stop-color="#E82E7B"/>
+    <stop offset="100%" stop-color="#B3195A"/>
+  </linearGradient>
+  <linearGradient id="gPeacock" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#5BDDF2"/>
+    <stop offset="55%" stop-color="#00A7C4"/>
+    <stop offset="100%" stop-color="#007388"/>
+  </linearGradient>
+  <linearGradient id="gGreen" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#69DF95"/>
+    <stop offset="55%" stop-color="#24B45E"/>
+    <stop offset="100%" stop-color="#157C3E"/>
+  </linearGradient>
+  <linearGradient id="gOrange" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF9F5A"/>
+    <stop offset="55%" stop-color="#F26A1B"/>
+    <stop offset="100%" stop-color="#B84305"/>
+  </linearGradient>
+  <linearGradient id="gRed" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF7A85"/>
+    <stop offset="55%" stop-color="#E53946"/>
+    <stop offset="100%" stop-color="#A91D2A"/>
+  </linearGradient>
+  <linearGradient id="gPurple" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#A98CFA"/>
+    <stop offset="100%" stop-color="#7851D9"/>
+  </linearGradient>
+  <linearGradient id="gBrown" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#C88A5E"/>
+    <stop offset="60%" stop-color="#A0643B"/>
+    <stop offset="100%" stop-color="#6D3E1F"/>
+  </linearGradient>
+  <linearGradient id="gSkin" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#ECB080"/>
+    <stop offset="100%" stop-color="#D9925D"/>
+  </linearGradient>
+  <linearGradient id="gSteel" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#EDF3F9"/>
+    <stop offset="50%" stop-color="#CBD6E2"/>
+    <stop offset="100%" stop-color="#8C9CB0"/>
+  </linearGradient>
+  <linearGradient id="gSky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#C8EEFC"/>
+    <stop offset="100%" stop-color="#82D4F5"/>
+  </linearGradient>
+  <linearGradient id="gCream" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFFFFF"/>
+    <stop offset="100%" stop-color="#F7EAD2"/>
+  </linearGradient>
+  <linearGradient id="gWood" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#F2C88B"/>
+    <stop offset="100%" stop-color="#C98A42"/>
+  </linearGradient>
+  <linearGradient id="gGold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFF099"/>
+    <stop offset="50%" stop-color="#FFC933"/>
+    <stop offset="100%" stop-color="#DE8A00"/>
+  </linearGradient>
+  <radialGradient id="gGlow" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#FFE680" stop-opacity="0.85"/>
+    <stop offset="65%" stop-color="#FFAE1A" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#FFAE1A" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<rect width="512" height="512" fill="#FFF9ED"/><ellipse cx="256" cy="414" rx="168" ry="17" fill="#EFE3CC"/><g stroke-linecap="round" stroke-linejoin="round">
+    <!-- Rear & Front cute marigold mudguards -->
+    <path d="M98,274 A84,84 0 0 1 198,256" fill="none" stroke="#1E183E" stroke-width="16"/>
+    <path d="M98,274 A84,84 0 0 1 198,256" fill="none" stroke="#FFAE1A" stroke-width="7"/>
+    <path d="M318,252 A84,84 0 0 1 404,258" fill="none" stroke="#1E183E" stroke-width="16"/>
+    <path d="M318,252 A84,84 0 0 1 404,258" fill="none" stroke="#FFAE1A" stroke-width="7"/>
+
+    <!-- Spoked plump wheels -->
+    <circle cx="144.0" cy="326.0" r="74.0" fill="none" stroke="#1E183E" stroke-width="20"/><circle cx="144.0" cy="326.0" r="74.0" fill="none" stroke="#3D3852" stroke-width="10"/><circle cx="144.0" cy="326.0" r="63.0" fill="none" stroke="#EDF3F9" stroke-width="7"/><circle cx="144.0" cy="326.0" r="63.0" fill="none" stroke="#1E183E" stroke-width="3.5"/><line x1="144.0" y1="326.0" x2="204.0" y2="326.0" stroke="#8C9CB0" stroke-width="4"/><line x1="144.0" y1="326.0" x2="186.4" y2="368.4" stroke="#8C9CB0" stroke-width="4"/><line x1="144.0" y1="326.0" x2="144.0" y2="386.0" stroke="#8C9CB0" stroke-width="4"/><line x1="144.0" y1="326.0" x2="101.6" y2="368.4" stroke="#8C9CB0" stroke-width="4"/><line x1="144.0" y1="326.0" x2="84.0" y2="326.0" stroke="#8C9CB0" stroke-width="4"/><line x1="144.0" y1="326.0" x2="101.6" y2="283.6" stroke="#8C9CB0" stroke-width="4"/><line x1="144.0" y1="326.0" x2="144.0" y2="266.0" stroke="#8C9CB0" stroke-width="4"/><line x1="144.0" y1="326.0" x2="186.4" y2="283.6" stroke="#8C9CB0" stroke-width="4"/><circle cx="144.0" cy="326.0" r="16" fill="url(#gMarigold)" stroke="#1E183E" stroke-width="6"/><circle cx="144.0" cy="326.0" r="6" fill="#FFF9ED" stroke="#1E183E" stroke-width="3.5"/>
+    <circle cx="368.0" cy="326.0" r="74.0" fill="none" stroke="#1E183E" stroke-width="20"/><circle cx="368.0" cy="326.0" r="74.0" fill="none" stroke="#3D3852" stroke-width="10"/><circle cx="368.0" cy="326.0" r="63.0" fill="none" stroke="#EDF3F9" stroke-width="7"/><circle cx="368.0" cy="326.0" r="63.0" fill="none" stroke="#1E183E" stroke-width="3.5"/><line x1="368.0" y1="326.0" x2="428.0" y2="326.0" stroke="#8C9CB0" stroke-width="4"/><line x1="368.0" y1="326.0" x2="410.4" y2="368.4" stroke="#8C9CB0" stroke-width="4"/><line x1="368.0" y1="326.0" x2="368.0" y2="386.0" stroke="#8C9CB0" stroke-width="4"/><line x1="368.0" y1="326.0" x2="325.6" y2="368.4" stroke="#8C9CB0" stroke-width="4"/><line x1="368.0" y1="326.0" x2="308.0" y2="326.0" stroke="#8C9CB0" stroke-width="4"/><line x1="368.0" y1="326.0" x2="325.6" y2="283.6" stroke="#8C9CB0" stroke-width="4"/><line x1="368.0" y1="326.0" x2="368.0" y2="266.0" stroke="#8C9CB0" stroke-width="4"/><line x1="368.0" y1="326.0" x2="410.4" y2="283.6" stroke="#8C9CB0" stroke-width="4"/><circle cx="368.0" cy="326.0" r="16" fill="url(#gMarigold)" stroke="#1E183E" stroke-width="6"/><circle cx="368.0" cy="326.0" r="6" fill="#FFF9ED" stroke="#1E183E" stroke-width="3.5"/>
+
+    <!-- Rear chainstay & seatstay + diamond frame in chunky rani magenta -->
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <!-- Outer ink outlines -->
+      <path d="M144,326 L248,326 L196,214 Z" stroke="#1E183E" stroke-width="26"/>
+      <path d="M248,326 L326,212 L196,214" stroke="#1E183E" stroke-width="26"/>
+      <path d="M368,326 L316,178" stroke="#1E183E" stroke-width="24"/>
+      <!-- Magenta inner frame fill -->
+      <path d="M144,326 L248,326 L196,214 Z" stroke="#E82E7B" stroke-width="12"/>
+      <path d="M248,326 L326,212 L196,214" stroke="#E82E7B" stroke-width="12"/>
+      <!-- Marigold front fork -->
+      <path d="M368,326 L316,178" stroke="#FFAE1A" stroke-width="11"/>
+      <!-- Small top frame sheen -->
+      <path d="M208,214 L310,212" stroke="#FF7AB1" stroke-width="4"/>
+    </g>
+
+    <!-- Seat post -->
+    <line x1="196" y1="214" x2="184" y2="178" stroke="#1E183E" stroke-width="18"/>
+    <line x1="196" y1="214" x2="184" y2="178" stroke="#EDF3F9" stroke-width="8"/>
+
+    <!-- Plump peacock-blue/teal seat cushion -->
+    <path d="M146,166 Q180,160 218,166 Q226,168 224,178 Q220,188 198,188 L156,184 Q140,182 140,174 Q140,168 146,166 Z"
+          fill="url(#gPeacock)" stroke="#1E183E" stroke-width="7.5"/>
+    <path d="M156,172 L204,172" fill="none" stroke="#B6F5FF" stroke-width="4"/>
+
+    <!-- Curved handlebars + cute golden bell -->
+    <path d="M316,180 L308,148 Q302,130 278,136" fill="none" stroke="#1E183E" stroke-width="20"/>
+    <path d="M316,180 L308,148 Q302,130 278,136" fill="none" stroke="#EDF3F9" stroke-width="9"/>
+    <!-- Teal grip -->
+    <path d="M286,134 L256,142" stroke="#1E183E" stroke-width="22"/>
+    <path d="M286,134 L256,142" stroke="#00A7C4" stroke-width="10"/>
+    <!-- Cute golden bell -->
+    <circle cx="304" cy="126" r="14" fill="url(#gGold)" stroke="#1E183E" stroke-width="6"/>
+    <circle cx="300" cy="122" r="4" fill="#FFFFFF"/>
+
+    <!-- Marigold chain guard oval -->
+    <path d="M144,310 L248,298 A28,28 0 0 1 248,354 L144,342 A16,16 0 0 1 144,310 Z"
+          fill="url(#gMarigold)" stroke="#1E183E" stroke-width="7"/>
+    <path d="M158,318 L234,310" fill="none" stroke="#FFF2B8" stroke-width="4.5"/>
+
+    <!-- Center crank & chunky pedal -->
+    <circle cx="248" cy="326" r="18" fill="url(#gPeacock)" stroke="#1E183E" stroke-width="6"/>
+    <line x1="248" y1="326" x2="266" y2="366" stroke="#1E183E" stroke-width="12"/>
+    <line x1="248" y1="326" x2="266" y2="366" stroke="#EDF3F9" stroke-width="5"/>
+    <rect x="248" y="362" width="38" height="14" rx="7" fill="url(#gMagenta)" stroke="#1E183E" stroke-width="5.5"/>
+
+    <!-- Re-draw wheel axle hubs cleanly on top of stays -->
+    <circle cx="144" cy="326" r="13" fill="url(#gMarigold)" stroke="#1E183E" stroke-width="5.5"/>
+    <circle cx="368" cy="326" r="13" fill="url(#gMarigold)" stroke="#1E183E" stroke-width="5.5"/>
+
+    <path d="M386.0,139.0 Q386.0,152.0 399.0,152.0 Q386.0,152.0 386.0,165.0 Q386.0,152.0 373.0,152.0 Q386.0,152.0 386.0,139.0 Z" fill="#FFAE1A" stroke="#1E183E" stroke-width="3.5"/>
+    </g></svg>

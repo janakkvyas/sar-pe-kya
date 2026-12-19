@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs>
+  <linearGradient id="gMarigold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFD86B"/>
+    <stop offset="55%" stop-color="#FFAE1A"/>
+    <stop offset="100%" stop-color="#DE8200"/>
+  </linearGradient>
+  <linearGradient id="gMagenta" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF7AB1"/>
+    <stop offset="50%" stop-color="#E82E7B"/>
+    <stop offset="100%" stop-color="#B3195A"/>
+  </linearGradient>
+  <linearGradient id="gPeacock" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#5BDDF2"/>
+    <stop offset="55%" stop-color="#00A7C4"/>
+    <stop offset="100%" stop-color="#007388"/>
+  </linearGradient>
+  <linearGradient id="gGreen" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#69DF95"/>
+    <stop offset="55%" stop-color="#24B45E"/>
+    <stop offset="100%" stop-color="#157C3E"/>
+  </linearGradient>
+  <linearGradient id="gOrange" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF9F5A"/>
+    <stop offset="55%" stop-color="#F26A1B"/>
+    <stop offset="100%" stop-color="#B84305"/>
+  </linearGradient>
+  <linearGradient id="gRed" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF7A85"/>
+    <stop offset="55%" stop-color="#E53946"/>
+    <stop offset="100%" stop-color="#A91D2A"/>
+  </linearGradient>
+  <linearGradient id="gPurple" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#A98CFA"/>
+    <stop offset="100%" stop-color="#7851D9"/>
+  </linearGradient>
+  <linearGradient id="gBrown" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#C88A5E"/>
+    <stop offset="60%" stop-color="#A0643B"/>
+    <stop offset="100%" stop-color="#6D3E1F"/>
+  </linearGradient>
+  <linearGradient id="gSkin" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#ECB080"/>
+    <stop offset="100%" stop-color="#D9925D"/>
+  </linearGradient>
+  <linearGradient id="gSteel" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#EDF3F9"/>
+    <stop offset="50%" stop-color="#CBD6E2"/>
+    <stop offset="100%" stop-color="#8C9CB0"/>
+  </linearGradient>
+  <linearGradient id="gSky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#C8EEFC"/>
+    <stop offset="100%" stop-color="#82D4F5"/>
+  </linearGradient>
+  <linearGradient id="gCream" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFFFFF"/>
+    <stop offset="100%" stop-color="#F7EAD2"/>
+  </linearGradient>
+  <linearGradient id="gWood" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#F2C88B"/>
+    <stop offset="100%" stop-color="#C98A42"/>
+  </linearGradient>
+  <linearGradient id="gGold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFF099"/>
+    <stop offset="50%" stop-color="#FFC933"/>
+    <stop offset="100%" stop-color="#DE8A00"/>
+  </linearGradient>
+  <radialGradient id="gGlow" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#FFE680" stop-opacity="0.85"/>
+    <stop offset="65%" stop-color="#FFAE1A" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#FFAE1A" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+
+    <defs>
+      <linearGradient id="gCrow" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#4A5182"/>
+        <stop offset="50%" stop-color="#29274A"/>
+        <stop offset="100%" stop-color="#17162C"/>
+      </linearGradient>
+      <linearGradient id="gCrowNeck" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#6A7094"/>
+        <stop offset="100%" stop-color="#414466"/>
+      </linearGradient>
+    </defs>
+    <rect width="512" height="512" fill="#FFF9ED"/><ellipse cx="256" cy="432" rx="110" ry="14" fill="#EFE3CC"/><g stroke-linecap="round" stroke-linejoin="round">
+    <!-- Leafy brown branch -->
+    <path d="M62,382 C164,344 316,326 452,324" fill="none" stroke="#1E183E" stroke-width="30"/>
+    <path d="M62,382 C164,344 316,326 452,324" fill="none" stroke="url(#gBrown)" stroke-width="18"/>
+    <path d="M84,368 C176,338 308,322 438,319" fill="none" stroke="#C88A5E" stroke-width="5" opacity="0.7"/>
+    <!-- Twig fork & leaves -->
+    <path d="M356,328 Q386,294 416,276" fill="none" stroke="#1E183E" stroke-width="16"/>
+    <path d="M356,328 Q386,294 416,276" fill="none" stroke="url(#gBrown)" stroke-width="9"/>
+    <g transform="translate(410.0,280.0) rotate(38.0)"><path d="M0,0 C20.0,-11.5 20.0,-35.9 0,-46.0 C-20.0,-35.9 -20.0,-11.5 0,0 Z" fill="url(#gGreen)" stroke="#1E183E" stroke-width="5.5"/><path d="M0,-6.9 L0,-35.0" fill="none" stroke="#157C3E" stroke-width="3.5"/></g>
+    <g transform="translate(406.0,286.0) rotate(98.0)"><path d="M0,0 C17.0,-10.0 17.0,-31.2 0,-40.0 C-17.0,-31.2 -17.0,-10.0 0,0 Z" fill="url(#gGreen)" stroke="#1E183E" stroke-width="5.5"/><path d="M0,-6.0 L0,-30.4" fill="none" stroke="#157C3E" stroke-width="3.5"/></g>
+    <g transform="translate(106.0,368.0) rotate(-42.0)"><path d="M0,0 C18.0,-10.5 18.0,-32.8 0,-42.0 C-18.0,-32.8 -18.0,-10.5 0,0 Z" fill="url(#gGreen)" stroke="#1E183E" stroke-width="5.5"/><path d="M0,-6.3 L0,-31.9" fill="none" stroke="#157C3E" stroke-width="3.5"/></g>
+    <g transform="translate(122.0,368.0) rotate(128.0)"><path d="M0,0 C15.0,-9.0 15.0,-28.1 0,-36.0 C-15.0,-28.1 -15.0,-9.0 0,0 Z" fill="url(#gGreen)" stroke="#1E183E" stroke-width="5.5"/><path d="M0,-5.4 L0,-27.4" fill="none" stroke="#157C3E" stroke-width="3.5"/></g>
+
+    <!-- Layered tail feathers going down-left -->
+    <path d="M196,290 C148,334 98,376 74,404 C88,414 114,408 134,394 C118,418 130,432 156,416 C188,396 226,350 238,312 Z"
+          fill="url(#gCrow)" stroke="#1E183E" stroke-width="8.5"/>
+    <path d="M198,310 C162,348 130,378 106,396" fill="none" stroke="#6273B8" stroke-width="5" opacity="0.75"/>
+    <path d="M214,322 C186,356 160,384 142,404" fill="none" stroke="#6273B8" stroke-width="4.5" opacity="0.65"/>
+
+    <!-- Gripping legs & claws behind/on branch -->
+    <path d="M242,304 L236,342 M278,302 L274,338" fill="none" stroke="#1E183E" stroke-width="11"/>
+    <path d="M222,342 C230,334 246,336 250,348 M260,338 C268,330 284,332 288,344"
+          fill="none" stroke="#1E183E" stroke-width="9"/>
+
+    <!-- Plump Indian crow body -->
+    <path d="M196,250 C196,188 248,162 294,180 C328,194 342,244 322,286 C298,330 234,338 206,304 C194,290 194,270 196,250 Z"
+          fill="url(#gCrow)" stroke="#1E183E" stroke-width="9"/>
+
+    <!-- Classic subtle charcoal-grey Indian house crow neck/chest collar -->
+    <path d="M240,180 C282,174 322,202 326,248 C302,258 264,252 246,232 C230,214 228,196 240,180 Z"
+          fill="url(#gCrowNeck)" opacity="0.92"/>
+
+    <!-- Layered scalloped wing with soft blue sheen -->
+    <path d="M174,234 C194,198 250,206 276,242 C288,260 278,282 260,290 C244,298 232,292 222,304 C204,322 170,320 154,306 C174,284 158,264 174,234 Z"
+          fill="url(#gCrow)" stroke="#1E183E" stroke-width="8.5"/>
+    <path d="M194,238 C222,228 246,238 258,256" fill="none" stroke="#6E84D4" stroke-width="6.5" opacity="0.8"/>
+    <path d="M188,262 C214,258 236,264 248,278" fill="none" stroke="#6E84D4" stroke-width="5.5" opacity="0.72"/>
+    <path d="M178,288 C196,284 214,286 226,294" fill="none" stroke="#6E84D4" stroke-width="4.5" opacity="0.65"/>
+
+    <!-- Cute claw tips wrapped over front of branch -->
+    <circle cx="228" cy="341" r="6" fill="#464463" stroke="#1E183E" stroke-width="4.5"/>
+    <circle cx="242" cy="340" r="6" fill="#464463" stroke="#1E183E" stroke-width="4.5"/>
+    <circle cx="266" cy="336" r="6" fill="#464463" stroke="#1E183E" stroke-width="4.5"/>
+    <circle cx="280" cy="335" r="6" fill="#464463" stroke="#1E183E" stroke-width="4.5"/>
+
+    <!-- Big cute tilted head -->
+    <g transform="translate(292, 162) rotate(-8)">
+      <!-- Open chirping bright yellow-orange beak -->
+      <path d="M46,-6 C76,-28 112,-22 122,-8 C98,2 72,8 46,6 Z"
+            fill="url(#gMarigold)" stroke="#1E183E" stroke-width="7.5"/>
+      <path d="M46,8 C74,26 102,28 114,16 C92,8 70,4 46,4 Z"
+            fill="url(#gOrange)" stroke="#1E183E" stroke-width="7.5"/>
+      <!-- Tiny happy red-pink tongue -->
+      <path d="M54,4 Q72,10 82,4 Q66,-2 54,4 Z" fill="#FF7AB1"/>
+
+      <!-- Head dome -->
+      <ellipse cx="0" cy="0" rx="62" ry="56" fill="url(#gCrow)" stroke="#1E183E" stroke-width="9"/>
+      <!-- Soft indigo sheen highlight -->
+      <path d="M-36,-28 C-14,-48 18,-48 36,-32" fill="none" stroke="#6F86D8" stroke-width="8.5" opacity="0.72"/>
+      <!-- Cute tuft feather -->
+      <path d="M-24,-50 Q-34,-72 -12,-58 Q-12,-76 6,-56" fill="url(#gCrow)" stroke="#1E183E" stroke-width="7"/>
+
+      <!-- Cheerful bright smiling eye -->
+      <ellipse cx="22" cy="-6" rx="18" ry="18" fill="#FFFFFF" stroke="#1E183E" stroke-width="5.5"/>
+      <circle cx="26" cy="-7" r="10.5" fill="#1E183E"/>
+      <circle cx="22" cy="-12" r="4.2" fill="#FFFFFF"/>
+      <circle cx="30" cy="-2" r="2" fill="#FFFFFF"/>
+      <ellipse cx="22" cy="18" rx="11" ry="6.5" fill="#F28C8C" opacity="0.55"/>
+    </g>
+
+    <!-- Playful caw/chirp sound arcs -->
+    <path d="M424,116 Q442,130 434,152" fill="none" stroke="#FFAE1A" stroke-width="7"/>
+    <path d="M442,100 Q468,124 456,158" fill="none" stroke="#F26A1B" stroke-width="7"/>
+    <path d="M136.0,121.0 Q136.0,134.0 149.0,134.0 Q136.0,134.0 136.0,147.0 Q136.0,134.0 123.0,134.0 Q136.0,134.0 136.0,121.0 Z" fill="#FFAE1A" stroke="#1E183E" stroke-width="3.5"/>
+    </g></svg>

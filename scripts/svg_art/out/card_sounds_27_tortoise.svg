@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs>
+  <linearGradient id="gMarigold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFD86B"/>
+    <stop offset="55%" stop-color="#FFAE1A"/>
+    <stop offset="100%" stop-color="#DE8200"/>
+  </linearGradient>
+  <linearGradient id="gMagenta" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF7AB1"/>
+    <stop offset="50%" stop-color="#E82E7B"/>
+    <stop offset="100%" stop-color="#B3195A"/>
+  </linearGradient>
+  <linearGradient id="gPeacock" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#5BDDF2"/>
+    <stop offset="55%" stop-color="#00A7C4"/>
+    <stop offset="100%" stop-color="#007388"/>
+  </linearGradient>
+  <linearGradient id="gGreen" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#69DF95"/>
+    <stop offset="55%" stop-color="#24B45E"/>
+    <stop offset="100%" stop-color="#157C3E"/>
+  </linearGradient>
+  <linearGradient id="gOrange" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF9F5A"/>
+    <stop offset="55%" stop-color="#F26A1B"/>
+    <stop offset="100%" stop-color="#B84305"/>
+  </linearGradient>
+  <linearGradient id="gRed" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF7A85"/>
+    <stop offset="55%" stop-color="#E53946"/>
+    <stop offset="100%" stop-color="#A91D2A"/>
+  </linearGradient>
+  <linearGradient id="gPurple" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#A98CFA"/>
+    <stop offset="100%" stop-color="#7851D9"/>
+  </linearGradient>
+  <linearGradient id="gBrown" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#C88A5E"/>
+    <stop offset="60%" stop-color="#A0643B"/>
+    <stop offset="100%" stop-color="#6D3E1F"/>
+  </linearGradient>
+  <linearGradient id="gSkin" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#ECB080"/>
+    <stop offset="100%" stop-color="#D9925D"/>
+  </linearGradient>
+  <linearGradient id="gSteel" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#EDF3F9"/>
+    <stop offset="50%" stop-color="#CBD6E2"/>
+    <stop offset="100%" stop-color="#8C9CB0"/>
+  </linearGradient>
+  <linearGradient id="gSky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#C8EEFC"/>
+    <stop offset="100%" stop-color="#82D4F5"/>
+  </linearGradient>
+  <linearGradient id="gCream" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFFFFF"/>
+    <stop offset="100%" stop-color="#F7EAD2"/>
+  </linearGradient>
+  <linearGradient id="gWood" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#F2C88B"/>
+    <stop offset="100%" stop-color="#C98A42"/>
+  </linearGradient>
+  <linearGradient id="gGold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFF099"/>
+    <stop offset="50%" stop-color="#FFC933"/>
+    <stop offset="100%" stop-color="#DE8A00"/>
+  </linearGradient>
+  <radialGradient id="gGlow" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#FFE680" stop-opacity="0.85"/>
+    <stop offset="65%" stop-color="#FFAE1A" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#FFAE1A" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+
+    <defs>
+      <linearGradient id="gTurtleSkin" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#9BE083"/>
+        <stop offset="100%" stop-color="#53A44B"/>
+      </linearGradient>
+    </defs>
+    <rect width="512" height="512" fill="#FFF9ED"/><ellipse cx="256" cy="414" rx="154" ry="18" fill="#EFE3CC"/><g stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="256" cy="404" rx="148.0" ry="22" fill="url(#gGreen)" stroke="#1E183E" stroke-width="7"/><path d="M174.6,396 Q159.8,370 185.0,382" fill="none" stroke="#157C3E" stroke-width="5.5"/><path d="M330.0,396 Q347.8,372 318.2,384" fill="none" stroke="#157C3E" stroke-width="5.5"/>
+    <circle cx="104.1" cy="392.0" r="5.5" fill="#FFAE1A" stroke="#1E183E" stroke-width="3.5"/><circle cx="101.7" cy="397.7" r="5.5" fill="#FFAE1A" stroke="#1E183E" stroke-width="3.5"/><circle cx="96.0" cy="400.1" r="5.5" fill="#FFAE1A" stroke="#1E183E" stroke-width="3.5"/><circle cx="90.3" cy="397.7" r="5.5" fill="#FFAE1A" stroke="#1E183E" stroke-width="3.5"/><circle cx="87.9" cy="392.0" r="5.5" fill="#FFAE1A" stroke="#1E183E" stroke-width="3.5"/><circle cx="90.3" cy="386.3" r="5.5" fill="#FFAE1A" stroke="#1E183E" stroke-width="3.5"/><circle cx="96.0" cy="383.9" r="5.5" fill="#FFAE1A" stroke="#1E183E" stroke-width="3.5"/><circle cx="101.7" cy="386.3" r="5.5" fill="#FFAE1A" stroke="#1E183E" stroke-width="3.5"/><circle cx="96.0" cy="392.0" r="6.0" fill="#F26A1B" stroke="#1E183E" stroke-width="3.5"/>
+    <circle cx="424.8" cy="390.0" r="4.6" fill="#FFD86B" stroke="#1E183E" stroke-width="3.5"/><circle cx="422.8" cy="394.8" r="4.6" fill="#FFD86B" stroke="#1E183E" stroke-width="3.5"/><circle cx="418.0" cy="396.8" r="4.6" fill="#FFD86B" stroke="#1E183E" stroke-width="3.5"/><circle cx="413.2" cy="394.8" r="4.6" fill="#FFD86B" stroke="#1E183E" stroke-width="3.5"/><circle cx="411.2" cy="390.0" r="4.6" fill="#FFD86B" stroke="#1E183E" stroke-width="3.5"/><circle cx="413.2" cy="385.2" r="4.6" fill="#FFD86B" stroke="#1E183E" stroke-width="3.5"/><circle cx="418.0" cy="383.2" r="4.6" fill="#FFD86B" stroke="#1E183E" stroke-width="3.5"/><circle cx="422.8" cy="385.2" r="4.6" fill="#FFD86B" stroke="#1E183E" stroke-width="3.5"/><circle cx="418.0" cy="390.0" r="5.1" fill="#F26A1B" stroke="#1E183E" stroke-width="3.5"/>
+
+    <!-- Far stubby legs -->
+    <path d="M188,338 C184,366 184,388 198,392 C214,394 222,374 222,344 Z"
+          fill="#157C3E" stroke="#1E183E" stroke-width="8"/>
+    <path d="M306,338 C306,368 310,388 326,390 C342,390 348,370 342,340 Z"
+          fill="#157C3E" stroke="#1E183E" stroke-width="8"/>
+
+    <!-- Little stubby wagging tail -->
+    <path d="M118,322 C96,320 82,310 86,330 C92,346 112,348 128,342 Z"
+          fill="url(#gTurtleSkin)" stroke="#1E183E" stroke-width="7.5"/>
+
+    <!-- Happy extended neck & head -->
+    <path d="M332,304 C364,296 382,272 388,248 L412,268 C406,306 382,334 334,340 Z"
+          fill="url(#gTurtleSkin)" stroke="#1E183E" stroke-width="8.5"/>
+
+    <!-- Cream-tan rounded underbelly -->
+    <path d="M126,332 C164,358 310,358 348,332 L344,316 L130,316 Z"
+          fill="url(#gWood)" stroke="#1E183E" stroke-width="8"/>
+
+    <!-- High plump domed tortoise shell -->
+    <path d="M114,316 C114,198 182,158 242,158 C302,158 366,198 366,316 Z"
+          fill="url(#gGreen)" stroke="#1E183E" stroke-width="9"/>
+
+    <!-- Neat hexagonal marigold & emerald patterned shell plates -->
+    <!-- Center top hex plate -->
+    <polygon points="240,180 282,202 282,248 240,268 198,248 198,202"
+             fill="url(#gMarigold)" stroke="#1E183E" stroke-width="7"/>
+    <polygon points="240,196 266,210 266,240 240,252 214,240 214,210"
+             fill="#69DF95" opacity="0.45"/>
+
+    <!-- Left side hex plate -->
+    <polygon points="150,236 184,212 198,248 186,292 146,292 132,264"
+             fill="#24B45E" stroke="#1E183E" stroke-width="7"/>
+    <polygon points="156,246 178,232 186,252 178,278 154,278 146,262"
+             fill="#FFAE1A" opacity="0.88"/>
+
+    <!-- Right side hex plate -->
+    <polygon points="330,236 296,212 282,248 294,292 334,292 348,264"
+             fill="#24B45E" stroke="#1E183E" stroke-width="7"/>
+    <polygon points="324,246 302,232 294,252 302,278 326,278 334,262"
+             fill="#FFAE1A" opacity="0.88"/>
+
+    <!-- Lower connecting plates -->
+    <path d="M198,248 L240,268 L282,248 L294,294 L186,294 Z"
+          fill="#00A7C4" stroke="#1E183E" stroke-width="7"/>
+    <circle cx="240" cy="278" r="10" fill="#FFD86B"/>
+
+    <!-- Shell dome glossy highlight -->
+    <path d="M168,202 C194,174 226,166 254,168" fill="none" stroke="#FFFFFF" stroke-width="9" opacity="0.45"/>
+
+    <!-- Thick scalloped marigold bottom rim skirt -->
+    <path d="M104,312 C104,298 122,294 142,298 C166,292 186,298 206,294 C228,298 250,294 274,298 C298,294 318,298 340,294 C362,294 374,300 374,314 C374,328 358,334 342,334 L132,334 C114,334 104,324 104,312 Z"
+          fill="url(#gMarigold)" stroke="#1E183E" stroke-width="8"/>
+
+    <!-- Near stubby cute legs with tiny toenails -->
+    <path d="M142,326 C134,358 138,390 154,398 C172,406 196,400 198,378 C200,358 196,342 192,328 Z"
+          fill="url(#gTurtleSkin)" stroke="#1E183E" stroke-width="8.5"/>
+    <path d="M174,392 C178,386 184,386 186,394 M186,388 C190,382 195,382 196,390"
+          fill="none" stroke="#FFFFFF" stroke-width="4.5"/>
+
+    <path d="M276,328 C272,360 278,392 296,398 C316,404 338,396 338,374 C338,354 332,340 326,326 Z"
+          fill="url(#gTurtleSkin)" stroke="#1E183E" stroke-width="8.5"/>
+    <path d="M314,392 C318,386 324,386 326,394 M326,388 C330,382 335,382 336,390"
+          fill="none" stroke="#FFFFFF" stroke-width="4.5"/>
+
+    <!-- Adorable tortoise head -->
+    <g transform="translate(404, 240)">
+      <ellipse cx="0" cy="0" rx="44" ry="38" fill="url(#gTurtleSkin)" stroke="#1E183E" stroke-width="8.5"/>
+      <path d="M-22,-22 Q0,-32 22,-22" fill="none" stroke="#C5F5A8" stroke-width="6" opacity="0.7"/>
+      <circle cx="14" cy="-6" r="8.5" fill="#1E183E"/>
+      <circle cx="11" cy="-9" r="3.4" fill="#FFFFFF"/>
+      <ellipse cx="18" cy="12" rx="10" ry="6" fill="#F28C8C" opacity="0.65"/>
+      <circle cx="32" cy="2" r="2.6" fill="#1E183E"/>
+      <path d="M14,18 Q28,28 40,14" fill="none" stroke="#1E183E" stroke-width="5"/>
+    </g>
+    </g></svg>

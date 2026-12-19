@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs>
+  <linearGradient id="gMarigold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFD86B"/>
+    <stop offset="55%" stop-color="#FFAE1A"/>
+    <stop offset="100%" stop-color="#DE8200"/>
+  </linearGradient>
+  <linearGradient id="gMagenta" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF7AB1"/>
+    <stop offset="50%" stop-color="#E82E7B"/>
+    <stop offset="100%" stop-color="#B3195A"/>
+  </linearGradient>
+  <linearGradient id="gPeacock" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#5BDDF2"/>
+    <stop offset="55%" stop-color="#00A7C4"/>
+    <stop offset="100%" stop-color="#007388"/>
+  </linearGradient>
+  <linearGradient id="gGreen" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#69DF95"/>
+    <stop offset="55%" stop-color="#24B45E"/>
+    <stop offset="100%" stop-color="#157C3E"/>
+  </linearGradient>
+  <linearGradient id="gOrange" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF9F5A"/>
+    <stop offset="55%" stop-color="#F26A1B"/>
+    <stop offset="100%" stop-color="#B84305"/>
+  </linearGradient>
+  <linearGradient id="gRed" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF7A85"/>
+    <stop offset="55%" stop-color="#E53946"/>
+    <stop offset="100%" stop-color="#A91D2A"/>
+  </linearGradient>
+  <linearGradient id="gPurple" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#A98CFA"/>
+    <stop offset="100%" stop-color="#7851D9"/>
+  </linearGradient>
+  <linearGradient id="gBrown" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#C88A5E"/>
+    <stop offset="60%" stop-color="#A0643B"/>
+    <stop offset="100%" stop-color="#6D3E1F"/>
+  </linearGradient>
+  <linearGradient id="gSkin" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#ECB080"/>
+    <stop offset="100%" stop-color="#D9925D"/>
+  </linearGradient>
+  <linearGradient id="gSteel" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#EDF3F9"/>
+    <stop offset="50%" stop-color="#CBD6E2"/>
+    <stop offset="100%" stop-color="#8C9CB0"/>
+  </linearGradient>
+  <linearGradient id="gSky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#C8EEFC"/>
+    <stop offset="100%" stop-color="#82D4F5"/>
+  </linearGradient>
+  <linearGradient id="gCream" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFFFFF"/>
+    <stop offset="100%" stop-color="#F7EAD2"/>
+  </linearGradient>
+  <linearGradient id="gWood" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#F2C88B"/>
+    <stop offset="100%" stop-color="#C98A42"/>
+  </linearGradient>
+  <linearGradient id="gGold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFF099"/>
+    <stop offset="50%" stop-color="#FFC933"/>
+    <stop offset="100%" stop-color="#DE8A00"/>
+  </linearGradient>
+  <radialGradient id="gGlow" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#FFE680" stop-opacity="0.85"/>
+    <stop offset="65%" stop-color="#FFAE1A" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#FFAE1A" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+
+    <defs>
+      <radialGradient id="gCookie" cx="38%" cy="34%" r="70%">
+        <stop offset="0%" stop-color="#FFE196"/>
+        <stop offset="58%" stop-color="#EDA84C"/>
+        <stop offset="100%" stop-color="#B96F24"/>
+      </radialGradient>
+    </defs>
+    <rect width="512" height="512" fill="#FFF9ED"/><ellipse cx="256" cy="424" rx="128" ry="15" fill="#EFE3CC"/><g stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(256,252) rotate(-10)">
+      <!-- Thick 3D biscuit underside crust -->
+      <g transform="translate(8,18)">
+        <path d="M137.4,0.0 Q151.1,34.5 123.8,59.6 Q121.2,96.6 85.7,107.5 Q67.3,139.7 30.6,134.0 Q0.0,155.0 -30.6,134.0 Q-67.3,139.7 -85.7,107.5 Q-121.2,96.6 -123.8,59.6 Q-151.1,34.5 -137.4,0.0 Q-151.1,-34.5 -123.8,-59.6 Q-121.2,-96.6 -85.7,-107.5 Q-67.3,-139.7 -30.6,-134.0 Q-0.0,-155.0 30.6,-134.0 Q67.3,-139.7 85.7,-107.5 Q121.2,-96.6 123.8,-59.6 Q151.1,-34.5 137.4,-0.0 Z" fill="#6D3E1F" stroke="#1E183E" stroke-width="9"/>
+      </g>
+
+      <!-- Main golden-brown scalloped cookie top -->
+      <path d="M137.4,0.0 Q151.1,34.5 123.8,59.6 Q121.2,96.6 85.7,107.5 Q67.3,139.7 30.6,134.0 Q0.0,155.0 -30.6,134.0 Q-67.3,139.7 -85.7,107.5 Q-121.2,96.6 -123.8,59.6 Q-151.1,34.5 -137.4,0.0 Q-151.1,-34.5 -123.8,-59.6 Q-121.2,-96.6 -85.7,-107.5 Q-67.3,-139.7 -30.6,-134.0 Q-0.0,-155.0 30.6,-134.0 Q67.3,-139.7 85.7,-107.5 Q121.2,-96.6 123.8,-59.6 Q151.1,-34.5 137.4,-0.0 Z" fill="url(#gCookie)" stroke="#1E183E" stroke-width="9"/>
+
+      <!-- Warm inner baked ring groove -->
+      <circle cx="0" cy="0" r="110" fill="none" stroke="#A0643B" stroke-width="5" opacity="0.45" stroke-dasharray="14 14"/>
+
+      <!-- Warm upper-left crust highlight -->
+      <path d="M-92,-56 A106,106 0 0 1 -16,-106" fill="none" stroke="#FFF4C8" stroke-width="11" opacity="0.78"/>
+
+      <!-- Cute neat dimple dots -->
+      <circle cx="-32" cy="-84" r="4.5" fill="#9E5B1C" opacity="0.72"/><circle cx="58" cy="-56" r="4.5" fill="#9E5B1C" opacity="0.72"/><circle cx="92" cy="34" r="4.5" fill="#9E5B1C" opacity="0.72"/><circle cx="-96" cy="-24" r="4.5" fill="#9E5B1C" opacity="0.72"/><circle cx="-64" cy="78" r="4.5" fill="#9E5B1C" opacity="0.72"/><circle cx="18" cy="92" r="4.5" fill="#9E5B1C" opacity="0.72"/>
+
+      <!-- Yummy chunky chocolate chips -->
+      <g transform="translate(-56,-48) rotate(-20)"><ellipse cx="0" cy="0" rx="16" ry="12" fill="#6D3E1F" stroke="#1E183E" stroke-width="5"/><ellipse cx="-4" cy="-3" rx="5.6" ry="3.4" fill="#A6744E"/></g><g transform="translate(16,-68) rotate(24)"><ellipse cx="0" cy="0" rx="15" ry="11" fill="#6D3E1F" stroke="#1E183E" stroke-width="5"/><ellipse cx="-4" cy="-3" rx="5.2" ry="3.1" fill="#A6744E"/></g><g transform="translate(72,-16) rotate(12)"><ellipse cx="0" cy="0" rx="16" ry="12" fill="#6D3E1F" stroke="#1E183E" stroke-width="5"/><ellipse cx="-4" cy="-3" rx="5.6" ry="3.4" fill="#A6744E"/></g><g transform="translate(-74,28) rotate(-32)"><ellipse cx="0" cy="0" rx="15" ry="12" fill="#6D3E1F" stroke="#1E183E" stroke-width="5"/><ellipse cx="-4" cy="-3" rx="5.2" ry="3.4" fill="#A6744E"/></g><g transform="translate(-8,-4) rotate(8)"><ellipse cx="0" cy="0" rx="18" ry="13" fill="#6D3E1F" stroke="#1E183E" stroke-width="5"/><ellipse cx="-4" cy="-3" rx="6.3" ry="3.6" fill="#A6744E"/></g><g transform="translate(46,48) rotate(-16)"><ellipse cx="0" cy="0" rx="16" ry="12" fill="#6D3E1F" stroke="#1E183E" stroke-width="5"/><ellipse cx="-4" cy="-3" rx="5.6" ry="3.4" fill="#A6744E"/></g><g transform="translate(-24,72) rotate(28)"><ellipse cx="0" cy="0" rx="15" ry="11" fill="#6D3E1F" stroke="#1E183E" stroke-width="5"/><ellipse cx="-4" cy="-3" rx="5.2" ry="3.1" fill="#A6744E"/></g>
+    </g>
+
+    <path d="M414.0,121.0 Q414.0,134.0 427.0,134.0 Q414.0,134.0 414.0,147.0 Q414.0,134.0 401.0,134.0 Q414.0,134.0 414.0,121.0 Z" fill="#FFAE1A" stroke="#1E183E" stroke-width="3.5"/>
+    <path d="M96.0,335.0 Q96.0,346.0 107.0,346.0 Q96.0,346.0 96.0,357.0 Q96.0,346.0 85.0,346.0 Q96.0,346.0 96.0,335.0 Z" fill="#FF9F5A" stroke="#1E183E" stroke-width="3.5"/>
+    </g></svg>

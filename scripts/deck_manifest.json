@@ -1,0 +1,2271 @@
+[
+  {
+    "id": "sounds",
+    "name": "Animal Sounds",
+    "tip": "Make the sound!",
+    "color": "#f76707",
+    "isToddler": true,
+    "cards": [
+      {
+        "emoji": "🐮",
+        "word": "Cow",
+        "hint": "Mooo!"
+      },
+      {
+        "emoji": "🐶",
+        "word": "Dog",
+        "hint": "Bhow bhow!"
+      },
+      {
+        "emoji": "🐱",
+        "word": "Cat",
+        "hint": "Meow!"
+      },
+      {
+        "emoji": "🦁",
+        "word": "Lion",
+        "hint": "ROAR!"
+      },
+      {
+        "emoji": "🐵",
+        "word": "Monkey",
+        "hint": "Hoo hoo haa haa!"
+      },
+      {
+        "emoji": "🐘",
+        "word": "Elephant",
+        "hint": "Swing your trunk!"
+      },
+      {
+        "emoji": "🐸",
+        "word": "Frog",
+        "hint": "Tarr tarr… jump!"
+      },
+      {
+        "emoji": "🦆",
+        "word": "Duck",
+        "hint": "Quack quack!"
+      },
+      {
+        "emoji": "🐔",
+        "word": "Hen",
+        "hint": "Kukdoo-koo!"
+      },
+      {
+        "emoji": "🐑",
+        "word": "Sheep",
+        "hint": "Baa baa!"
+      },
+      {
+        "emoji": "🐴",
+        "word": "Horse",
+        "hint": "Tabdak tabdak!"
+      },
+      {
+        "emoji": "🐍",
+        "word": "Snake",
+        "hint": "Ssssss!"
+      },
+      {
+        "emoji": "🐝",
+        "word": "Bee",
+        "hint": "Bzzzz!"
+      },
+      {
+        "emoji": "🐦",
+        "word": "Bird",
+        "hint": "Chi chi… flap!"
+      },
+      {
+        "emoji": "🐐",
+        "word": "Goat",
+        "hint": "Mehh mehh!"
+      },
+      {
+        "emoji": "🐯",
+        "word": "Tiger",
+        "hint": "Grrr!"
+      },
+      {
+        "emoji": "🦉",
+        "word": "Owl",
+        "hint": "Hoot hoot!"
+      },
+      {
+        "emoji": "🐭",
+        "word": "Mouse",
+        "hint": "Chu chu!"
+      },
+      {
+        "emoji": "🐷",
+        "word": "Pig",
+        "hint": "Oink oink!"
+      },
+      {
+        "emoji": "🦚",
+        "word": "Peacock",
+        "hint": "Open your feathers & dance"
+      },
+      {
+        "emoji": "🐰",
+        "word": "Rabbit",
+        "hint": "Hop hop hop!"
+      },
+      {
+        "emoji": "🐟",
+        "word": "Fish",
+        "hint": "Swim & blub blub"
+      },
+      {
+        "emoji": "🐻",
+        "word": "Bear",
+        "hint": "Big growl, big walk"
+      },
+      {
+        "emoji": "🐦‍⬛",
+        "word": "Crow",
+        "hint": "Kaw kaw!"
+      },
+      {
+        "emoji": "🐫",
+        "word": "Camel",
+        "hint": "Slow wobbly walk"
+      },
+      {
+        "emoji": "🦜",
+        "word": "Parrot",
+        "hint": "Mitthu mitthu!"
+      },
+      {
+        "emoji": "🐢",
+        "word": "Tortoise",
+        "hint": "Sloooow walk"
+      },
+      {
+        "emoji": "🦋",
+        "word": "Butterfly",
+        "hint": "Flutter your hands"
+      }
+    ]
+  },
+  {
+    "id": "actions",
+    "name": "Do the Action",
+    "tip": "No talking, just act",
+    "color": "#e64980",
+    "isToddler": true,
+    "cards": [
+      {
+        "emoji": "🪥",
+        "word": "Brushing teeth",
+        "hint": null
+      },
+      {
+        "emoji": "😴",
+        "word": "Sleeping",
+        "hint": null
+      },
+      {
+        "emoji": "👏",
+        "word": "Clapping",
+        "hint": null
+      },
+      {
+        "emoji": "🦘",
+        "word": "Jumping",
+        "hint": null
+      },
+      {
+        "emoji": "💃",
+        "word": "Dancing",
+        "hint": null
+      },
+      {
+        "emoji": "🛁",
+        "word": "Taking a bath",
+        "hint": null
+      },
+      {
+        "emoji": "🍽️",
+        "word": "Eating",
+        "hint": null
+      },
+      {
+        "emoji": "🥛",
+        "word": "Drinking milk",
+        "hint": null
+      },
+      {
+        "emoji": "😭",
+        "word": "Crying",
+        "hint": null
+      },
+      {
+        "emoji": "😂",
+        "word": "Laughing",
+        "hint": null
+      },
+      {
+        "emoji": "🏃",
+        "word": "Running",
+        "hint": null
+      },
+      {
+        "emoji": "👋",
+        "word": "Saying bye-bye",
+        "hint": null
+      },
+      {
+        "emoji": "🙏",
+        "word": "Namaste",
+        "hint": null
+      },
+      {
+        "emoji": "🤧",
+        "word": "Sneezing",
+        "hint": null
+      },
+      {
+        "emoji": "🥱",
+        "word": "Yawning",
+        "hint": null
+      },
+      {
+        "emoji": "🫧",
+        "word": "Blowing bubbles",
+        "hint": null
+      },
+      {
+        "emoji": "⚽",
+        "word": "Kicking a ball",
+        "hint": null
+      },
+      {
+        "emoji": "📞",
+        "word": "Talking on the phone",
+        "hint": null
+      },
+      {
+        "emoji": "🚗",
+        "word": "Driving a car",
+        "hint": null
+      },
+      {
+        "emoji": "🧹",
+        "word": "Sweeping the floor",
+        "hint": null
+      },
+      {
+        "emoji": "🤗",
+        "word": "Giving a hug",
+        "hint": null
+      },
+      {
+        "emoji": "😘",
+        "word": "Flying kiss",
+        "hint": null
+      },
+      {
+        "emoji": "🙈",
+        "word": "Peek-a-boo",
+        "hint": null
+      },
+      {
+        "emoji": "🧼",
+        "word": "Washing hands",
+        "hint": null
+      },
+      {
+        "emoji": "👟",
+        "word": "Wearing shoes",
+        "hint": null
+      },
+      {
+        "emoji": "📖",
+        "word": "Reading a book",
+        "hint": null
+      },
+      {
+        "emoji": "🎈",
+        "word": "Blowing a balloon",
+        "hint": null
+      },
+      {
+        "emoji": "🪁",
+        "word": "Flying a kite",
+        "hint": null
+      },
+      {
+        "emoji": "🚲",
+        "word": "Riding a cycle",
+        "hint": null
+      },
+      {
+        "emoji": "🥁",
+        "word": "Playing the drum",
+        "hint": null
+      },
+      {
+        "emoji": "🎂",
+        "word": "Blowing birthday candles",
+        "hint": null
+      },
+      {
+        "emoji": "💇",
+        "word": "Combing hair",
+        "hint": null
+      }
+    ]
+  },
+  {
+    "id": "home",
+    "name": "Things I Know",
+    "tip": "Point, show or describe",
+    "color": "#12b886",
+    "isToddler": true,
+    "cards": [
+      {
+        "emoji": "⚽",
+        "word": "Ball",
+        "hint": null
+      },
+      {
+        "emoji": "🥄",
+        "word": "Spoon",
+        "hint": null
+      },
+      {
+        "emoji": "👟",
+        "word": "Shoes",
+        "hint": null
+      },
+      {
+        "emoji": "🌀",
+        "word": "Fan",
+        "hint": null
+      },
+      {
+        "emoji": "📺",
+        "word": "TV",
+        "hint": null
+      },
+      {
+        "emoji": "📱",
+        "word": "Phone",
+        "hint": null
+      },
+      {
+        "emoji": "🛏️",
+        "word": "Bed",
+        "hint": null
+      },
+      {
+        "emoji": "🚪",
+        "word": "Door",
+        "hint": null
+      },
+      {
+        "emoji": "🪑",
+        "word": "Chair",
+        "hint": null
+      },
+      {
+        "emoji": "🧸",
+        "word": "Teddy bear",
+        "hint": null
+      },
+      {
+        "emoji": "🚗",
+        "word": "Car",
+        "hint": null
+      },
+      {
+        "emoji": "🚌",
+        "word": "Bus",
+        "hint": null
+      },
+      {
+        "emoji": "🚂",
+        "word": "Train",
+        "hint": null
+      },
+      {
+        "emoji": "✈️",
+        "word": "Aeroplane",
+        "hint": null
+      },
+      {
+        "emoji": "🛺",
+        "word": "Auto rickshaw",
+        "hint": null
+      },
+      {
+        "emoji": "🚲",
+        "word": "Cycle",
+        "hint": null
+      },
+      {
+        "emoji": "🌙",
+        "word": "Moon",
+        "hint": "Chanda mama"
+      },
+      {
+        "emoji": "☀️",
+        "word": "Sun",
+        "hint": null
+      },
+      {
+        "emoji": "⭐",
+        "word": "Star",
+        "hint": null
+      },
+      {
+        "emoji": "🌧️",
+        "word": "Rain",
+        "hint": null
+      },
+      {
+        "emoji": "🌳",
+        "word": "Tree",
+        "hint": null
+      },
+      {
+        "emoji": "🌸",
+        "word": "Flower",
+        "hint": null
+      },
+      {
+        "emoji": "☂️",
+        "word": "Umbrella",
+        "hint": null
+      },
+      {
+        "emoji": "🕶️",
+        "word": "Glasses",
+        "hint": null
+      },
+      {
+        "emoji": "🧢",
+        "word": "Cap",
+        "hint": null
+      },
+      {
+        "emoji": "🥛",
+        "word": "Milk",
+        "hint": null
+      },
+      {
+        "emoji": "🍌",
+        "word": "Banana",
+        "hint": null
+      },
+      {
+        "emoji": "🍎",
+        "word": "Apple",
+        "hint": null
+      },
+      {
+        "emoji": "🥭",
+        "word": "Mango",
+        "hint": null
+      },
+      {
+        "emoji": "🍪",
+        "word": "Biscuit",
+        "hint": null
+      },
+      {
+        "emoji": "🎈",
+        "word": "Balloon",
+        "hint": null
+      },
+      {
+        "emoji": "🔑",
+        "word": "Keys",
+        "hint": null
+      },
+      {
+        "emoji": "⏰",
+        "word": "Clock",
+        "hint": null
+      },
+      {
+        "emoji": "💡",
+        "word": "Light",
+        "hint": null
+      },
+      {
+        "emoji": "🧦",
+        "word": "Socks",
+        "hint": null
+      },
+      {
+        "emoji": "🪥",
+        "word": "Toothbrush",
+        "hint": null
+      }
+    ]
+  },
+  {
+    "id": "food",
+    "name": "Yummy Khana",
+    "tip": "Food we love",
+    "color": "#f59f00",
+    "isToddler": false,
+    "cards": [
+      {
+        "emoji": "🫓",
+        "word": "Roti",
+        "hint": null
+      },
+      {
+        "emoji": "🍚",
+        "word": "Dal chawal",
+        "hint": null
+      },
+      {
+        "emoji": "🥞",
+        "word": "Dosa",
+        "hint": null
+      },
+      {
+        "emoji": "⚪",
+        "word": "Idli",
+        "hint": null
+      },
+      {
+        "emoji": "🥟",
+        "word": "Samosa",
+        "hint": null
+      },
+      {
+        "emoji": "🥨",
+        "word": "Jalebi",
+        "hint": null
+      },
+      {
+        "emoji": "🟡",
+        "word": "Laddoo",
+        "hint": null
+      },
+      {
+        "emoji": "💧",
+        "word": "Pani puri",
+        "hint": null
+      },
+      {
+        "emoji": "🥭",
+        "word": "Aamras",
+        "hint": null
+      },
+      {
+        "emoji": "☕",
+        "word": "Chai",
+        "hint": null
+      },
+      {
+        "emoji": "🧀",
+        "word": "Paneer",
+        "hint": null
+      },
+      {
+        "emoji": "🟨",
+        "word": "Dhokla",
+        "hint": null
+      },
+      {
+        "emoji": "🍲",
+        "word": "Khichdi",
+        "hint": null
+      },
+      {
+        "emoji": "🫓",
+        "word": "Thepla",
+        "hint": null
+      },
+      {
+        "emoji": "🍔",
+        "word": "Pav bhaji",
+        "hint": null
+      },
+      {
+        "emoji": "🍜",
+        "word": "Maggi",
+        "hint": null
+      },
+      {
+        "emoji": "🍦",
+        "word": "Ice cream",
+        "hint": null
+      },
+      {
+        "emoji": "🍡",
+        "word": "Kulfi",
+        "hint": null
+      },
+      {
+        "emoji": "🥔",
+        "word": "Aloo paratha",
+        "hint": null
+      },
+      {
+        "emoji": "🍿",
+        "word": "Popcorn",
+        "hint": null
+      },
+      {
+        "emoji": "🍕",
+        "word": "Pizza",
+        "hint": null
+      },
+      {
+        "emoji": "🥪",
+        "word": "Sandwich",
+        "hint": null
+      },
+      {
+        "emoji": "🍫",
+        "word": "Chocolate",
+        "hint": null
+      },
+      {
+        "emoji": "🥥",
+        "word": "Nariyal pani",
+        "hint": null
+      },
+      {
+        "emoji": "🍬",
+        "word": "Gulab jamun",
+        "hint": null
+      },
+      {
+        "emoji": "🥛",
+        "word": "Lassi",
+        "hint": null
+      },
+      {
+        "emoji": "🌽",
+        "word": "Bhutta",
+        "hint": null
+      },
+      {
+        "emoji": "🥗",
+        "word": "Bhel puri",
+        "hint": null
+      },
+      {
+        "emoji": "🍮",
+        "word": "Kheer",
+        "hint": null
+      },
+      {
+        "emoji": "🥒",
+        "word": "Achaar",
+        "hint": null
+      },
+      {
+        "emoji": "🍟",
+        "word": "French fries",
+        "hint": null
+      },
+      {
+        "emoji": "🥣",
+        "word": "Curd rice",
+        "hint": null
+      },
+      {
+        "emoji": "🍛",
+        "word": "Chole bhature",
+        "hint": null
+      },
+      {
+        "emoji": "🥤",
+        "word": "Nimbu pani",
+        "hint": null
+      },
+      {
+        "emoji": "🍝",
+        "word": "Noodles",
+        "hint": null
+      },
+      {
+        "emoji": "🎂",
+        "word": "Birthday cake",
+        "hint": null
+      },
+      {
+        "emoji": "🫔",
+        "word": "Frankie roll",
+        "hint": null
+      },
+      {
+        "emoji": "🥜",
+        "word": "Chikki",
+        "hint": null
+      },
+      {
+        "emoji": "🧈",
+        "word": "Makhan",
+        "hint": null
+      },
+      {
+        "emoji": "🍘",
+        "word": "Papad",
+        "hint": null
+      },
+      {
+        "emoji": "🍗",
+        "word": "Biryani",
+        "hint": null
+      },
+      {
+        "emoji": "🥠",
+        "word": "Khakhra",
+        "hint": null
+      },
+      {
+        "emoji": "🍩",
+        "word": "Vada pav",
+        "hint": null
+      },
+      {
+        "emoji": "🥧",
+        "word": "Puran poli",
+        "hint": null
+      }
+    ]
+  },
+  {
+    "id": "india",
+    "name": "Festivals & India",
+    "tip": "Our colours, our fun",
+    "color": "#d6336c",
+    "isToddler": false,
+    "cards": [
+      {
+        "emoji": "🪔",
+        "word": "Diwali",
+        "hint": null
+      },
+      {
+        "emoji": "🎨",
+        "word": "Holi",
+        "hint": null
+      },
+      {
+        "emoji": "🧵",
+        "word": "Raksha Bandhan",
+        "hint": null
+      },
+      {
+        "emoji": "💃",
+        "word": "Garba",
+        "hint": null
+      },
+      {
+        "emoji": "🪁",
+        "word": "Uttarayan",
+        "hint": null
+      },
+      {
+        "emoji": "🐘",
+        "word": "Ganesh Chaturthi",
+        "hint": null
+      },
+      {
+        "emoji": "🌙",
+        "word": "Eid",
+        "hint": null
+      },
+      {
+        "emoji": "🎄",
+        "word": "Christmas",
+        "hint": null
+      },
+      {
+        "emoji": "🌼",
+        "word": "Rangoli",
+        "hint": null
+      },
+      {
+        "emoji": "🎆",
+        "word": "Fuljhadi",
+        "hint": "Sparkler"
+      },
+      {
+        "emoji": "🔫",
+        "word": "Pichkari",
+        "hint": null
+      },
+      {
+        "emoji": "🏺",
+        "word": "Dahi handi",
+        "hint": null
+      },
+      {
+        "emoji": "🇮🇳",
+        "word": "Independence Day",
+        "hint": null
+      },
+      {
+        "emoji": "🕌",
+        "word": "Taj Mahal",
+        "hint": null
+      },
+      {
+        "emoji": "🏏",
+        "word": "India vs Pakistan match",
+        "hint": null
+      },
+      {
+        "emoji": "🦚",
+        "word": "Peacock",
+        "hint": null
+      },
+      {
+        "emoji": "🐯",
+        "word": "Tiger",
+        "hint": null
+      },
+      {
+        "emoji": "🚂",
+        "word": "Train journey",
+        "hint": null
+      },
+      {
+        "emoji": "🛺",
+        "word": "Auto rickshaw",
+        "hint": null
+      },
+      {
+        "emoji": "🥁",
+        "word": "Dhol",
+        "hint": null
+      },
+      {
+        "emoji": "👰",
+        "word": "Shaadi",
+        "hint": null
+      },
+      {
+        "emoji": "🐎",
+        "word": "Baraat",
+        "hint": null
+      },
+      {
+        "emoji": "🧘",
+        "word": "Yoga",
+        "hint": null
+      },
+      {
+        "emoji": "🛕",
+        "word": "Mandir",
+        "hint": null
+      },
+      {
+        "emoji": "🔔",
+        "word": "Aarti",
+        "hint": null
+      },
+      {
+        "emoji": "🥥",
+        "word": "Prasad",
+        "hint": null
+      },
+      {
+        "emoji": "🎁",
+        "word": "Birthday party",
+        "hint": null
+      },
+      {
+        "emoji": "🌧️",
+        "word": "Monsoon",
+        "hint": null
+      },
+      {
+        "emoji": "🏔️",
+        "word": "Himalaya",
+        "hint": null
+      },
+      {
+        "emoji": "🏖️",
+        "word": "Beach trip",
+        "hint": null
+      },
+      {
+        "emoji": "🎡",
+        "word": "Mela",
+        "hint": null
+      },
+      {
+        "emoji": "🎈",
+        "word": "Balloon wala",
+        "hint": null
+      },
+      {
+        "emoji": "🏹",
+        "word": "Dussehra",
+        "hint": null
+      },
+      {
+        "emoji": "🔥",
+        "word": "Lohri",
+        "hint": null
+      },
+      {
+        "emoji": "🌾",
+        "word": "Pongal",
+        "hint": null
+      },
+      {
+        "emoji": "👳",
+        "word": "Pagdi",
+        "hint": null
+      },
+      {
+        "emoji": "🥻",
+        "word": "Saree",
+        "hint": null
+      },
+      {
+        "emoji": "✋",
+        "word": "Mehndi",
+        "hint": null
+      },
+      {
+        "emoji": "🎬",
+        "word": "Bollywood dance",
+        "hint": null
+      },
+      {
+        "emoji": "🚀",
+        "word": "Chandrayaan",
+        "hint": null
+      },
+      {
+        "emoji": "🎅",
+        "word": "Santa Claus",
+        "hint": null
+      },
+      {
+        "emoji": "🪈",
+        "word": "Krishna's flute",
+        "hint": null
+      }
+    ]
+  },
+  {
+    "id": "toons",
+    "name": "Cartoons & Heroes",
+    "tip": "Favourite characters",
+    "color": "#7048e8",
+    "isToddler": false,
+    "cards": [
+      {
+        "emoji": "💪",
+        "word": "Chhota Bheem",
+        "hint": null
+      },
+      {
+        "emoji": "🥟",
+        "word": "Motu Patlu",
+        "hint": null
+      },
+      {
+        "emoji": "🤖",
+        "word": "Doraemon",
+        "hint": null
+      },
+      {
+        "emoji": "🖍️",
+        "word": "Shinchan",
+        "hint": null
+      },
+      {
+        "emoji": "🐷",
+        "word": "Peppa Pig",
+        "hint": null
+      },
+      {
+        "emoji": "🐭",
+        "word": "Tom and Jerry",
+        "hint": null
+      },
+      {
+        "emoji": "🪳",
+        "word": "Oggy and the Cockroaches",
+        "hint": null
+      },
+      {
+        "emoji": "🥷",
+        "word": "Ninja Hattori",
+        "hint": null
+      },
+      {
+        "emoji": "🧸",
+        "word": "Mr. Bean",
+        "hint": null
+      },
+      {
+        "emoji": "🐕",
+        "word": "Bluey",
+        "hint": null
+      },
+      {
+        "emoji": "🐾",
+        "word": "Paw Patrol",
+        "hint": null
+      },
+      {
+        "emoji": "🕷️",
+        "word": "Spider-Man",
+        "hint": null
+      },
+      {
+        "emoji": "❄️",
+        "word": "Elsa",
+        "hint": null
+      },
+      {
+        "emoji": "⚡",
+        "word": "Harry Potter",
+        "hint": null
+      },
+      {
+        "emoji": "🐹",
+        "word": "Pikachu",
+        "hint": null
+      },
+      {
+        "emoji": "🐭",
+        "word": "Mickey Mouse",
+        "hint": null
+      },
+      {
+        "emoji": "🧈",
+        "word": "Little Krishna",
+        "hint": null
+      },
+      {
+        "emoji": "🐒",
+        "word": "Hanuman",
+        "hint": null
+      },
+      {
+        "emoji": "🐺",
+        "word": "Mowgli",
+        "hint": null
+      },
+      {
+        "emoji": "🍌",
+        "word": "Minions",
+        "hint": null
+      },
+      {
+        "emoji": "🐻",
+        "word": "Masha and the Bear",
+        "hint": null
+      },
+      {
+        "emoji": "🦈",
+        "word": "Baby Shark",
+        "hint": null
+      },
+      {
+        "emoji": "🦇",
+        "word": "Batman",
+        "hint": null
+      },
+      {
+        "emoji": "🦸",
+        "word": "Superman",
+        "hint": null
+      },
+      {
+        "emoji": "🛡️",
+        "word": "Captain America",
+        "hint": null
+      },
+      {
+        "emoji": "🟢",
+        "word": "Hulk",
+        "hint": null
+      },
+      {
+        "emoji": "🧜",
+        "word": "Little Mermaid",
+        "hint": null
+      },
+      {
+        "emoji": "🦁",
+        "word": "Simba",
+        "hint": null
+      },
+      {
+        "emoji": "🤥",
+        "word": "Pinocchio",
+        "hint": null
+      },
+      {
+        "emoji": "👸",
+        "word": "Cinderella",
+        "hint": null
+      },
+      {
+        "emoji": "🐼",
+        "word": "Kung Fu Panda",
+        "hint": null
+      },
+      {
+        "emoji": "🚗",
+        "word": "Lightning McQueen",
+        "hint": null
+      },
+      {
+        "emoji": "🧽",
+        "word": "SpongeBob",
+        "hint": null
+      },
+      {
+        "emoji": "🐶",
+        "word": "Scooby-Doo",
+        "hint": null
+      },
+      {
+        "emoji": "🎒",
+        "word": "Dora",
+        "hint": null
+      },
+      {
+        "emoji": "🐰",
+        "word": "Bugs Bunny",
+        "hint": null
+      },
+      {
+        "emoji": "🦆",
+        "word": "Donald Duck",
+        "hint": null
+      },
+      {
+        "emoji": "🧞",
+        "word": "Aladdin's Genie",
+        "hint": null
+      },
+      {
+        "emoji": "🦸‍♀️",
+        "word": "Wonder Woman",
+        "hint": null
+      },
+      {
+        "emoji": "🤠",
+        "word": "Woody from Toy Story",
+        "hint": null
+      },
+      {
+        "emoji": "⛄",
+        "word": "Olaf",
+        "hint": null
+      },
+      {
+        "emoji": "🔨",
+        "word": "Thor",
+        "hint": null
+      },
+      {
+        "emoji": "🦖",
+        "word": "Dinosaur",
+        "hint": null
+      },
+      {
+        "emoji": "🧚",
+        "word": "Tooth fairy",
+        "hint": null
+      },
+      {
+        "emoji": "👻",
+        "word": "Friendly ghost",
+        "hint": null
+      },
+      {
+        "emoji": "🍯",
+        "word": "Winnie the Pooh",
+        "hint": null
+      }
+    ]
+  },
+  {
+    "id": "school",
+    "name": "School Life",
+    "tip": "Every student knows",
+    "color": "#1098ad",
+    "isToddler": false,
+    "cards": [
+      {
+        "emoji": "📝",
+        "word": "Homework",
+        "hint": null
+      },
+      {
+        "emoji": "🍱",
+        "word": "Tiffin box",
+        "hint": null
+      },
+      {
+        "emoji": "🤸",
+        "word": "PT period",
+        "hint": null
+      },
+      {
+        "emoji": "😰",
+        "word": "Surprise test",
+        "hint": null
+      },
+      {
+        "emoji": "🚌",
+        "word": "School bus",
+        "hint": null
+      },
+      {
+        "emoji": "👩‍🏫",
+        "word": "Class teacher",
+        "hint": null
+      },
+      {
+        "emoji": "🧑‍🏫",
+        "word": "Principal",
+        "hint": null
+      },
+      {
+        "emoji": "🔔",
+        "word": "Recess bell",
+        "hint": null
+      },
+      {
+        "emoji": "👔",
+        "word": "School uniform",
+        "hint": null
+      },
+      {
+        "emoji": "🎤",
+        "word": "Morning assembly",
+        "hint": null
+      },
+      {
+        "emoji": "✏️",
+        "word": "Sharpening a pencil",
+        "hint": null
+      },
+      {
+        "emoji": "🧽",
+        "word": "Cleaning the blackboard",
+        "hint": null
+      },
+      {
+        "emoji": "🙋",
+        "word": "Raising your hand",
+        "hint": null
+      },
+      {
+        "emoji": "😴",
+        "word": "Sleeping in class",
+        "hint": null
+      },
+      {
+        "emoji": "📚",
+        "word": "Heavy school bag",
+        "hint": null
+      },
+      {
+        "emoji": "🖊️",
+        "word": "Pen fight",
+        "hint": null
+      },
+      {
+        "emoji": "🧮",
+        "word": "Maths tables",
+        "hint": null
+      },
+      {
+        "emoji": "🔬",
+        "word": "Science project",
+        "hint": null
+      },
+      {
+        "emoji": "🎨",
+        "word": "Drawing class",
+        "hint": null
+      },
+      {
+        "emoji": "🏆",
+        "word": "Sports day",
+        "hint": null
+      },
+      {
+        "emoji": "🎭",
+        "word": "Annual day",
+        "hint": null
+      },
+      {
+        "emoji": "📒",
+        "word": "Forgot my notebook",
+        "hint": null
+      },
+      {
+        "emoji": "🤫",
+        "word": "Class monitor",
+        "hint": null
+      },
+      {
+        "emoji": "🧍",
+        "word": "Standing outside class",
+        "hint": null
+      },
+      {
+        "emoji": "🧃",
+        "word": "Sharing lunch",
+        "hint": null
+      },
+      {
+        "emoji": "🏖️",
+        "word": "Summer vacation",
+        "hint": null
+      },
+      {
+        "emoji": "📊",
+        "word": "Report card",
+        "hint": null
+      },
+      {
+        "emoji": "👨‍👩‍👧",
+        "word": "Parent-teacher meeting",
+        "hint": null
+      },
+      {
+        "emoji": "💻",
+        "word": "Computer lab",
+        "hint": null
+      },
+      {
+        "emoji": "📖",
+        "word": "Library period",
+        "hint": null
+      },
+      {
+        "emoji": "⏰",
+        "word": "Late for school",
+        "hint": null
+      },
+      {
+        "emoji": "🤒",
+        "word": "Fake stomach ache",
+        "hint": null
+      },
+      {
+        "emoji": "🧴",
+        "word": "Water bottle",
+        "hint": null
+      },
+      {
+        "emoji": "📏",
+        "word": "Geometry box",
+        "hint": null
+      },
+      {
+        "emoji": "🧑‍🤝‍🧑",
+        "word": "Best friend",
+        "hint": null
+      },
+      {
+        "emoji": "✍️",
+        "word": "Handwriting practice",
+        "hint": null
+      },
+      {
+        "emoji": "🗺️",
+        "word": "Map work",
+        "hint": null
+      },
+      {
+        "emoji": "🎶",
+        "word": "Music class",
+        "hint": null
+      },
+      {
+        "emoji": "🚸",
+        "word": "Picnic day",
+        "hint": null
+      },
+      {
+        "emoji": "🥇",
+        "word": "First rank",
+        "hint": null
+      },
+      {
+        "emoji": "🖍️",
+        "word": "Borrowing an eraser",
+        "hint": null
+      },
+      {
+        "emoji": "📣",
+        "word": "Free period!",
+        "hint": null
+      }
+    ]
+  },
+  {
+    "id": "ghar",
+    "name": "Ghar Ghar Ki Kahani",
+    "tip": "Funny family moments",
+    "color": "#e8590c",
+    "isToddler": false,
+    "cards": [
+      {
+        "emoji": "👩‍🍳",
+        "word": "Mummy cooking",
+        "hint": null
+      },
+      {
+        "emoji": "😪",
+        "word": "Papa snoring",
+        "hint": null
+      },
+      {
+        "emoji": "👵",
+        "word": "Dadi's stories",
+        "hint": null
+      },
+      {
+        "emoji": "📱",
+        "word": "Video call with relatives",
+        "hint": null
+      },
+      {
+        "emoji": "🕯️",
+        "word": "Light chali gayi",
+        "hint": "Power cut!"
+      },
+      {
+        "emoji": "🔍",
+        "word": "Searching for the TV remote",
+        "hint": null
+      },
+      {
+        "emoji": "🏸",
+        "word": "Mosquito bat",
+        "hint": null
+      },
+      {
+        "emoji": "♨️",
+        "word": "Pressure cooker whistle",
+        "hint": null
+      },
+      {
+        "emoji": "🔔",
+        "word": "Doorbell rings",
+        "hint": null
+      },
+      {
+        "emoji": "💇",
+        "word": "Haircut",
+        "hint": null
+      },
+      {
+        "emoji": "🛁",
+        "word": "Bath time drama",
+        "hint": null
+      },
+      {
+        "emoji": "📖",
+        "word": "Bedtime story",
+        "hint": null
+      },
+      {
+        "emoji": "🥛",
+        "word": "Finishing the milk",
+        "hint": null
+      },
+      {
+        "emoji": "🧦",
+        "word": "Missing sock",
+        "hint": null
+      },
+      {
+        "emoji": "🚿",
+        "word": "Geyser on?",
+        "hint": null
+      },
+      {
+        "emoji": "🧺",
+        "word": "Drying clothes",
+        "hint": null
+      },
+      {
+        "emoji": "🛒",
+        "word": "Sabzi shopping",
+        "hint": null
+      },
+      {
+        "emoji": "🥛",
+        "word": "Doodhwala",
+        "hint": null
+      },
+      {
+        "emoji": "📦",
+        "word": "Delivery aa gaya",
+        "hint": null
+      },
+      {
+        "emoji": "🚗",
+        "word": "Long car drive",
+        "hint": null
+      },
+      {
+        "emoji": "🤳",
+        "word": "Family selfie",
+        "hint": null
+      },
+      {
+        "emoji": "🎂",
+        "word": "Cutting the cake",
+        "hint": null
+      },
+      {
+        "emoji": "🧹",
+        "word": "Jhadu pocha",
+        "hint": null
+      },
+      {
+        "emoji": "🍼",
+        "word": "Feeding the baby",
+        "hint": null
+      },
+      {
+        "emoji": "👶",
+        "word": "Baby is crying",
+        "hint": null
+      },
+      {
+        "emoji": "🧸",
+        "word": "Toys all over the floor",
+        "hint": null
+      },
+      {
+        "emoji": "📺",
+        "word": "Fighting for the remote",
+        "hint": null
+      },
+      {
+        "emoji": "🥱",
+        "word": "Waking up for school",
+        "hint": null
+      },
+      {
+        "emoji": "🛏️",
+        "word": "Five more minutes!",
+        "hint": null
+      },
+      {
+        "emoji": "🧴",
+        "word": "Oil champi",
+        "hint": null
+      },
+      {
+        "emoji": "🌶️",
+        "word": "Too spicy!",
+        "hint": null
+      },
+      {
+        "emoji": "🥶",
+        "word": "AC too cold",
+        "hint": null
+      },
+      {
+        "emoji": "🦎",
+        "word": "Lizard on the wall",
+        "hint": null
+      },
+      {
+        "emoji": "🪳",
+        "word": "Cockroach!",
+        "hint": null
+      },
+      {
+        "emoji": "☔",
+        "word": "Getting wet in rain",
+        "hint": null
+      },
+      {
+        "emoji": "🛵",
+        "word": "Scooter ride",
+        "hint": null
+      },
+      {
+        "emoji": "👗",
+        "word": "New clothes",
+        "hint": null
+      },
+      {
+        "emoji": "💉",
+        "word": "Doctor's injection",
+        "hint": null
+      },
+      {
+        "emoji": "🦷",
+        "word": "Loose tooth",
+        "hint": null
+      },
+      {
+        "emoji": "🎁",
+        "word": "Opening a gift",
+        "hint": null
+      },
+      {
+        "emoji": "🧃",
+        "word": "Guests are coming",
+        "hint": null
+      },
+      {
+        "emoji": "💤",
+        "word": "Sunday afternoon nap",
+        "hint": null
+      },
+      {
+        "emoji": "📸",
+        "word": "Say cheese!",
+        "hint": null
+      },
+      {
+        "emoji": "🙉",
+        "word": "Pretending not to hear",
+        "hint": null
+      }
+    ]
+  },
+  {
+    "id": "songs",
+    "name": "Hum the Song",
+    "tip": "Only hum, no words",
+    "color": "#ae3ec9",
+    "isToddler": false,
+    "cards": [
+      {
+        "emoji": "⭐",
+        "word": "Twinkle Twinkle Little Star",
+        "hint": null
+      },
+      {
+        "emoji": "🐟",
+        "word": "Machli Jal Ki Rani Hai",
+        "hint": null
+      },
+      {
+        "emoji": "🌙",
+        "word": "Chanda Mama Door Ke",
+        "hint": null
+      },
+      {
+        "emoji": "🐴",
+        "word": "Lakdi Ki Kathi",
+        "hint": null
+      },
+      {
+        "emoji": "🚌",
+        "word": "Wheels on the Bus",
+        "hint": null
+      },
+      {
+        "emoji": "🦈",
+        "word": "Baby Shark",
+        "hint": null
+      },
+      {
+        "emoji": "🍬",
+        "word": "Johny Johny Yes Papa",
+        "hint": null
+      },
+      {
+        "emoji": "🦚",
+        "word": "Nani Teri Morni",
+        "hint": null
+      },
+      {
+        "emoji": "🥔",
+        "word": "Aloo Kachaloo",
+        "hint": null
+      },
+      {
+        "emoji": "🎂",
+        "word": "Happy Birthday",
+        "hint": null
+      },
+      {
+        "emoji": "🇮🇳",
+        "word": "Jana Gana Mana",
+        "hint": null
+      },
+      {
+        "emoji": "🚜",
+        "word": "Old MacDonald",
+        "hint": null
+      },
+      {
+        "emoji": "🐑",
+        "word": "Baa Baa Black Sheep",
+        "hint": null
+      },
+      {
+        "emoji": "🐒",
+        "word": "Ek Bandar Ne Kholi Dukaan",
+        "hint": null
+      },
+      {
+        "emoji": "🕷️",
+        "word": "Incy Wincy Spider",
+        "hint": null
+      },
+      {
+        "emoji": "🌧️",
+        "word": "Rain Rain Go Away",
+        "hint": null
+      },
+      {
+        "emoji": "🥚",
+        "word": "Humpty Dumpty",
+        "hint": null
+      },
+      {
+        "emoji": "🎄",
+        "word": "Jingle Bells",
+        "hint": null
+      },
+      {
+        "emoji": "🔤",
+        "word": "ABC Song",
+        "hint": null
+      },
+      {
+        "emoji": "🚂",
+        "word": "Rail Gaadi Chhuk Chhuk",
+        "hint": null
+      },
+      {
+        "emoji": "🛶",
+        "word": "Row Row Row Your Boat",
+        "hint": null
+      },
+      {
+        "emoji": "🖐️",
+        "word": "Five Little Monkeys",
+        "hint": null
+      },
+      {
+        "emoji": "🌈",
+        "word": "Sare Jahan Se Achha",
+        "hint": null
+      },
+      {
+        "emoji": "🐘",
+        "word": "Hathi Raja Kahan Chale",
+        "hint": null
+      },
+      {
+        "emoji": "🧠",
+        "word": "Head Shoulders Knees and Toes",
+        "hint": null
+      },
+      {
+        "emoji": "😀",
+        "word": "If You're Happy and You Know It",
+        "hint": null
+      },
+      {
+        "emoji": "🍉",
+        "word": "Chubby Cheeks",
+        "hint": null
+      },
+      {
+        "emoji": "⛰️",
+        "word": "Jack and Jill",
+        "hint": null
+      },
+      {
+        "emoji": "🐥",
+        "word": "Titli Udi",
+        "hint": null
+      },
+      {
+        "emoji": "🍌",
+        "word": "Bandar Mama Pahan Pajama",
+        "hint": null
+      },
+      {
+        "emoji": "❄️",
+        "word": "Let It Go",
+        "hint": null
+      },
+      {
+        "emoji": "🐑",
+        "word": "Mary Had a Little Lamb",
+        "hint": null
+      },
+      {
+        "emoji": "🥁",
+        "word": "We Will Rock You",
+        "hint": null
+      },
+      {
+        "emoji": "🏏",
+        "word": "Chak De India",
+        "hint": null
+      },
+      {
+        "emoji": "🐍",
+        "word": "Nagin tune",
+        "hint": null
+      },
+      {
+        "emoji": "🙏",
+        "word": "Om Jai Jagdish Hare",
+        "hint": null
+      }
+    ]
+  },
+  {
+    "id": "jobs",
+    "name": "Who Am I?",
+    "tip": "People around us",
+    "color": "#2f9e44",
+    "isToddler": false,
+    "cards": [
+      {
+        "emoji": "👩‍⚕️",
+        "word": "Doctor",
+        "hint": null
+      },
+      {
+        "emoji": "👩‍🏫",
+        "word": "Teacher",
+        "hint": null
+      },
+      {
+        "emoji": "👮",
+        "word": "Police",
+        "hint": null
+      },
+      {
+        "emoji": "👨‍🌾",
+        "word": "Farmer",
+        "hint": null
+      },
+      {
+        "emoji": "👨‍🍳",
+        "word": "Chef",
+        "hint": null
+      },
+      {
+        "emoji": "🧑‍✈️",
+        "word": "Pilot",
+        "hint": null
+      },
+      {
+        "emoji": "🥬",
+        "word": "Sabziwala",
+        "hint": null
+      },
+      {
+        "emoji": "🥛",
+        "word": "Doodhwala",
+        "hint": null
+      },
+      {
+        "emoji": "🛺",
+        "word": "Auto driver",
+        "hint": null
+      },
+      {
+        "emoji": "🏏",
+        "word": "Cricketer",
+        "hint": null
+      },
+      {
+        "emoji": "💃",
+        "word": "Dancer",
+        "hint": null
+      },
+      {
+        "emoji": "🧑‍🚒",
+        "word": "Firefighter",
+        "hint": null
+      },
+      {
+        "emoji": "💂",
+        "word": "Soldier",
+        "hint": null
+      },
+      {
+        "emoji": "💇",
+        "word": "Barber",
+        "hint": null
+      },
+      {
+        "emoji": "🧵",
+        "word": "Tailor",
+        "hint": null
+      },
+      {
+        "emoji": "📮",
+        "word": "Postman",
+        "hint": null
+      },
+      {
+        "emoji": "🚌",
+        "word": "Bus conductor",
+        "hint": null
+      },
+      {
+        "emoji": "🧑‍🚀",
+        "word": "Astronaut",
+        "hint": null
+      },
+      {
+        "emoji": "🎤",
+        "word": "Singer",
+        "hint": null
+      },
+      {
+        "emoji": "🎨",
+        "word": "Painter",
+        "hint": null
+      },
+      {
+        "emoji": "🧑‍🔧",
+        "word": "Mechanic",
+        "hint": null
+      },
+      {
+        "emoji": "👷",
+        "word": "Builder",
+        "hint": null
+      },
+      {
+        "emoji": "🦷",
+        "word": "Dentist",
+        "hint": null
+      },
+      {
+        "emoji": "📸",
+        "word": "Photographer",
+        "hint": null
+      },
+      {
+        "emoji": "🪄",
+        "word": "Magician",
+        "hint": null
+      },
+      {
+        "emoji": "🤡",
+        "word": "Joker",
+        "hint": null
+      },
+      {
+        "emoji": "👑",
+        "word": "Raja",
+        "hint": null
+      },
+      {
+        "emoji": "👸",
+        "word": "Rani",
+        "hint": null
+      },
+      {
+        "emoji": "🧙",
+        "word": "Jadugar",
+        "hint": null
+      },
+      {
+        "emoji": "🏋️",
+        "word": "Pehelwan",
+        "hint": null
+      },
+      {
+        "emoji": "🚦",
+        "word": "Traffic police",
+        "hint": null
+      },
+      {
+        "emoji": "🛵",
+        "word": "Delivery boy",
+        "hint": null
+      },
+      {
+        "emoji": "🍦",
+        "word": "Ice cream wala",
+        "hint": null
+      },
+      {
+        "emoji": "👨‍⚖️",
+        "word": "Judge",
+        "hint": null
+      },
+      {
+        "emoji": "🧑‍💻",
+        "word": "Computer engineer",
+        "hint": null
+      },
+      {
+        "emoji": "🎬",
+        "word": "Film hero",
+        "hint": null
+      },
+      {
+        "emoji": "🧹",
+        "word": "Safai wala",
+        "hint": null
+      },
+      {
+        "emoji": "👶",
+        "word": "Baby",
+        "hint": null
+      },
+      {
+        "emoji": "👴",
+        "word": "Dada ji",
+        "hint": null
+      },
+      {
+        "emoji": "🛒",
+        "word": "Shopkeeper",
+        "hint": null
+      },
+      {
+        "emoji": "🧘",
+        "word": "Yoga teacher",
+        "hint": null
+      },
+      {
+        "emoji": "📰",
+        "word": "News reader",
+        "hint": null
+      }
+    ]
+  },
+  {
+    "id": "games",
+    "name": "Khel Khel Mein",
+    "tip": "Sports & games",
+    "color": "#1971c2",
+    "isToddler": false,
+    "cards": [
+      {
+        "emoji": "🏏",
+        "word": "Cricket",
+        "hint": null
+      },
+      {
+        "emoji": "🤼",
+        "word": "Kabaddi",
+        "hint": null
+      },
+      {
+        "emoji": "🏃",
+        "word": "Kho kho",
+        "hint": null
+      },
+      {
+        "emoji": "🙈",
+        "word": "Chhupan chhupai",
+        "hint": "Hide and seek"
+      },
+      {
+        "emoji": "⚫",
+        "word": "Carrom",
+        "hint": null
+      },
+      {
+        "emoji": "🎲",
+        "word": "Ludo",
+        "hint": null
+      },
+      {
+        "emoji": "🐍",
+        "word": "Snakes and Ladders",
+        "hint": null
+      },
+      {
+        "emoji": "🪢",
+        "word": "Skipping rope",
+        "hint": null
+      },
+      {
+        "emoji": "🚲",
+        "word": "Cycling",
+        "hint": null
+      },
+      {
+        "emoji": "🏸",
+        "word": "Badminton",
+        "hint": null
+      },
+      {
+        "emoji": "🦶",
+        "word": "Stapu",
+        "hint": "Hopscotch"
+      },
+      {
+        "emoji": "🏃‍♀️",
+        "word": "Pakdam pakdai",
+        "hint": null
+      },
+      {
+        "emoji": "🪁",
+        "word": "Kite flying",
+        "hint": null
+      },
+      {
+        "emoji": "⚽",
+        "word": "Football",
+        "hint": null
+      },
+      {
+        "emoji": "🏊",
+        "word": "Swimming",
+        "hint": null
+      },
+      {
+        "emoji": "♟️",
+        "word": "Chess",
+        "hint": null
+      },
+      {
+        "emoji": "🏀",
+        "word": "Basketball",
+        "hint": null
+      },
+      {
+        "emoji": "🎾",
+        "word": "Tennis",
+        "hint": null
+      },
+      {
+        "emoji": "🥊",
+        "word": "Boxing",
+        "hint": null
+      },
+      {
+        "emoji": "🎳",
+        "word": "Bowling",
+        "hint": null
+      },
+      {
+        "emoji": "🪑",
+        "word": "Musical chairs",
+        "hint": null
+      },
+      {
+        "emoji": "🪀",
+        "word": "Lattoo",
+        "hint": "Spinning top"
+      },
+      {
+        "emoji": "🔵",
+        "word": "Kanche",
+        "hint": "Marbles"
+      },
+      {
+        "emoji": "🧩",
+        "word": "Jigsaw puzzle",
+        "hint": null
+      },
+      {
+        "emoji": "🎮",
+        "word": "Video game",
+        "hint": null
+      },
+      {
+        "emoji": "🤸",
+        "word": "Cartwheel",
+        "hint": null
+      },
+      {
+        "emoji": "🛝",
+        "word": "Slide in the park",
+        "hint": null
+      },
+      {
+        "emoji": "🎠",
+        "word": "Swing",
+        "hint": null
+      },
+      {
+        "emoji": "🏓",
+        "word": "Table tennis",
+        "hint": null
+      },
+      {
+        "emoji": "🏑",
+        "word": "Hockey",
+        "hint": null
+      },
+      {
+        "emoji": "🥏",
+        "word": "Catch catch",
+        "hint": null
+      },
+      {
+        "emoji": "🗿",
+        "word": "Statue!",
+        "hint": null
+      },
+      {
+        "emoji": "🪨",
+        "word": "Lagori",
+        "hint": "Seven stones"
+      },
+      {
+        "emoji": "✊",
+        "word": "Stone paper scissors",
+        "hint": null
+      },
+      {
+        "emoji": "🍋",
+        "word": "Lemon and spoon race",
+        "hint": null
+      },
+      {
+        "emoji": "👜",
+        "word": "Sack race",
+        "hint": null
+      },
+      {
+        "emoji": "🤹",
+        "word": "Juggling",
+        "hint": null
+      },
+      {
+        "emoji": "🎤",
+        "word": "Antakshari",
+        "hint": null
+      },
+      {
+        "emoji": "🧗",
+        "word": "Climbing a tree",
+        "hint": null
+      },
+      {
+        "emoji": "🏹",
+        "word": "Archery",
+        "hint": null
+      },
+      {
+        "emoji": "🛼",
+        "word": "Skating",
+        "hint": null
+      },
+      {
+        "emoji": "🎯",
+        "word": "Dart",
+        "hint": null
+      }
+    ]
+  }
+]

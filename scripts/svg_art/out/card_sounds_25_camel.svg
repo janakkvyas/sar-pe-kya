@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs>
+  <linearGradient id="gMarigold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFD86B"/>
+    <stop offset="55%" stop-color="#FFAE1A"/>
+    <stop offset="100%" stop-color="#DE8200"/>
+  </linearGradient>
+  <linearGradient id="gMagenta" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF7AB1"/>
+    <stop offset="50%" stop-color="#E82E7B"/>
+    <stop offset="100%" stop-color="#B3195A"/>
+  </linearGradient>
+  <linearGradient id="gPeacock" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#5BDDF2"/>
+    <stop offset="55%" stop-color="#00A7C4"/>
+    <stop offset="100%" stop-color="#007388"/>
+  </linearGradient>
+  <linearGradient id="gGreen" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#69DF95"/>
+    <stop offset="55%" stop-color="#24B45E"/>
+    <stop offset="100%" stop-color="#157C3E"/>
+  </linearGradient>
+  <linearGradient id="gOrange" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF9F5A"/>
+    <stop offset="55%" stop-color="#F26A1B"/>
+    <stop offset="100%" stop-color="#B84305"/>
+  </linearGradient>
+  <linearGradient id="gRed" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF7A85"/>
+    <stop offset="55%" stop-color="#E53946"/>
+    <stop offset="100%" stop-color="#A91D2A"/>
+  </linearGradient>
+  <linearGradient id="gPurple" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#A98CFA"/>
+    <stop offset="100%" stop-color="#7851D9"/>
+  </linearGradient>
+  <linearGradient id="gBrown" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#C88A5E"/>
+    <stop offset="60%" stop-color="#A0643B"/>
+    <stop offset="100%" stop-color="#6D3E1F"/>
+  </linearGradient>
+  <linearGradient id="gSkin" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#ECB080"/>
+    <stop offset="100%" stop-color="#D9925D"/>
+  </linearGradient>
+  <linearGradient id="gSteel" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#EDF3F9"/>
+    <stop offset="50%" stop-color="#CBD6E2"/>
+    <stop offset="100%" stop-color="#8C9CB0"/>
+  </linearGradient>
+  <linearGradient id="gSky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#C8EEFC"/>
+    <stop offset="100%" stop-color="#82D4F5"/>
+  </linearGradient>
+  <linearGradient id="gCream" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFFFFF"/>
+    <stop offset="100%" stop-color="#F7EAD2"/>
+  </linearGradient>
+  <linearGradient id="gWood" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#F2C88B"/>
+    <stop offset="100%" stop-color="#C98A42"/>
+  </linearGradient>
+  <linearGradient id="gGold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFF099"/>
+    <stop offset="50%" stop-color="#FFC933"/>
+    <stop offset="100%" stop-color="#DE8A00"/>
+  </linearGradient>
+  <radialGradient id="gGlow" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#FFE680" stop-opacity="0.85"/>
+    <stop offset="65%" stop-color="#FFAE1A" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#FFAE1A" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+
+    <defs>
+      <linearGradient id="gCamel" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#F7D399"/>
+        <stop offset="55%" stop-color="#E4AC62"/>
+        <stop offset="100%" stop-color="#C4833D"/>
+      </linearGradient>
+      <linearGradient id="gSand" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#F8DC9F"/>
+        <stop offset="100%" stop-color="#E3B361"/>
+      </linearGradient>
+    </defs>
+    <rect width="512" height="512" fill="#FFF9ED"/><g stroke-linecap="round" stroke-linejoin="round">
+    <!-- Warm sand patch -->
+    <ellipse cx="256" cy="408" rx="176" ry="26" fill="url(#gSand)" stroke="#1E183E" stroke-width="7"/>
+    <path d="M132,408 Q166,400 202,408" fill="none" stroke="#C99242" stroke-width="4.5" opacity="0.65"/>
+    <path d="M294,414 Q332,406 364,414" fill="none" stroke="#C99242" stroke-width="4.5" opacity="0.65"/>
+
+    <!-- Far legs -->
+    <path d="M148,298 L142,396" fill="none" stroke="#1E183E" stroke-width="28"/>
+    <path d="M148,298 L142,396" fill="none" stroke="#B57532" stroke-width="14"/>
+    <path d="M276,298 L280,396" fill="none" stroke="#1E183E" stroke-width="28"/>
+    <path d="M276,298 L280,396" fill="none" stroke="#B57532" stroke-width="14"/>
+
+    <!-- Little tufted tail -->
+    <path d="M108,256 Q80,280 86,322" fill="none" stroke="#1E183E" stroke-width="13"/>
+    <path d="M108,256 Q80,280 86,322" fill="none" stroke="url(#gCamel)" stroke-width="6"/>
+    <ellipse cx="86" cy="328" rx="11" ry="15" fill="#A0643B" stroke="#1E183E" stroke-width="6"/>
+
+    <!-- Plump body with rounded dromedary hump & graceful curved neck -->
+    <path d="M104,254 C104,200 138,188 164,174 C186,120 246,120 264,176 C284,218 314,220 330,190 C340,168 338,136 336,118
+             L372,126 C380,174 378,242 340,284 C312,316 266,322 208,322 C142,322 104,296 104,254 Z"
+          fill="url(#gCamel)" stroke="#1E183E" stroke-width="9"/>
+
+    <!-- Soft belly & neck highlight -->
+    <path d="M126,288 C164,316 248,318 294,298" fill="none" stroke="#FCE5BA" stroke-width="9" opacity="0.65"/>
+
+    <!-- Near legs with cute padded hooves -->
+    <path d="M126,286 C122,322 120,356 122,396" fill="none" stroke="#1E183E" stroke-width="31"/>
+    <path d="M126,286 C122,322 120,356 122,396" fill="none" stroke="url(#gCamel)" stroke-width="16"/>
+    <path d="M108,392 C108,382 138,382 138,394 L138,402 C138,406 108,406 108,402 Z" fill="#6D3E1F" stroke="#1E183E" stroke-width="6"/>
+
+    <path d="M298,284 C304,322 304,356 306,396" fill="none" stroke="#1E183E" stroke-width="31"/>
+    <path d="M298,284 C304,322 304,356 306,396" fill="none" stroke="url(#gCamel)" stroke-width="16"/>
+    <path d="M292,392 C292,382 322,382 322,394 L322,402 C322,406 292,406 292,402 Z" fill="#6D3E1F" stroke="#1E183E" stroke-width="6"/>
+
+    <!-- Festive magenta-and-marigold hump blanket cloth -->
+    <path d="M150,206 C158,150 202,130 226,136 C254,142 276,174 282,216 C284,242 274,264 260,268 L160,268 C148,262 146,232 150,206 Z"
+          fill="url(#gMagenta)" stroke="#1E183E" stroke-width="8"/>
+    <!-- Decorative marigold border & diamond motifs -->
+    <path d="M156,248 L272,248" fill="none" stroke="#FFAE1A" stroke-width="10"/>
+    <path d="M168,200 L186,184 L204,200 L186,216 Z" fill="#FFAE1A" stroke="#1E183E" stroke-width="4.5"/>
+    <path d="M216,200 L234,184 L252,200 L234,216 Z" fill="#5BDDF2" stroke="#1E183E" stroke-width="4.5"/>
+    <circle cx="186" cy="200" r="4.5" fill="#B3195A"/>
+    <circle cx="234" cy="200" r="4.5" fill="#B3195A"/>
+    <!-- Scalloped trim & cute hanging pom-pom tassels -->
+    <path d="M162,268 L162,282 M194,268 L194,284 M226,268 L226,284 M258,268 L258,282"
+          fill="none" stroke="#1E183E" stroke-width="4.5"/>
+    <circle cx="162" cy="286" r="8" fill="#FFAE1A" stroke="#1E183E" stroke-width="4.5"/>
+    <circle cx="194" cy="288" r="8" fill="#00A7C4" stroke="#1E183E" stroke-width="4.5"/>
+    <circle cx="226" cy="288" r="8" fill="#FFAE1A" stroke="#1E183E" stroke-width="4.5"/>
+    <circle cx="258" cy="286" r="8" fill="#00A7C4" stroke="#1E183E" stroke-width="4.5"/>
+
+    <!-- Cheerful cute baby camel head -->
+    <g transform="translate(362, 118) rotate(-4)">
+      <!-- Cute tiny rounded ears -->
+      <ellipse cx="-24" cy="-32" rx="11" ry="18" transform="rotate(-24 -24 -32)" fill="url(#gCamel)" stroke="#1E183E" stroke-width="6.5"/>
+      <ellipse cx="-2" cy="-34" rx="10" ry="16" transform="rotate(8 -2 -34)" fill="url(#gCamel)" stroke="#1E183E" stroke-width="6.5"/>
+      <!-- Soft mane tuft -->
+      <path d="M-28,-22 Q-14,-44 4,-26" fill="#C88A5E" stroke="#1E183E" stroke-width="5.5"/>
+
+      <!-- Plump friendly muzzle & head -->
+      <path d="M-38,-6 C-38,-30 -12,-34 14,-24 C32,-16 56,-14 68,2 C76,14 70,32 52,36 C30,40 -10,38 -28,24 C-38,16 -38,6 -38,-6 Z"
+            fill="url(#gCamel)" stroke="#1E183E" stroke-width="8.5"/>
+      <!-- Soft light muzzle pad -->
+      <path d="M36,4 C54,2 68,8 66,22 C64,30 50,34 36,30 Z" fill="#FBE3B8" opacity="0.85"/>
+      <!-- Nostril dot -->
+      <ellipse cx="55" cy="10" rx="4.5" ry="3.2" transform="rotate(-20 55 10)" fill="#1E183E"/>
+      <!-- Happy smile -->
+      <path d="M30,22 Q44,32 60,22" fill="none" stroke="#1E183E" stroke-width="5"/>
+      <!-- Rosy cheek & glossy eye -->
+      <ellipse cx="14" cy="16" rx="11" ry="7" fill="#F28C8C" opacity="0.62"/>
+      <circle cx="8" cy="-4" r="9.5" fill="#1E183E"/>
+      <circle cx="5" cy="-7" r="3.6" fill="#FFFFFF"/>
+      <circle cx="11" cy="-1" r="1.6" fill="#FFFFFF"/>
+      <!-- Sweet little eyelashes -->
+      <path d="M2,-12 L-3,-18 M10,-14 L9,-20" fill="none" stroke="#1E183E" stroke-width="3.5"/>
+    </g>
+
+    <path d="M102.0,133.0 Q102.0,146.0 115.0,146.0 Q102.0,146.0 102.0,159.0 Q102.0,146.0 89.0,146.0 Q102.0,146.0 102.0,133.0 Z" fill="#FFAE1A" stroke="#1E183E" stroke-width="3.5"/>
+    <path d="M426.0,204.0 Q426.0,214.0 436.0,214.0 Q426.0,214.0 426.0,224.0 Q426.0,214.0 416.0,214.0 Q426.0,214.0 426.0,204.0 Z" fill="#F26A1B" stroke="#1E183E" stroke-width="3.5"/>
+    </g></svg>

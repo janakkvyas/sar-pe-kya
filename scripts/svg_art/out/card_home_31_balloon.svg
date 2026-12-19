@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs>
+  <linearGradient id="gMarigold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFD86B"/>
+    <stop offset="55%" stop-color="#FFAE1A"/>
+    <stop offset="100%" stop-color="#DE8200"/>
+  </linearGradient>
+  <linearGradient id="gMagenta" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF7AB1"/>
+    <stop offset="50%" stop-color="#E82E7B"/>
+    <stop offset="100%" stop-color="#B3195A"/>
+  </linearGradient>
+  <linearGradient id="gPeacock" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#5BDDF2"/>
+    <stop offset="55%" stop-color="#00A7C4"/>
+    <stop offset="100%" stop-color="#007388"/>
+  </linearGradient>
+  <linearGradient id="gGreen" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#69DF95"/>
+    <stop offset="55%" stop-color="#24B45E"/>
+    <stop offset="100%" stop-color="#157C3E"/>
+  </linearGradient>
+  <linearGradient id="gOrange" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF9F5A"/>
+    <stop offset="55%" stop-color="#F26A1B"/>
+    <stop offset="100%" stop-color="#B84305"/>
+  </linearGradient>
+  <linearGradient id="gRed" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF7A85"/>
+    <stop offset="55%" stop-color="#E53946"/>
+    <stop offset="100%" stop-color="#A91D2A"/>
+  </linearGradient>
+  <linearGradient id="gPurple" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#A98CFA"/>
+    <stop offset="100%" stop-color="#7851D9"/>
+  </linearGradient>
+  <linearGradient id="gBrown" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#C88A5E"/>
+    <stop offset="60%" stop-color="#A0643B"/>
+    <stop offset="100%" stop-color="#6D3E1F"/>
+  </linearGradient>
+  <linearGradient id="gSkin" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#ECB080"/>
+    <stop offset="100%" stop-color="#D9925D"/>
+  </linearGradient>
+  <linearGradient id="gSteel" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#EDF3F9"/>
+    <stop offset="50%" stop-color="#CBD6E2"/>
+    <stop offset="100%" stop-color="#8C9CB0"/>
+  </linearGradient>
+  <linearGradient id="gSky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#C8EEFC"/>
+    <stop offset="100%" stop-color="#82D4F5"/>
+  </linearGradient>
+  <linearGradient id="gCream" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFFFFF"/>
+    <stop offset="100%" stop-color="#F7EAD2"/>
+  </linearGradient>
+  <linearGradient id="gWood" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#F2C88B"/>
+    <stop offset="100%" stop-color="#C98A42"/>
+  </linearGradient>
+  <linearGradient id="gGold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFF099"/>
+    <stop offset="50%" stop-color="#FFC933"/>
+    <stop offset="100%" stop-color="#DE8A00"/>
+  </linearGradient>
+  <radialGradient id="gGlow" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#FFE680" stop-opacity="0.85"/>
+    <stop offset="65%" stop-color="#FFAE1A" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#FFAE1A" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<rect width="512" height="512" fill="#FFF9ED"/><ellipse cx="256" cy="424" rx="110" ry="14" fill="#EFE3CC"/><g stroke-linecap="round" stroke-linejoin="round">
+    <!-- Playful curly ribbon strings curving down to meet and dangle softly -->
+    <path d="M210,280 C186,320 264,334 252,374 C244,398 224,410 236,422"
+          fill="none" stroke="#1E183E" stroke-width="6.5"/>
+    <path d="M316,294 C334,330 272,340 260,378 C252,400 280,410 274,424"
+          fill="none" stroke="#1E183E" stroke-width="6.5"/>
+
+    <!-- Smaller plump marigold balloon (right, slightly behind/lower) -->
+    <g transform="translate(328,216) rotate(11)">
+      <path d="M-12,72 L12,72 L6,86 L-6,86 Z" fill="#DE8200" stroke="#1E183E" stroke-width="6"/>
+      <path d="M0,-82
+               C48,-82 78,-42 74,4
+               C70,48 34,76 0,76
+               C-34,76 -70,48 -74,4
+               C-78,-42 -48,-82 0,-82 Z"
+            fill="url(#gMarigold)" stroke="#1E183E" stroke-width="8.5"/>
+      <!-- Glossy curved white reflection -->
+      <path d="M-40,-24 C-38,-46 -22,-58 -8,-60" fill="none" stroke="#FFFFFF" stroke-width="11" opacity="0.88"/>
+      <circle cx="-42" cy="0" r="6" fill="#FFFFFF" opacity="0.85"/>
+    </g>
+
+    <!-- Big glossy plump rani-magenta balloon (left, main hero) -->
+    <g transform="translate(202,174) rotate(-8)">
+      <path d="M-15,96 L15,96 L8,112 L-8,112 Z" fill="#B3195A" stroke="#1E183E" stroke-width="6.5"/>
+      <path d="M0,-108
+               C64,-108 102,-56 96,6
+               C90,64 44,98 0,98
+               C-44,98 -90,64 -96,6
+               C-102,-56 -64,-108 0,-108 Z"
+            fill="url(#gMagenta)" stroke="#1E183E" stroke-width="9"/>
+      <!-- Soft rosy upper highlight wash -->
+      <ellipse cx="-24" cy="-34" rx="28" ry="44" transform="rotate(14 -24 -34)" fill="#FF7AB1" opacity="0.45"/>
+      <!-- Crisp glossy white curved reflection -->
+      <path d="M-52,-32 C-50,-62 -28,-78 -10,-80" fill="none" stroke="#FFFFFF" stroke-width="14" opacity="0.9"/>
+      <circle cx="-54" cy="0" r="7.5" fill="#FFFFFF" opacity="0.88"/>
+    </g>
+
+    <path d="M388.0,94.0 Q388.0,108.0 402.0,108.0 Q388.0,108.0 388.0,122.0 Q388.0,108.0 374.0,108.0 Q388.0,108.0 388.0,94.0 Z" fill="#FFAE1A" stroke="#1E183E" stroke-width="3.5"/>
+    <path d="M96.0,248.0 Q96.0,260.0 108.0,260.0 Q96.0,260.0 96.0,272.0 Q96.0,260.0 84.0,260.0 Q96.0,260.0 96.0,248.0 Z" fill="#5BDDF2" stroke="#1E183E" stroke-width="3.5"/>
+    </g></svg>

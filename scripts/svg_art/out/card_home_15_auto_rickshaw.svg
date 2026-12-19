@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs>
+  <linearGradient id="gMarigold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFD86B"/>
+    <stop offset="55%" stop-color="#FFAE1A"/>
+    <stop offset="100%" stop-color="#DE8200"/>
+  </linearGradient>
+  <linearGradient id="gMagenta" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF7AB1"/>
+    <stop offset="50%" stop-color="#E82E7B"/>
+    <stop offset="100%" stop-color="#B3195A"/>
+  </linearGradient>
+  <linearGradient id="gPeacock" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#5BDDF2"/>
+    <stop offset="55%" stop-color="#00A7C4"/>
+    <stop offset="100%" stop-color="#007388"/>
+  </linearGradient>
+  <linearGradient id="gGreen" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#69DF95"/>
+    <stop offset="55%" stop-color="#24B45E"/>
+    <stop offset="100%" stop-color="#157C3E"/>
+  </linearGradient>
+  <linearGradient id="gOrange" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF9F5A"/>
+    <stop offset="55%" stop-color="#F26A1B"/>
+    <stop offset="100%" stop-color="#B84305"/>
+  </linearGradient>
+  <linearGradient id="gRed" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF7A85"/>
+    <stop offset="55%" stop-color="#E53946"/>
+    <stop offset="100%" stop-color="#A91D2A"/>
+  </linearGradient>
+  <linearGradient id="gPurple" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#A98CFA"/>
+    <stop offset="100%" stop-color="#7851D9"/>
+  </linearGradient>
+  <linearGradient id="gBrown" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#C88A5E"/>
+    <stop offset="60%" stop-color="#A0643B"/>
+    <stop offset="100%" stop-color="#6D3E1F"/>
+  </linearGradient>
+  <linearGradient id="gSkin" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#ECB080"/>
+    <stop offset="100%" stop-color="#D9925D"/>
+  </linearGradient>
+  <linearGradient id="gSteel" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#EDF3F9"/>
+    <stop offset="50%" stop-color="#CBD6E2"/>
+    <stop offset="100%" stop-color="#8C9CB0"/>
+  </linearGradient>
+  <linearGradient id="gSky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#C8EEFC"/>
+    <stop offset="100%" stop-color="#82D4F5"/>
+  </linearGradient>
+  <linearGradient id="gCream" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFFFFF"/>
+    <stop offset="100%" stop-color="#F7EAD2"/>
+  </linearGradient>
+  <linearGradient id="gWood" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#F2C88B"/>
+    <stop offset="100%" stop-color="#C98A42"/>
+  </linearGradient>
+  <linearGradient id="gGold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFF099"/>
+    <stop offset="50%" stop-color="#FFC933"/>
+    <stop offset="100%" stop-color="#DE8A00"/>
+  </linearGradient>
+  <radialGradient id="gGlow" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#FFE680" stop-opacity="0.85"/>
+    <stop offset="65%" stop-color="#FFAE1A" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#FFAE1A" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<rect width="512" height="512" fill="#FFF9ED"/><ellipse cx="256" cy="408" rx="162" ry="18" fill="#EFE3CC"/><g stroke-linecap="round" stroke-linejoin="round">
+    <!-- Subtle far rear wheel peek -->
+    <circle cx="192" cy="364" r="34" fill="#2A253A" stroke="#1E183E" stroke-width="7"/>
+
+    <!-- Interior dark cabin shadow -->
+    <path d="M126,184 L320,184 L320,308 L126,308 Z" fill="#3A3154" stroke="#1E183E" stroke-width="6"/>
+    <!-- Cute passenger seat back & cushion -->
+    <rect x="134" y="220" width="44" height="62" rx="12" fill="url(#gBrown)" stroke="#1E183E" stroke-width="5.5"/>
+    <rect x="134" y="274" width="84" height="26" rx="10" fill="url(#gBrown)" stroke="#1E183E" stroke-width="5.5"/>
+    <!-- Driver seat + handlebar silhouette -->
+    <path d="M274,264 L318,242" fill="none" stroke="#CBD6E2" stroke-width="7"/>
+    <circle cx="274" cy="264" r="7" fill="#1E183E"/>
+    <rect x="234" y="258" width="28" height="36" rx="10" fill="url(#gBrown)" stroke="#1E183E" stroke-width="5"/>
+
+    <!-- Lower leaf-green iconic rounded body -->
+    <path d="M108,260
+             L216,260
+             Q228,260 232,276
+             L244,310
+             L292,310
+             L308,256
+             Q316,238 336,238
+             L382,238
+             Q408,240 416,272
+             L420,318
+             Q420,342 394,346
+             L122,346
+             Q96,346 96,320
+             L96,282
+             Q96,260 108,260 Z"
+          fill="url(#gGreen)" stroke="#1E183E" stroke-width="9"/>
+
+    <!-- Classic bright marigold horizontal belt trim -->
+    <path d="M100,290 L238,290" fill="none" stroke="#FFAE1A" stroke-width="14"/>
+    <path d="M300,290 L412,290" fill="none" stroke="#FFAE1A" stroke-width="14"/>
+    <path d="M100,283 L236,283" fill="none" stroke="#1E183E" stroke-width="4.5"/>
+    <path d="M100,297 L240,297" fill="none" stroke="#1E183E" stroke-width="4.5"/>
+    <path d="M300,283 L410,283" fill="none" stroke="#1E183E" stroke-width="4.5"/>
+    <path d="M298,297 L414,297" fill="none" stroke="#1E183E" stroke-width="4.5"/>
+
+    <!-- Marigold canopy support pillars -->
+    <line x1="126" y1="262" x2="132" y2="184" stroke="#1E183E" stroke-width="11"/>
+    <line x1="126" y1="262" x2="132" y2="184" stroke="#FFAE1A" stroke-width="4"/>
+    <line x1="216" y1="260" x2="220" y2="174" stroke="#1E183E" stroke-width="10"/>
+    <line x1="216" y1="260" x2="220" y2="174" stroke="#EDF3F9" stroke-width="3.5"/>
+
+    <!-- Clear sky-blue curved front windshield with wiper -->
+    <path d="M312,174 L378,174 Q394,174 398,194 L406,242 L308,242 Z"
+          fill="url(#gSky)" stroke="#1E183E" stroke-width="7.5"/>
+    <path d="M326,228 L358,186" fill="none" stroke="#FFFFFF" stroke-width="6" opacity="0.85"/>
+    <!-- Tiny windshield wiper -->
+    <line x1="364" y1="242" x2="342" y2="206" stroke="#1E183E" stroke-width="5"/>
+    <circle cx="364" cy="242" r="5" fill="#1E183E"/>
+
+    <!-- Bright marigold curved canopy top -->
+    <path d="M104,186
+             C108,136 168,118 258,118
+             C346,118 394,138 400,180
+             Q402,192 386,192
+             L114,192
+             Q102,192 104,186 Z"
+          fill="url(#gMarigold)" stroke="#1E183E" stroke-width="9"/>
+    <!-- Fabric seam ridges across canopy -->
+    <path d="M174,190 Q176,136 206,124" fill="none" stroke="#1E183E" stroke-width="5"/>
+    <path d="M266,190 Q268,136 286,124" fill="none" stroke="#1E183E" stroke-width="5"/>
+    <path d="M336,190 Q338,144 352,132" fill="none" stroke="#1E183E" stroke-width="5"/>
+    <!-- Soft curved highlight on canopy -->
+    <path d="M148,142 Q220,126 300,130" fill="none" stroke="#FFF4C2" stroke-width="7" opacity="0.85"/>
+
+    <!-- Curved front steel bumper -->
+    <rect x="372" y="330" width="60" height="18" rx="9" fill="url(#gSteel)" stroke="#1E183E" stroke-width="6"/>
+    <!-- Side orange reflector lights -->
+    <circle cx="348" cy="316" r="8" fill="url(#gOrange)" stroke="#1E183E" stroke-width="4.5"/>
+
+    <!-- Classic big round headlight perched on nose -->
+    <circle cx="408" cy="264" r="22" fill="url(#gSteel)" stroke="#1E183E" stroke-width="7"/>
+    <circle cx="412" cy="264" r="14" fill="#FFF8BE" stroke="#1E183E" stroke-width="5"/>
+    <circle cx="408" cy="259" r="4.5" fill="#FFFFFF"/>
+
+    <!-- Curved green front mudguard over front wheel -->
+    <path d="M318,354 A48,48 0 0 1 406,338 L398,354 Z"
+          fill="url(#gGreen)" stroke="#1E183E" stroke-width="7"/>
+
+    <!-- Rear wheel arch cutout -->
+    <path d="M114,346 A42,42 0 0 1 198,346 Z" fill="#1E183E"/>
+
+    <!-- Chunky black tires with marigold hubcaps -->
+    <circle cx="156.0" cy="360.0" r="40.0" fill="#353147" stroke="#1E183E" stroke-width="8.0"/><path d="M131.2,343.2 A31.2,31.2 0 0 1 152.0,329.6" fill="none" stroke="#666080" stroke-width="5"/><circle cx="156.0" cy="360.0" r="17.0" fill="url(#gMarigold)" stroke="#1E183E" stroke-width="5.5"/><circle cx="156.0" cy="360.0" r="6.1" fill="#FFF9ED" stroke="#1E183E" stroke-width="4.5"/>
+    <circle cx="362.0" cy="364.0" r="38.0" fill="#353147" stroke="#1E183E" stroke-width="8.0"/><path d="M338.4,348.0 A29.6,29.6 0 0 1 358.2,335.1" fill="none" stroke="#666080" stroke-width="5"/><circle cx="362.0" cy="364.0" r="16.0" fill="url(#gMarigold)" stroke="#1E183E" stroke-width="5.5"/><circle cx="362.0" cy="364.0" r="5.8" fill="#FFF9ED" stroke="#1E183E" stroke-width="4.5"/>
+
+    <!-- Tail light on rear -->
+    <rect x="92" y="302" width="14" height="22" rx="6" fill="url(#gRed)" stroke="#1E183E" stroke-width="5"/>
+
+    <path d="M426.0,122.0 Q426.0,134.0 438.0,134.0 Q426.0,134.0 426.0,146.0 Q426.0,134.0 414.0,134.0 Q426.0,134.0 426.0,122.0 Z" fill="#FFAE1A" stroke="#1E183E" stroke-width="3.5"/>
+    </g></svg>

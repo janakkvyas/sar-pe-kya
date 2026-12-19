@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs>
+  <linearGradient id="gMarigold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFD86B"/>
+    <stop offset="55%" stop-color="#FFAE1A"/>
+    <stop offset="100%" stop-color="#DE8200"/>
+  </linearGradient>
+  <linearGradient id="gMagenta" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF7AB1"/>
+    <stop offset="50%" stop-color="#E82E7B"/>
+    <stop offset="100%" stop-color="#B3195A"/>
+  </linearGradient>
+  <linearGradient id="gPeacock" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#5BDDF2"/>
+    <stop offset="55%" stop-color="#00A7C4"/>
+    <stop offset="100%" stop-color="#007388"/>
+  </linearGradient>
+  <linearGradient id="gGreen" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#69DF95"/>
+    <stop offset="55%" stop-color="#24B45E"/>
+    <stop offset="100%" stop-color="#157C3E"/>
+  </linearGradient>
+  <linearGradient id="gOrange" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF9F5A"/>
+    <stop offset="55%" stop-color="#F26A1B"/>
+    <stop offset="100%" stop-color="#B84305"/>
+  </linearGradient>
+  <linearGradient id="gRed" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF7A85"/>
+    <stop offset="55%" stop-color="#E53946"/>
+    <stop offset="100%" stop-color="#A91D2A"/>
+  </linearGradient>
+  <linearGradient id="gPurple" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#A98CFA"/>
+    <stop offset="100%" stop-color="#7851D9"/>
+  </linearGradient>
+  <linearGradient id="gBrown" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#C88A5E"/>
+    <stop offset="60%" stop-color="#A0643B"/>
+    <stop offset="100%" stop-color="#6D3E1F"/>
+  </linearGradient>
+  <linearGradient id="gSkin" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#ECB080"/>
+    <stop offset="100%" stop-color="#D9925D"/>
+  </linearGradient>
+  <linearGradient id="gSteel" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#EDF3F9"/>
+    <stop offset="50%" stop-color="#CBD6E2"/>
+    <stop offset="100%" stop-color="#8C9CB0"/>
+  </linearGradient>
+  <linearGradient id="gSky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#C8EEFC"/>
+    <stop offset="100%" stop-color="#82D4F5"/>
+  </linearGradient>
+  <linearGradient id="gCream" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFFFFF"/>
+    <stop offset="100%" stop-color="#F7EAD2"/>
+  </linearGradient>
+  <linearGradient id="gWood" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#F2C88B"/>
+    <stop offset="100%" stop-color="#C98A42"/>
+  </linearGradient>
+  <linearGradient id="gGold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFF099"/>
+    <stop offset="50%" stop-color="#FFC933"/>
+    <stop offset="100%" stop-color="#DE8A00"/>
+  </linearGradient>
+  <radialGradient id="gGlow" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#FFE680" stop-opacity="0.85"/>
+    <stop offset="65%" stop-color="#FFAE1A" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#FFAE1A" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<rect width="512" height="512" fill="#FFF9ED"/><ellipse cx="256" cy="414" rx="122" ry="15" fill="#EFE3CC"/><g stroke-linecap="round" stroke-linejoin="round">
+    <!-- Top tiny carrying ring handle -->
+    <path d="M220,126 A36,36 0 0 1 292,126" fill="none" stroke="#1E183E" stroke-width="18"/>
+    <path d="M220,126 A36,36 0 0 1 292,126" fill="none" stroke="url(#gGold)" stroke-width="7"/>
+
+    <!-- Bell stems -->
+    <line x1="182" y1="168" x2="152" y2="128" stroke="#1E183E" stroke-width="18"/>
+    <line x1="182" y1="168" x2="152" y2="128" stroke="url(#gGold)" stroke-width="7"/>
+    <line x1="330" y1="168" x2="360" y2="128" stroke="#1E183E" stroke-width="18"/>
+    <line x1="330" y1="168" x2="360" y2="128" stroke="url(#gGold)" stroke-width="7"/>
+
+    <!-- Cute little hammer perched right between bells -->
+    <line x1="256" y1="146" x2="256" y2="112" stroke="#1E183E" stroke-width="14"/>
+    <line x1="256" y1="146" x2="256" y2="112" stroke="url(#gSteel)" stroke-width="5"/>
+    <circle cx="256" cy="108" r="14" fill="url(#gGold)" stroke="#1E183E" stroke-width="6.5"/>
+
+    <!-- Twin plump brass/marigold bells -->
+    <g transform="translate(154,132) rotate(-36)">
+      <path d="M-50,18 A50,48 0 0 1 50,18 Z" fill="url(#gGold)" stroke="#1E183E" stroke-width="8"/>
+      <path d="M-30,-4 A32,30 0 0 1 6,-22" fill="none" stroke="#FFF9D2" stroke-width="6" opacity="0.85"/>
+    </g>
+    <g transform="translate(358,132) rotate(36)">
+      <path d="M-50,18 A50,48 0 0 1 50,18 Z" fill="url(#gGold)" stroke="#1E183E" stroke-width="8"/>
+      <path d="M-12,-22 A32,30 0 0 1 26,-4" fill="none" stroke="#FFF9D2" stroke-width="6" opacity="0.85"/>
+    </g>
+
+    <!-- Chunky little angled marigold feet -->
+    <g transform="translate(182,382) rotate(24)">
+      <rect x="-15" y="-18" width="30" height="44" rx="14" fill="url(#gMarigold)" stroke="#1E183E" stroke-width="7.5"/>
+    </g>
+    <g transform="translate(330,382) rotate(-24)">
+      <rect x="-15" y="-18" width="30" height="44" rx="14" fill="url(#gMarigold)" stroke="#1E183E" stroke-width="7.5"/>
+    </g>
+
+    <!-- Plump peacock-blue outer clock body -->
+    <circle cx="256" cy="266" r="134" fill="url(#gPeacock)" stroke="#1E183E" stroke-width="9"/>
+    <path d="M150,210 A118,118 0 0 1 236,144" fill="none" stroke="#B6F4FF" stroke-width="8" opacity="0.8"/>
+
+    <!-- Gold inner bezel ring -->
+    <circle cx="256" cy="266" r="112" fill="url(#gGold)" stroke="#1E183E" stroke-width="6"/>
+
+    <!-- Cream circular clock face -->
+    <circle cx="256" cy="266" r="102" fill="url(#gCream)" stroke="#1E183E" stroke-width="6"/>
+
+    <!-- 12 neat dot hour markers (strictly NO numbers!) -->
+    <circle cx="256.0" cy="180.0" r="9.0" fill="#E82E7B"/><circle cx="299.0" cy="191.5" r="5.5" fill="#1E183E"/><circle cx="330.5" cy="223.0" r="5.5" fill="#1E183E"/><circle cx="342.0" cy="266.0" r="9.0" fill="#E82E7B"/><circle cx="330.5" cy="309.0" r="5.5" fill="#1E183E"/><circle cx="299.0" cy="340.5" r="5.5" fill="#1E183E"/><circle cx="256.0" cy="352.0" r="9.0" fill="#E82E7B"/><circle cx="213.0" cy="340.5" r="5.5" fill="#1E183E"/><circle cx="181.5" cy="309.0" r="5.5" fill="#1E183E"/><circle cx="170.0" cy="266.0" r="9.0" fill="#E82E7B"/><circle cx="181.5" cy="223.0" r="5.5" fill="#1E183E"/><circle cx="213.0" cy="191.5" r="5.5" fill="#1E183E"/>
+
+    <!-- Bold rounded hands at cheerful ~10:10 -->
+    <line x1="256" y1="266" x2="212" y2="232" stroke="#1E183E" stroke-width="14"/>
+    <line x1="256" y1="266" x2="310" y2="216" stroke="#1E183E" stroke-width="11"/>
+    <!-- Center pin cap -->
+    <circle cx="256" cy="266" r="13" fill="url(#gMagenta)" stroke="#1E183E" stroke-width="5.5"/>
+    <circle cx="252" cy="262" r="3.5" fill="#FFFFFF"/>
+
+    <!-- Subtle curved glass shine streak -->
+    <path d="M188,224 A82,82 0 0 1 240,186" fill="none" stroke="#FFFFFF" stroke-width="7" opacity="0.78"/>
+    </g></svg>

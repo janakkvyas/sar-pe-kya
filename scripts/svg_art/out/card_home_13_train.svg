@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs>
+  <linearGradient id="gMarigold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFD86B"/>
+    <stop offset="55%" stop-color="#FFAE1A"/>
+    <stop offset="100%" stop-color="#DE8200"/>
+  </linearGradient>
+  <linearGradient id="gMagenta" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF7AB1"/>
+    <stop offset="50%" stop-color="#E82E7B"/>
+    <stop offset="100%" stop-color="#B3195A"/>
+  </linearGradient>
+  <linearGradient id="gPeacock" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#5BDDF2"/>
+    <stop offset="55%" stop-color="#00A7C4"/>
+    <stop offset="100%" stop-color="#007388"/>
+  </linearGradient>
+  <linearGradient id="gGreen" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#69DF95"/>
+    <stop offset="55%" stop-color="#24B45E"/>
+    <stop offset="100%" stop-color="#157C3E"/>
+  </linearGradient>
+  <linearGradient id="gOrange" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF9F5A"/>
+    <stop offset="55%" stop-color="#F26A1B"/>
+    <stop offset="100%" stop-color="#B84305"/>
+  </linearGradient>
+  <linearGradient id="gRed" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF7A85"/>
+    <stop offset="55%" stop-color="#E53946"/>
+    <stop offset="100%" stop-color="#A91D2A"/>
+  </linearGradient>
+  <linearGradient id="gPurple" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#A98CFA"/>
+    <stop offset="100%" stop-color="#7851D9"/>
+  </linearGradient>
+  <linearGradient id="gBrown" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#C88A5E"/>
+    <stop offset="60%" stop-color="#A0643B"/>
+    <stop offset="100%" stop-color="#6D3E1F"/>
+  </linearGradient>
+  <linearGradient id="gSkin" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#ECB080"/>
+    <stop offset="100%" stop-color="#D9925D"/>
+  </linearGradient>
+  <linearGradient id="gSteel" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#EDF3F9"/>
+    <stop offset="50%" stop-color="#CBD6E2"/>
+    <stop offset="100%" stop-color="#8C9CB0"/>
+  </linearGradient>
+  <linearGradient id="gSky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#C8EEFC"/>
+    <stop offset="100%" stop-color="#82D4F5"/>
+  </linearGradient>
+  <linearGradient id="gCream" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFFFFF"/>
+    <stop offset="100%" stop-color="#F7EAD2"/>
+  </linearGradient>
+  <linearGradient id="gWood" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#F2C88B"/>
+    <stop offset="100%" stop-color="#C98A42"/>
+  </linearGradient>
+  <linearGradient id="gGold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFF099"/>
+    <stop offset="50%" stop-color="#FFC933"/>
+    <stop offset="100%" stop-color="#DE8A00"/>
+  </linearGradient>
+  <radialGradient id="gGlow" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#FFE680" stop-opacity="0.85"/>
+    <stop offset="65%" stop-color="#FFAE1A" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#FFAE1A" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<rect width="512" height="512" fill="#FFF9ED"/><ellipse cx="256" cy="408" rx="182" ry="18" fill="#EFE3CC"/><g stroke-linecap="round" stroke-linejoin="round">
+    <!-- 3 fluffy white smoke clouds puffing upward -->
+    <g>
+      <circle cx="348" cy="158" r="19" fill="#FFFFFF" stroke="#1E183E" stroke-width="6"/>
+      <circle cx="308" cy="126" r="27" fill="#FFFFFF" stroke="#1E183E" stroke-width="6"/>
+      <circle cx="252" cy="96" r="34" fill="#FFFFFF" stroke="#1E183E" stroke-width="6"/>
+      <!-- Soft inner shading arcs for plushness -->
+      <path d="M236,114 Q254,122 274,108" fill="none" stroke="#E4EEF7" stroke-width="6"/>
+      <path d="M296,140 Q310,145 322,135" fill="none" stroke="#E4EEF7" stroke-width="5"/>
+    </g>
+
+    <!-- Front marigold cowcatcher -->
+    <path d="M382,314 L444,368 Q448,376 436,378 L374,378 Q364,378 366,368 Z"
+          fill="url(#gMarigold)" stroke="#1E183E" stroke-width="8"/>
+    <path d="M386,330 L422,372" fill="none" stroke="#1E183E" stroke-width="5.5"/>
+    <path d="M376,348 L402,374" fill="none" stroke="#1E183E" stroke-width="5.5"/>
+
+    <!-- Under-chassis dark bar -->
+    <rect x="92" y="318" width="298" height="36" rx="14" fill="#3D3659" stroke="#1E183E" stroke-width="8"/>
+
+    <!-- Small rear bumper -->
+    <rect x="74" y="324" width="26" height="24" rx="10" fill="url(#gMarigold)" stroke="#1E183E" stroke-width="6.5"/>
+
+    <!-- Flared marigold smokestack -->
+    <path d="M332,216 L326,184 Q324,174 334,174 L366,174 Q376,174 374,184 L368,216 Z"
+          fill="url(#gMarigold)" stroke="#1E183E" stroke-width="8"/>
+    <rect x="318" y="166" width="64" height="18" rx="9" fill="url(#gOrange)" stroke="#1E183E" stroke-width="7"/>
+
+    <!-- Cute steam dome on boiler -->
+    <path d="M250,218 A28,28 0 0 1 306,218 Z" fill="url(#gMarigold)" stroke="#1E183E" stroke-width="7.5"/>
+    <path d="M262,202 A18,18 0 0 1 280,196" fill="none" stroke="#FFF2B8" stroke-width="5"/>
+
+    <!-- Peacock-blue plump boiler barrel -->
+    <path d="M214,212 L374,212 Q402,212 402,265 Q402,318 374,318 L214,318 Z"
+          fill="url(#gPeacock)" stroke="#1E183E" stroke-width="9"/>
+    <!-- Highlight on boiler -->
+    <path d="M228,230 L368,230" fill="none" stroke="#B6F4FF" stroke-width="8" opacity="0.8"/>
+
+    <!-- Brass decorative bands around boiler -->
+    <rect x="260" y="212" width="16" height="106" rx="4" fill="url(#gGold)" stroke="#1E183E" stroke-width="5"/>
+    <rect x="330" y="212" width="16" height="106" rx="4" fill="url(#gGold)" stroke="#1E183E" stroke-width="5"/>
+
+    <!-- Front boiler face & warm round headlight -->
+    <path d="M386,214 Q414,214 414,265 Q414,316 386,316 Z" fill="#007D94" stroke="#1E183E" stroke-width="7"/>
+    <circle cx="408" cy="264" r="19" fill="#FFF7B8" stroke="#1E183E" stroke-width="6.5"/>
+    <circle cx="404" cy="259" r="6" fill="#FFFFFF"/>
+
+    <!-- Red plump locomotive cab -->
+    <path d="M104,174 L224,174 L224,322 L104,322 Q94,322 94,312 L94,186 Q94,174 104,174 Z"
+          fill="url(#gRed)" stroke="#1E183E" stroke-width="9"/>
+    <!-- Rounded roof overhang -->
+    <path d="M84,174 Q84,154 110,154 L222,154 Q244,154 244,174 Q244,186 226,186 L98,186 Q84,186 84,174 Z"
+          fill="url(#gMarigold)" stroke="#1E183E" stroke-width="8"/>
+    <path d="M106,164 L216,164" fill="none" stroke="#FFF2BA" stroke-width="5"/>
+
+    <!-- Cute cab window -->
+    <rect x="122" y="204" width="76" height="68" rx="16" fill="url(#gSky)" stroke="#1E183E" stroke-width="6.5"/>
+    <path d="M138,256 L176,216" fill="none" stroke="#FFFFFF" stroke-width="7" opacity="0.85"/>
+    <!-- Window sill accent -->
+    <rect x="114" y="268" width="92" height="12" rx="6" fill="url(#gMarigold)" stroke="#1E183E" stroke-width="5"/>
+
+    <!-- Connected big red wheels + front wheel -->
+    <circle cx="148.0" cy="358.0" r="42.0" fill="#353147" stroke="#1E183E" stroke-width="8.0"/><path d="M122.0,340.4 A32.8,32.8 0 0 1 143.8,326.1" fill="none" stroke="#666080" stroke-width="5"/><circle cx="148.0" cy="358.0" r="18.0" fill="url(#gGold)" stroke="#1E183E" stroke-width="5.5"/><circle cx="148.0" cy="358.0" r="6.5" fill="#FFF9ED" stroke="#1E183E" stroke-width="4.5"/>
+    <circle cx="250.0" cy="358.0" r="42.0" fill="#353147" stroke="#1E183E" stroke-width="8.0"/><path d="M224.0,340.4 A32.8,32.8 0 0 1 245.8,326.1" fill="none" stroke="#666080" stroke-width="5"/><circle cx="250.0" cy="358.0" r="18.0" fill="url(#gGold)" stroke="#1E183E" stroke-width="5.5"/><circle cx="250.0" cy="358.0" r="6.5" fill="#FFF9ED" stroke="#1E183E" stroke-width="4.5"/>
+    <circle cx="344.0" cy="368.0" r="30.0" fill="#353147" stroke="#1E183E" stroke-width="7.5"/><path d="M325.4,355.4 A23.4,23.4 0 0 1 341.0,345.2" fill="none" stroke="#666080" stroke-width="5"/><circle cx="344.0" cy="368.0" r="13.0" fill="url(#gGold)" stroke="#1E183E" stroke-width="5.5"/><circle cx="344.0" cy="368.0" r="4.7" fill="#FFF9ED" stroke="#1E183E" stroke-width="4.5"/>
+
+    <!-- Steel coupling rod connecting the two big wheels -->
+    <rect x="138" y="349" width="122" height="18" rx="9" fill="url(#gSteel)" stroke="#1E183E" stroke-width="6"/>
+    <circle cx="148" cy="358" r="6" fill="#E53946" stroke="#1E183E" stroke-width="4"/>
+    <circle cx="250" cy="358" r="6" fill="#E53946" stroke="#1E183E" stroke-width="4"/>
+    <!-- Red wheel rim rings for bright festive pop -->
+    <circle cx="148" cy="358" r="31" fill="none" stroke="#E53946" stroke-width="9"/>
+    <circle cx="250" cy="358" r="31" fill="none" stroke="#E53946" stroke-width="9"/>
+    <circle cx="344" cy="368" r="21" fill="none" stroke="#E53946" stroke-width="7"/>
+    <!-- Re-overlay outer inner stroke clarity -->
+    <circle cx="148" cy="358" r="18" fill="url(#gGold)" stroke="#1E183E" stroke-width="5"/>
+    <circle cx="250" cy="358" r="18" fill="url(#gGold)" stroke="#1E183E" stroke-width="5"/>
+    <circle cx="148" cy="358" r="6" fill="#1E183E"/>
+    <circle cx="250" cy="358" r="6" fill="#1E183E"/>
+    <rect x="142" y="351" width="114" height="14" rx="7" fill="url(#gSteel)" stroke="#1E183E" stroke-width="5"/>
+    <circle cx="148" cy="358" r="5.5" fill="#E53946" stroke="#1E183E" stroke-width="3.5"/>
+    <circle cx="250" cy="358" r="5.5" fill="#E53946" stroke="#1E183E" stroke-width="3.5"/>
+    </g></svg>

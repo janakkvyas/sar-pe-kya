@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs>
+  <linearGradient id="gMarigold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFD86B"/>
+    <stop offset="55%" stop-color="#FFAE1A"/>
+    <stop offset="100%" stop-color="#DE8200"/>
+  </linearGradient>
+  <linearGradient id="gMagenta" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF7AB1"/>
+    <stop offset="50%" stop-color="#E82E7B"/>
+    <stop offset="100%" stop-color="#B3195A"/>
+  </linearGradient>
+  <linearGradient id="gPeacock" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#5BDDF2"/>
+    <stop offset="55%" stop-color="#00A7C4"/>
+    <stop offset="100%" stop-color="#007388"/>
+  </linearGradient>
+  <linearGradient id="gGreen" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#69DF95"/>
+    <stop offset="55%" stop-color="#24B45E"/>
+    <stop offset="100%" stop-color="#157C3E"/>
+  </linearGradient>
+  <linearGradient id="gOrange" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF9F5A"/>
+    <stop offset="55%" stop-color="#F26A1B"/>
+    <stop offset="100%" stop-color="#B84305"/>
+  </linearGradient>
+  <linearGradient id="gRed" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF7A85"/>
+    <stop offset="55%" stop-color="#E53946"/>
+    <stop offset="100%" stop-color="#A91D2A"/>
+  </linearGradient>
+  <linearGradient id="gPurple" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#A98CFA"/>
+    <stop offset="100%" stop-color="#7851D9"/>
+  </linearGradient>
+  <linearGradient id="gBrown" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#C88A5E"/>
+    <stop offset="60%" stop-color="#A0643B"/>
+    <stop offset="100%" stop-color="#6D3E1F"/>
+  </linearGradient>
+  <linearGradient id="gSkin" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#ECB080"/>
+    <stop offset="100%" stop-color="#D9925D"/>
+  </linearGradient>
+  <linearGradient id="gSteel" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#EDF3F9"/>
+    <stop offset="50%" stop-color="#CBD6E2"/>
+    <stop offset="100%" stop-color="#8C9CB0"/>
+  </linearGradient>
+  <linearGradient id="gSky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#C8EEFC"/>
+    <stop offset="100%" stop-color="#82D4F5"/>
+  </linearGradient>
+  <linearGradient id="gCream" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFFFFF"/>
+    <stop offset="100%" stop-color="#F7EAD2"/>
+  </linearGradient>
+  <linearGradient id="gWood" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#F2C88B"/>
+    <stop offset="100%" stop-color="#C98A42"/>
+  </linearGradient>
+  <linearGradient id="gGold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFF099"/>
+    <stop offset="50%" stop-color="#FFC933"/>
+    <stop offset="100%" stop-color="#DE8A00"/>
+  </linearGradient>
+  <radialGradient id="gGlow" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#FFE680" stop-opacity="0.85"/>
+    <stop offset="65%" stop-color="#FFAE1A" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#FFAE1A" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<rect width="512" height="512" fill="#FFF9ED"/><ellipse cx="256" cy="414" rx="166" ry="18" fill="#EFE3CC"/><g stroke-linecap="round" stroke-linejoin="round">
+    <!-- Small wooden stool -->
+    <path d="M132,316 L118,410 M228,316 L242,410" fill="none" stroke="#1E183E" stroke-width="24"/>
+    <path d="M132,316 L118,410 M228,316 L242,410" fill="none" stroke="#C88A5E" stroke-width="12"/>
+    <rect x="104" y="294" width="152" height="28" rx="12" fill="url(#gWood)" stroke="#1E183E" stroke-width="8"/>
+    <path d="M120,304 L240,304" fill="none" stroke="#F8E2BA" stroke-width="5"/>
+
+    <!-- Waiting red-and-marigold sneaker on floor -->
+    <g transform="translate(388.0,388.0) rotate(0.0) scale(0.95,0.95)"><path d="M-34,10 C-36,-10 -24,-22 -8,-22 L2,-8 C14,-6 32,-2 38,8 C40,14 38,18 32,20 L-28,20 C-34,20 -35,15 -34,10 Z" fill="url(#gRed)" stroke="#1E183E" stroke-width="6.5"/><path d="M-20,6 Q0,-2 24,6" fill="none" stroke="#FFAE1A" stroke-width="7"/><path d="M22,2 C30,3 37,7 38,12 C38,15 34,18 28,18 L20,18 Z" fill="#FFFFFF" stroke="#1E183E" stroke-width="5"/><path d="M-34,14 L38,14 C39,21 35,24 28,24 L-28,24 C-35,24 -36,19 -34,14 Z" fill="url(#gCream)" stroke="#1E183E" stroke-width="6"/><path d="M4,-10 C-6,-22 4,-26 8,-12" fill="none" stroke="#FFFFFF" stroke-width="4.5"/><path d="M8,-10 C18,-22 24,-12 10,-6" fill="none" stroke="#FFFFFF" stroke-width="4.5"/></g>
+
+    <!-- Floor leg going down cleanly -->
+    <path d="M214,296 L276,316 L282,382" fill="none" stroke="#1E183E" stroke-width="34"/>
+    <path d="M214,296 L276,316 L282,382" fill="none" stroke="#D9925D" stroke-width="20"/>
+    <!-- Clean rounded filled white sock planted neatly on floor -->
+    <path d="M268,366 L296,366 L296,386 C312,386 324,392 324,402 C324,410 314,414 300,414 L276,414 C268,414 266,406 268,396 Z"
+          fill="#FFFFFF" stroke="#1E183E" stroke-width="7"/>
+    <path d="M270,376 L294,376" fill="none" stroke="#00A7C4" stroke-width="4.5"/>
+
+    <!-- Cheerful seated Indian boy -->
+    <!-- Shorts -->
+    <path d="M148,262 L238,262 L248,310 L144,310 Z"
+          fill="url(#gMarigold)" stroke="#1E183E" stroke-width="8"/>
+    <!-- Peacock-blue shirt -->
+    <path d="M148,196 C148,176 232,176 234,196 L236,272 L146,272 Z"
+          fill="url(#gPeacock)" stroke="#1E183E" stroke-width="8"/>
+    <!-- Boy head looking happily down at his shoe -->
+    <g transform="rotate(14 196 132)">
+      <circle cx="148.0" cy="136.0" r="11.0" fill="#D9925D" stroke="#1E183E" stroke-width="7"/><circle cx="244.0" cy="136.0" r="11.0" fill="#D9925D" stroke="#1E183E" stroke-width="7"/><circle cx="196.0" cy="132.0" r="50.0" fill="url(#gSkin)" stroke="#1E183E" stroke-width="8"/><path d="M148.5,124.5 C148.5,74.5 243.5,74.5 243.5,124.5 Q223.5,104.5 201.0,111.0 Q183.5,96.0 148.5,124.5 Z" fill="#2C2040" stroke="#1E183E" stroke-width="7"/><path d="M190.0,86.0 Q208.0,68.0 220.0,88.0" fill="#2C2040" stroke="#1E183E" stroke-width="6"/><ellipse cx="169.0" cy="144.0" rx="11.0" ry="6.5" fill="#F28C8C" opacity="0.58"/><ellipse cx="223.0" cy="144.0" rx="11.0" ry="6.5" fill="#F28C8C" opacity="0.58"/><circle cx="179.0" cy="133.0" r="6.8" fill="#1E183E"/><circle cx="177.0" cy="130.8" r="2.4" fill="#FFFFFF"/><circle cx="180.7" cy="134.7" r="1.1" fill="#FFFFFF"/><circle cx="213.0" cy="133.0" r="6.8" fill="#1E183E"/><circle cx="211.0" cy="130.8" r="2.4" fill="#FFFFFF"/><circle cx="214.7" cy="134.7" r="1.1" fill="#FFFFFF"/><path d="M172.0,120.0 Q179.0,116.0 186.0,120.0" fill="none" stroke="#1E183E" stroke-width="4.5"/><path d="M206.0,120.0 Q213.0,116.0 220.0,120.0" fill="none" stroke="#1E183E" stroke-width="4.5"/><path d="M182.0,149.0 Q196.0,168.0 210.0,149.0 Z" fill="#A91D2A" stroke="#1E183E" stroke-width="5"/><path d="M189.0,158.0 Q196.0,154.0 203.0,158.0 Q196.0,164.5 189.0,158.0 Z" fill="#FF8AA0"/>
+    </g>
+
+    <!-- Lifted leg reaching up toward hands -->
+    <path d="M188,284 C232,272 268,262 292,302" fill="none" stroke="#1E183E" stroke-width="34"/>
+    <path d="M188,284 C232,272 268,262 292,302" fill="none" stroke="#D9925D" stroke-width="20"/>
+    <!-- Bright red-and-marigold sneaker being tied on lifted foot -->
+    <g transform="translate(310.0,310.0) rotate(-14.0) scale(0.98,0.98)"><path d="M-34,10 C-36,-10 -24,-22 -8,-22 L2,-8 C14,-6 32,-2 38,8 C40,14 38,18 32,20 L-28,20 C-34,20 -35,15 -34,10 Z" fill="url(#gRed)" stroke="#1E183E" stroke-width="6.5"/><path d="M-20,6 Q0,-2 24,6" fill="none" stroke="#FFAE1A" stroke-width="7"/><path d="M22,2 C30,3 37,7 38,12 C38,15 34,18 28,18 L20,18 Z" fill="#FFFFFF" stroke="#1E183E" stroke-width="5"/><path d="M-34,14 L38,14 C39,21 35,24 28,24 L-28,24 C-35,24 -36,19 -34,14 Z" fill="url(#gCream)" stroke="#1E183E" stroke-width="6"/><path d="M4,-10 C-6,-22 4,-26 8,-12" fill="none" stroke="#FFFFFF" stroke-width="4.5"/><path d="M8,-10 C18,-22 24,-12 10,-6" fill="none" stroke="#FFFFFF" stroke-width="4.5"/></g>
+
+    <!-- Both arms reaching down neatly onto the sneaker bow laces -->
+    <path d="M222,208 C264,218 286,252 308,288" fill="none" stroke="#1E183E" stroke-width="35.0"/><path d="M222,208 C264,218 286,252 308,288" fill="none" stroke="#D9925D" stroke-width="21.0"/><path d="M222,208 C242,212 256,220 264,230" fill="none" stroke="#1E183E" stroke-width="37.0"/><path d="M222,208 C242,212 256,220 264,230" fill="none" stroke="#007388" stroke-width="24.0"/><circle cx="310.0" cy="288.0" r="12.2" fill="#D9925D" stroke="#1E183E" stroke-width="6.5"/>
+    <path d="M164,212 C188,248 236,268 286,288" fill="none" stroke="#1E183E" stroke-width="36.0"/><path d="M164,212 C188,248 236,268 286,288" fill="none" stroke="#D9925D" stroke-width="22.0"/><path d="M164,212 C172,226 184,238 196,244" fill="none" stroke="#1E183E" stroke-width="38.0"/><path d="M164,212 C172,226 184,238 196,244" fill="none" stroke="#00A7C4" stroke-width="25.0"/><circle cx="288.0" cy="288.0" r="12.8" fill="#D9925D" stroke="#1E183E" stroke-width="6.5"/>
+
+    <path d="M374.0,255.0 Q374.0,268.0 387.0,268.0 Q374.0,268.0 374.0,281.0 Q374.0,268.0 361.0,268.0 Q374.0,268.0 374.0,255.0 Z" fill="#FFAE1A" stroke="#1E183E" stroke-width="3.5"/>
+    <path d="M400.0,284.0 Q400.0,294.0 410.0,294.0 Q400.0,294.0 400.0,304.0 Q400.0,294.0 390.0,294.0 Q400.0,294.0 400.0,284.0 Z" fill="#00A7C4" stroke="#1E183E" stroke-width="3.5"/>
+    </g></svg>

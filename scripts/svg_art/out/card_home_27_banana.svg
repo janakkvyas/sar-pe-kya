@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs>
+  <linearGradient id="gMarigold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFD86B"/>
+    <stop offset="55%" stop-color="#FFAE1A"/>
+    <stop offset="100%" stop-color="#DE8200"/>
+  </linearGradient>
+  <linearGradient id="gMagenta" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF7AB1"/>
+    <stop offset="50%" stop-color="#E82E7B"/>
+    <stop offset="100%" stop-color="#B3195A"/>
+  </linearGradient>
+  <linearGradient id="gPeacock" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#5BDDF2"/>
+    <stop offset="55%" stop-color="#00A7C4"/>
+    <stop offset="100%" stop-color="#007388"/>
+  </linearGradient>
+  <linearGradient id="gGreen" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#69DF95"/>
+    <stop offset="55%" stop-color="#24B45E"/>
+    <stop offset="100%" stop-color="#157C3E"/>
+  </linearGradient>
+  <linearGradient id="gOrange" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF9F5A"/>
+    <stop offset="55%" stop-color="#F26A1B"/>
+    <stop offset="100%" stop-color="#B84305"/>
+  </linearGradient>
+  <linearGradient id="gRed" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF7A85"/>
+    <stop offset="55%" stop-color="#E53946"/>
+    <stop offset="100%" stop-color="#A91D2A"/>
+  </linearGradient>
+  <linearGradient id="gPurple" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#A98CFA"/>
+    <stop offset="100%" stop-color="#7851D9"/>
+  </linearGradient>
+  <linearGradient id="gBrown" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#C88A5E"/>
+    <stop offset="60%" stop-color="#A0643B"/>
+    <stop offset="100%" stop-color="#6D3E1F"/>
+  </linearGradient>
+  <linearGradient id="gSkin" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#ECB080"/>
+    <stop offset="100%" stop-color="#D9925D"/>
+  </linearGradient>
+  <linearGradient id="gSteel" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#EDF3F9"/>
+    <stop offset="50%" stop-color="#CBD6E2"/>
+    <stop offset="100%" stop-color="#8C9CB0"/>
+  </linearGradient>
+  <linearGradient id="gSky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#C8EEFC"/>
+    <stop offset="100%" stop-color="#82D4F5"/>
+  </linearGradient>
+  <linearGradient id="gCream" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFFFFF"/>
+    <stop offset="100%" stop-color="#F7EAD2"/>
+  </linearGradient>
+  <linearGradient id="gWood" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#F2C88B"/>
+    <stop offset="100%" stop-color="#C98A42"/>
+  </linearGradient>
+  <linearGradient id="gGold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFF099"/>
+    <stop offset="50%" stop-color="#FFC933"/>
+    <stop offset="100%" stop-color="#DE8A00"/>
+  </linearGradient>
+  <radialGradient id="gGlow" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#FFE680" stop-opacity="0.85"/>
+    <stop offset="65%" stop-color="#FFAE1A" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#FFAE1A" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<rect width="512" height="512" fill="#FFF9ED"/><ellipse cx="256" cy="424" rx="106" ry="15" fill="#EFE3CC"/><g stroke-linecap="round" stroke-linejoin="round">
+    <!-- Tilted playfully -->
+    <g transform="translate(256,262) rotate(-6)">
+      <!-- Back peel petal peaking up behind fruit -->
+      <path d="M-34,-22 C-52,-70 -20,-108 16,-94 C42,-84 44,-36 32,-12 Z"
+            fill="#DE8200" stroke="#1E183E" stroke-width="7"/>
+
+      <!-- Exposed plump creamy ivory banana fruit -->
+      <path d="M-34,12
+               C-36,-48 -28,-112 -14,-138
+               Q0,-158 18,-146
+               C36,-132 42,-68 38,14 Z"
+            fill="#FFF7DE" stroke="#1E183E" stroke-width="8.5"/>
+      <!-- Soft creamy fruit shade + highlight ridge -->
+      <path d="M14,-140 C26,-110 30,-48 26,8" fill="none" stroke="#EAD5A2" stroke-width="10" opacity="0.65"/>
+      <path d="M-12,-122 C-16,-78 -16,-32 -14,2" fill="none" stroke="#FFFFFF" stroke-width="7" opacity="0.9"/>
+      <!-- Tiny brown blossom tip dot at top -->
+      <ellipse cx="4" cy="-148" rx="9" ry="6" fill="#6D3E1F" stroke="#1E183E" stroke-width="4"/>
+
+      <!-- Lower unpeeled marigold banana body -->
+      <path d="M-40,10 L44,10 Q46,96 28,136 Q16,156 0,156 Q-18,156 -28,134 Q-42,96 -40,10 Z"
+            fill="url(#gMarigold)" stroke="#1E183E" stroke-width="8.5"/>
+      <path d="M-18,36 Q-20,88 -12,126" fill="none" stroke="#FFF2B8" stroke-width="7" opacity="0.8"/>
+
+      <!-- Left drooping curved peel petal -->
+      <path d="M-36,12
+               C-68,-44 -116,-50 -142,-8
+               C-150,6 -140,26 -124,22
+               C-102,16 -84,2 -60,26
+               Q-44,44 -28,46 Z"
+            fill="url(#gMarigold)" stroke="#1E183E" stroke-width="8"/>
+      <!-- Inner pale-cream peel underside on left -->
+      <path d="M-36,12 C-66,-38 -108,-42 -128,-10 C-102,-22 -72,-6 -36,24 Z"
+            fill="#FFF2CC" stroke="#1E183E" stroke-width="5"/>
+
+      <!-- Right drooping curved peel petal -->
+      <path d="M36,12
+               C74,-42 126,-38 148,8
+               C156,24 144,40 128,34
+               C108,26 88,10 62,32
+               Q46,46 30,46 Z"
+            fill="url(#gMarigold)" stroke="#1E183E" stroke-width="8"/>
+      <!-- Inner pale-cream peel underside on right -->
+      <path d="M36,12 C70,-34 112,-30 132,6 C106,-10 74,0 38,26 Z"
+            fill="#FFF2CC" stroke="#1E183E" stroke-width="5"/>
+
+      <!-- Center front drooping curl petal -->
+      <path d="M-34,12
+               Q0,-2 34,12
+               C42,50 28,88 0,104
+               C-28,88 -42,50 -34,12 Z"
+            fill="url(#gGold)" stroke="#1E183E" stroke-width="8"/>
+      <!-- Inner cream curl edge showing rolled-over peel top -->
+      <path d="M-30,14 Q0,-2 30,14 Q0,24 -30,14 Z" fill="#FFF4D2" stroke="#1E183E" stroke-width="4.5"/>
+      <!-- Soft front petal shine -->
+      <path d="M-16,38 Q-14,68 -6,84" fill="none" stroke="#FFF9D2" stroke-width="6" opacity="0.85"/>
+
+      <!-- Cute chunky brown stem base -->
+      <path d="M-16,144 L16,144 L20,164 Q20,174 0,174 Q-20,174 -20,164 Z"
+            fill="url(#gBrown)" stroke="#1E183E" stroke-width="7"/>
+      <!-- Cute tiny brown peel tips -->
+      <circle cx="-134" cy="10" r="6.5" fill="#6D3E1F"/>
+      <circle cx="138" cy="24" r="6.5" fill="#6D3E1F"/>
+    </g>
+
+    <path d="M382.0,105.0 Q382.0,118.0 395.0,118.0 Q382.0,118.0 382.0,131.0 Q382.0,118.0 369.0,118.0 Q382.0,118.0 382.0,105.0 Z" fill="#FFAE1A" stroke="#1E183E" stroke-width="3.5"/>
+    </g></svg>

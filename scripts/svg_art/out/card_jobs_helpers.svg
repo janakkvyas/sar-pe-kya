@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs>
+  <linearGradient id="gMarigold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFD86B"/>
+    <stop offset="55%" stop-color="#FFAE1A"/>
+    <stop offset="100%" stop-color="#DE8200"/>
+  </linearGradient>
+  <linearGradient id="gMagenta" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF7AB1"/>
+    <stop offset="50%" stop-color="#E82E7B"/>
+    <stop offset="100%" stop-color="#B3195A"/>
+  </linearGradient>
+  <linearGradient id="gPeacock" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#5BDDF2"/>
+    <stop offset="55%" stop-color="#00A7C4"/>
+    <stop offset="100%" stop-color="#007388"/>
+  </linearGradient>
+  <linearGradient id="gGreen" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#69DF95"/>
+    <stop offset="55%" stop-color="#24B45E"/>
+    <stop offset="100%" stop-color="#157C3E"/>
+  </linearGradient>
+  <linearGradient id="gOrange" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF9F5A"/>
+    <stop offset="55%" stop-color="#F26A1B"/>
+    <stop offset="100%" stop-color="#B84305"/>
+  </linearGradient>
+  <linearGradient id="gRed" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF7A85"/>
+    <stop offset="55%" stop-color="#E53946"/>
+    <stop offset="100%" stop-color="#A91D2A"/>
+  </linearGradient>
+  <linearGradient id="gPurple" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#A98CFA"/>
+    <stop offset="100%" stop-color="#7851D9"/>
+  </linearGradient>
+  <linearGradient id="gBrown" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#C88A5E"/>
+    <stop offset="60%" stop-color="#A0643B"/>
+    <stop offset="100%" stop-color="#6D3E1F"/>
+  </linearGradient>
+  <linearGradient id="gSkin" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#ECB080"/>
+    <stop offset="100%" stop-color="#D9925D"/>
+  </linearGradient>
+  <linearGradient id="gSteel" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#EDF3F9"/>
+    <stop offset="50%" stop-color="#CBD6E2"/>
+    <stop offset="100%" stop-color="#8C9CB0"/>
+  </linearGradient>
+  <linearGradient id="gSky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#C8EEFC"/>
+    <stop offset="100%" stop-color="#82D4F5"/>
+  </linearGradient>
+  <linearGradient id="gCream" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFFFFF"/>
+    <stop offset="100%" stop-color="#F7EAD2"/>
+  </linearGradient>
+  <linearGradient id="gWood" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#F2C88B"/>
+    <stop offset="100%" stop-color="#C98A42"/>
+  </linearGradient>
+  <linearGradient id="gGold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFF099"/>
+    <stop offset="50%" stop-color="#FFC933"/>
+    <stop offset="100%" stop-color="#DE8A00"/>
+  </linearGradient>
+  <radialGradient id="gGlow" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#FFE680" stop-opacity="0.85"/>
+    <stop offset="65%" stop-color="#FFAE1A" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#FFAE1A" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<rect width="512" height="512" fill="#FFF9ED"/><ellipse cx="256" cy="424" rx="156" ry="17" fill="#EFE3CC"/><g stroke-linecap="round" stroke-linejoin="round"><g transform="translate(0,-12) rotate(10 342 184)"><path d="M262,216 C262,130 422,130 422,216 Z" fill="url(#gGold)" stroke="#1E183E" stroke-width="8.5"/><path d="M326,136 C322,162 322,190 326,216 M358,136 C362,162 362,190 358,216" fill="none" stroke="#DE8200" stroke-width="6"/><path d="M328,136 C334,126 350,126 356,136" fill="none" stroke="#1E183E" stroke-width="6"/><path d="M244,218 Q342,202 440,218 C444,232 426,238 342,232 C258,238 240,232 244,218 Z" fill="url(#gMarigold)" stroke="#1E183E" stroke-width="7.5"/><path d="M282,184 Q298,158 318,156" fill="none" stroke="#FFFFFF" stroke-width="6.5" stroke-linecap="round" opacity="0.80"/></g><g transform="translate(0,-12) rotate(-10 176 206)"><path d="M74,230 C92,204 252,198 282,226 C296,240 278,258 246,248 C184,230 120,256 84,248 C68,244 68,236 74,230 Z" fill="url(#gRed)" stroke="#1E183E" stroke-width="8"/><path d="M100,224 C100,128 252,128 252,224 Z" fill="url(#gRed)" stroke="#1E183E" stroke-width="8.5"/><path d="M164,132 C164,120 188,120 188,132 L188,162 L164,162 Z" fill="#A91D2A" stroke="#1E183E" stroke-width="6"/><path d="M176,154 L204,166 L196,204 L176,216 L156,204 L148,166 Z" fill="url(#gGold)" stroke="#1E183E" stroke-width="6"/><circle cx="176" cy="184" r="9" fill="#E53946" stroke="#1E183E" stroke-width="3.5"/><path d="M118,190 Q128,166 146,162" fill="none" stroke="#FFFFFF" stroke-width="6.0" stroke-linecap="round" opacity="0.78"/></g><path d="M174,284 C118,284 96,368 168,392 C232,414 298,386 300,324 C302,272 252,258 214,268 C178,278 176,348 242,364 C298,378 362,364 388,334" fill="none" stroke="#1E183E" stroke-width="20"/><path d="M174,284 C118,284 96,368 168,392 C232,414 298,386 300,324 C302,272 252,258 214,268 C178,278 176,348 242,364 C298,378 362,364 388,334" fill="none" stroke="url(#gPeacock)" stroke-width="10.5"/><path d="M174,284 C174,252 156,246 156,246 M174,284 C194,252 212,246 212,246" fill="none" stroke="#1E183E" stroke-width="13"/><path d="M174,284 C174,252 156,246 156,246 M174,284 C194,252 212,246 212,246" fill="none" stroke="#CBD6E2" stroke-width="6"/><circle cx="154" cy="244" r="9.5" fill="#2C2040" stroke="#1E183E" stroke-width="4.5"/><circle cx="214" cy="244" r="9.5" fill="#2C2040" stroke="#1E183E" stroke-width="4.5"/><circle cx="394" cy="322" r="34" fill="url(#gSteel)" stroke="#1E183E" stroke-width="7.5"/><circle cx="394" cy="322" r="20" fill="url(#gPeacock)" stroke="#1E183E" stroke-width="5"/><circle cx="394" cy="322" r="7" fill="#FFFFFF" opacity="0.85"/><path d="M424.0,110.0 Q424.0,126.0 440.0,126.0 Q424.0,126.0 424.0,142.0 Q424.0,126.0 408.0,126.0 Q424.0,126.0 424.0,110.0 Z" fill="#FFAE1A" stroke="#1E183E" stroke-width="3.5"/><path d="M98.0,111.0 Q98.0,124.0 111.0,124.0 Q98.0,124.0 98.0,137.0 Q98.0,124.0 85.0,124.0 Q98.0,124.0 98.0,111.0 Z" fill="#5BDDF2" stroke="#1E183E" stroke-width="3.5"/></g></svg>
